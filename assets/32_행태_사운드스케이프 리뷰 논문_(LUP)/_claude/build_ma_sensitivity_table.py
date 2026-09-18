@@ -104,7 +104,7 @@ def main():
         raise SystemExit("⚠️ 보행속도 low 제외 분석이 추정 가능해졌다 — 표 행 구성을 다시 볼 것")
     out.append("| Excluding low-quality studies | 0 | Not estimable | — | — | — |")   # I² 열도 — (값 없음)
     out.append(row("Sample size from observations", sens("MA1", "③ 관측 n"), False))
-    out.append(row("Excluding imputed input", sens("MA1", "⑤ 532 제외"), False))
+    # 2026-09-18: MA1 에는 복원 입력이 없다(532 군당 n 원문 보고 확인) — 행 삭제
     out.append(row("Adding background-music study", sens("MA1", "⑥ 481 포함"), False))
     # 2026-09-18 추가 전문평가분 — 주분석 제외 연구를 넣었을 때(판정 = ma_update_effects.csv)
     out.append(row("Adding quiet-signage study", v2("민감도: 정숙 안내판 연구 포함(709)"), False))

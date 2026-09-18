@@ -184,8 +184,7 @@ def main():
     pear = [r for r in corr if "Spearman" not in r.get("src", "")]
     L.append(line("④ MA4 rho 제외", rec("MA4 지각-행태 상관", "④ rho 제외", pear, "규약 §1", True), True))
 
-    L.append(line("⑤ MA1 −532(균등분할 가정)",
-                  rec("MA1 보행속도", "⑤ 532 제외", [r for r in walk if r["uid"] != "532"], "군당 n 미보고")))
+    # 2026-09-18: 532 의 군당 n 은 원문에 보고돼 있음(균등분할 기재 오류 정정) → ⑤ 축은 MA2 665(SD 미보고→p 역산)만 남는다
     L.append(line("⑤ MA2 −665(p→t 역산)",
                   rec("MA2 체류", "⑤ 665 제외", [r for r in stay if r["uid"] != "665"], "SD 미보고")))
 

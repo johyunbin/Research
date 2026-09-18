@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|---|
 | **Walking speed (Hedges' g; negative = faster under noise)** | | | | | | | |
 | Franěk et al. (2018) | Czechia | Street | Field experiment | birdsong vs traffic noise | 57 | Low | −1.02 [−1.58, −0.47] |
-| Franěk et al. (2019) | Czechia | Street | Field experiment | birdsong vs city noise (Exp 1 and 2) | 102 | Low | −0.63 [−1.12, −0.13] |
+| Franěk et al. (2019) | Czechia | Street | Field experiment | birdsong vs city noise (Exp 1 and 2) | 101 | Low | −0.62 [−1.12, −0.12] |
 | Berkouk et al. (2020) | Algeria | Street | Observation | natural vs traffic sound | 54 | Low | +0.23 [−0.31, +0.76] |
 | **Staying / dwell time (Hedges' g; positive = longer stay)** | | | | | | | |
 | Aletta et al. (2016) | UK | Campus | Field experiment | music vs no music | 596 | High | +0.39 [+0.19, +0.59] |
@@ -11,7 +11,7 @@
 | **Social interaction (Hedges' g; positive = more interaction)** | | | | | | | |
 | Chen & Kang (2023) | China | Park | Field experiment | natural vs noise (group interaction) | 73 | Moderate | +0.98 [+0.49, +1.46] |
 | Chen et al. (2024) | China | Residential | Field experiment | natural vs noise (paired interaction) | 146 | High | +0.55 [+0.22, +0.88] |
-| Moser (1988) | France | Street | Field experiment | quiet vs roadworks noise (helping) | 150 | High | +0.43 [+0.13, +0.73] |
+| Moser (1988) | France | Street | Field experiment | quiet vs roadworks noise (helping) | 250 | High | +0.43 [+0.13, +0.73] |
 | Mathews & Canon (1975) ▲ | NR | Street | Field experiment | quiet vs lawnmower noise (helping) | 80 | Moderate | +1.07 [+0.45, +1.69] |
 | **Sound–behaviour correlation (r; acoustic or perceptual measure, either direction)** | | | | | | | |
 | Guo et al. (2024) | China | Park | Survey | pleasantness with static behaviour | 419 | Moderate | +0.56 [+0.49, +0.63] |

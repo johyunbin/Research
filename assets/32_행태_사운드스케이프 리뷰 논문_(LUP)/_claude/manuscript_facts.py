@@ -41,7 +41,12 @@ def main():
     # ── 표본 ────────────────────────────────────────────────────────
     # ⚠️ 단순히 첫 숫자를 뽑으면 "Study 1 = 105명…" 이 1이 되고 "NR (Table 1 …)" 이 1이 된다.
     #    ① NR 시작 = 미보고로 제외 ② 관측 단위가 사람이 아닌 연구(가로구간·GPS궤적·SVI)는 분리.
-    NONPART = r"segment|point|trip|route|image|svi|trajector|sample point|가로|궤적|표본점"
+    # ★ 2026-09-18 정정(numeric_check ④): 정규식을 자유서술 전체에 돌리면 "105명(분석단위 29 sampling point)" 같은
+    #   참가자 표본이 비참가자로, "60 survey days" 같은 비참가자 표본이 참가자로 뒤바뀐다(6편↔6편, 편수만 상쇄).
+    #   → 괄호 앞 머리말에만 적용하고, 사람 아닌 단위(일·데이터셋·공원·교차로·녹음·관찰 기록)를 어휘에 추가한다.
+    NONPART = (r"segment|point|trip|route|image|svi|trajector|sample point|가로|궤적|표본점|"
+               r"\bdays?\b|data ?sets?|\bparks?\b|recordings?|observation records?|intersections?|교차로|녹음|관찰 기록|survey days|"
+               r"\bsites?\b|\blocations?\b|\bcells?\b|\bstreets?\b")
     part, nonpart, nr = [], [], []
     for r in inc:
         s = (r["sample_n"] or "").strip()
@@ -53,7 +58,9 @@ def main():
         try: n = int(m.group(1).replace(",", ""))
         except ValueError:
             nr.append(r["uid"]); continue
-        (nonpart if re.search(NONPART, s, re.I) else part).append((n, r["uid"], s[:50]))
+        # 단위어는 문두 숫자 바로 뒤 세 단어에서만 찾는다("1,044 respondents across three urban parks" 의 parks 는 단위가 아니다)
+        head = " ".join(re.sub(r"^\s*[\d,]+\s*", "", s.split("(")[0]).split()[:3])
+        (nonpart if re.search(NONPART, head, re.I) else part).append((n, r["uid"], s[:50]))
     ns = sorted(n for n, _, _ in part)
     L.append("\n## 2. 표본\n\n")
     add("참가자 단위 보고", f"{len(part)}편", f"비참가자 단위 {len(nonpart)}편 · 미보고/파싱불가 {len(nr)}편")

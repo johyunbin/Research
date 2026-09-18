@@ -1,13 +1,12 @@
 | Analysis | *k* | Estimate [95% CI] | 95% PI | *p* | *I*² (%) |
 |---|---|---|---|---|---|
 | **Walking speed (Hedges' g)** | | | | | |
-| Main analysis | 3 | −0.47 [−2.06, +1.11] | −9.13, +8.19 | 0.326 | 81.4 |
-| Leave-one-out (range) | 2 | −0.81 to −0.21 | — | 0.153–0.713 | — |
+| Main analysis | 3 | −0.47 [−2.05, +1.11] | −9.12, +8.18 | 0.328 | 81.3 |
+| Leave-one-out (range) | 2 | −0.80 to −0.20 | — | 0.156–0.717 | — |
 | Excluding low-quality studies | 0 | Not estimable | — | — | — |
-| Sample size from observations | 3 | −0.44 [−2.05, +1.17] | — | 0.362 | 91.1 |
-| Excluding imputed input | 2 | −0.40 | — | 0.641 | 90.1 |
-| Adding background-music study | 4 | −0.77 [−2.03, +0.48] | — | 0.145 | 88.6 |
-| Adding quiet-signage study | 4 | −0.34 [−1.22, +0.54] | — | 0.305 | 83.5 |
+| Sample size from observations | 3 | −0.44 [−2.05, +1.18] | — | 0.364 | 91.0 |
+| Adding background-music study | 4 | −0.77 [−2.03, +0.49] | — | 0.146 | 88.6 |
+| Adding quiet-signage study | 4 | −0.34 [−1.22, +0.54] | — | 0.307 | 83.3 |
 | **Staying / dwell time (Hedges' g)** | | | | | |
 | Main analysis | 3 | +0.34 [−0.09, +0.78] | −1.67, +2.36 | 0.077 | 54.4 |
 | Leave-one-out (range) | 2 | +0.29 to +0.43 | — | 0.131–0.310 | — |

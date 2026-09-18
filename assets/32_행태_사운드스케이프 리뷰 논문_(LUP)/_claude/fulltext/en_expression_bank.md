@@ -144,3 +144,54 @@
 - 검토본 영문의 **사실 오류는 옮기지 말 것**: 서지 메타데이터(Zhang Y→**Zhang R**, Nielbo KL→**FL**, Bild 저널 → **Journal of Planning Literature**), Table 4 L10 MMAT(**high 2 · moderate 1**가 정본), L1 방향(**promotes**가 정본), §4.4 "during protocol-deviation checking"(실제로는 독립 코드 검토에서 발견).
 - 검토본이 지운 근거 수치·인용은 한국어 원고에서 복원돼 있으므로 영문에도 넣을 것(+0.76/+0.75, +0.68→+0.80, [체코 연구진], 0.06 m/s, 0.25점/dB, 음악 유입 무효과).
 - 긴 대시(—)는 영문 산문에서도 최소화(사용자 선호).
+
+---
+
+## 4. 번역 대비 용어집 (2026-09-18 최종 검토 2c — 원고 본문의 한글(영문) 병기·표·캡션에서 추출, 번역 시 그대로 쓴다)
+
+| 한국어(원고) | 영문 | 비고 |
+|---|---|---|
+| 음환경 | acoustic environment | 소리 환경·사운드스케이프 관련 조건은 음환경으로 통일 |
+| 음향 조건 | acoustic conditions | 초록·실험 조건 문맥 |
+| 사운드스케이프 평가 / 지각 | soundscape appraisal / soundscape perception | Fig. 8 라벨과 일치 |
+| 관찰 가능한 행태 | observable behaviour | 지각·평가 제외 |
+| 행태 도메인 | behavioural domain | 이동 movement · 체류 staying · 공간이용 space use · 사회적 행태 social behaviour · 활동 activity |
+| 순방향 / 역방향 경로 | forward / reverse pathway | §1 참조 |
+| 방향성 레코드 | study–domain record | ⚠️ 서지 레코드(record)와 구분 필요 — 3단계 결정 |
+| 인용 추적 | citation tracking | 후방·전방 backward / forward |
+| 보조 검색(OpenAlex) | supplementary search (OpenAlex) | 초록의 "보조 색인" = supplementary index 검토 |
+| 전문 확보 / 미확보 | full-text retrieval / not retrieved | PRISMA 용어 |
+| 선별 / 적격 기준 / 배제 사유 | screening / eligibility criteria / reasons for exclusion | |
+| 경계 사례 판정 규칙 | boundary rules | R1–R3·P1·P3 |
+| 민감도 분석 전용 | sensitivity-only | |
+| AI 보조 사전분류 / 재판정 / 판정 일치도 | AI-assisted pre-classification / re-assessment / agreement | κ = 두 AI 보조 평가 간 |
+| 방법론적 질 / MMAT 등급 | methodological quality / MMAT rating (high, moderate, low) | |
+| 정량 기술 / 비무작위 정량 / 혼합 / 질적 / 무작위배정 | quantitative descriptive / quantitative non-randomised / mixed methods / qualitative / randomised controlled | MMAT 범주 |
+| 판단불가 | can't tell | MMAT |
+| 효과크기 / 합성 효과 / 평균 효과 | effect size / pooled effect / mean effect | |
+| 신뢰구간 / 예측구간 | confidence interval / prediction interval | 95% |
+| 이질성 | heterogeneity | τ², I² |
+| 한 편씩 제외하는 분석 | leave-one-out analysis | |
+| 보정 오즈비(연속 지수 1단위당) | adjusted odds ratio (per unit of a continuous index) | Fu et al. 2026 |
+| 영상 발췌 단위 | video-excerpt units | 사회적 상호작용 2편 |
+| 관측 수 / 참가자 수 | observations / participants | 표본 크기 규칙 |
+| 논문 내 합성(ρ = 0.5) | within-study combination assuming r = 0.5 | |
+| 표본 공유 | shared sample | |
+| 등록본 / 사전등록 / 편차 | registration / preregistered / deviation from the protocol | OSF |
+| 보행속도 / 체류 / 사회적 상호작용 / 소리–행태 상관 | walking speed / staying (dwell time) / social interaction / sound–behaviour correlation | 클러스터명, Table 2·3 과 일치 |
+| 측정 방법의 세대 G1·G2·G3 | measurement generations: self-report / systematic observation / sensor and trajectory data | "세대"는 generation 유지 |
+| 병용 / 삼각검증 | used in combination / triangulation | |
+| 계획 레버 / 계획 근거 강도 | planning lever / planning evidence strength | Table 4 |
+| 기계·유지관리 소음 | mechanical and maintenance noise | 운영 소음·기계음 통일 |
+| 정온 구역 / 정온 경로 | quiet zones / quieter routes | L3·L5 |
+| 부가음 / 음원 재생 | added sound / playback | |
+| 회화 간섭 / 발성 노력 | speech interference / vocal effort | L10 |
+| 방문객 수 / 관여 | visitor numbers / engagement | |
+| 관여의 경사 | engagement gradient | avoidance → passing → staying → interacting → appropriating |
+| 증거 지도 / 방향별 집계 | evidence map / counts by direction | SWiM 대체 서술 |
+| 역인과 / 맥락적 교란 / 교락 | reverse causation / contextual confounding / confounded | |
+| 환경 과부하 | environmental overload | 4.1 기전 |
+| 회복 지각 | perceived restoration | |
+| 시각–청각 정합성 | visual–acoustic congruence | |
+| 쾌적성 / 사건성 | pleasantness / eventfulness | ISO 12913 축 |
+| 한계 / 연구 의제 | limitations / research agenda | 4.6·4.7 |

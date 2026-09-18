@@ -116,3 +116,12 @@
 - ✅ 1c: `review/carryover_20260918.md`(fresh 에이전트) — 238항목: ✅32 🔁196 ⊘1 ❓9. A급 잔존 20건(CA-01~19 + NEW-1). NEW-1(4.4 "22편" ↔ 3.7 "30편")은 1e 에서 정정.
 - ✅ 1d: LUP Guide for Authors 브라우저 재확인(리뷰 6,000–10,000 단어·APA 6판 §6.26·기존 리뷰 평가 의무) + Elsevier artwork 규격 → `lup_review_conventions_20260917.md` 에 2행 추가. 그림 실측: matplotlib 8종 = 300 dpi PNG(136–159 mm) + 벡터 PDF 보유 → PDF 제출로 충족 · 사용자 재작도 Fig1·Fig6(=원고 Fig. 8) PNG 2047×1628·150 dpi(190 mm 기준 274–286 dpi) → 조합 그림 500 dpi 미달 → 투고 시 pptx → PDF 내보내기 필요(3단계 결정 목록).
 - ✅ 1e: `restructure_discussion_20260918.py` — 4.1 신규(요약+[14][15][16] 비교+기전) · 4.2 해석(서수 제거) · 4.3 개념 틀(옛 4.1) · 4.4 레버+함의(옛 4.2 첫 문단+Table 4+옛 4.3) · 4.5 방법론(옛 4.4, 병용 22→30편 정정) · 4.6 한계 · 4.7 의제(옛 4.5, 3문단). 절 참조 4.4절→4.5절 갱신, 결론 중복 부인 삭제+RQ3 문장. 문단 유실 0. verify 2종 통과. → 사용자 승인 게이트 대기.
+
+### 2단계 (9/18 21:10–22:3x KST)
+- 커밋 ed5e4d6(1단계) 기준으로 5축 검토: 내부 계획 심사자·방법 심사자(+PRISMA 항목 소재표) / 외부 3레인 실패(Codex 한도 락·ChatGPT captcha+컴포저 선점·Gemini 프롬프트/첨부 미전달, `review/external_lanes_failed_20260918.md`) → Claude 대체 3(수치 재검증·편집자 판정·정합성 전수). 판정: 5축 모두 major revision. 수치 재계산 전 항목 일치.
+- 2c: 문체 스캔·용어 스캔·익명화 스캔·번역 용어집(`fulltext/en_expression_bank.md` §4) 작성.
+- 결정 불요 정정 적용: `fix_ma_inputs_20260918.py`(532 군당 n 원문값·Moser n 250·⑤ 532 행 삭제) + MA 파이프라인 재실행 · `manuscript_facts.py` 분류기(단위어 머리말 3단어) · `style_pass_20260918.py`(22건) · `apply_numeric_fixes_20260918.py`(Table 2·3 교체, 3.4·3.5·3.2·2.7·4.2·4.6·3.1, design_matrix L9) · `insert_citations.py` 재번호. verify 2종 통과. docx `Manuscript_KO_20260918_ver2.docx`(ver1 보존).
+- ⚠️ 도구 교훈: Bash heredoc 안의 Python 문자열에서 `\b` 가 백스페이스(0x08)로 들어감 → 정규식 포함 스크립트는 Write 도구로 작성. `manuscript_facts.py` 의 0x08 12개를 bytes([92,98]) 치환으로 복구.
+
+### 3단계 (9/18 22:3x KST)
+- 통합 보고서 `review/final_review_report_20260918.md`(+PDF) · 결정 초안 `review/decisions_draft_20260918.md`(+PDF). 결정 12건(D1 상관 클러스터 · D2 96편 서술 종합 · D3 제목 · D4 RQ4 결과 절 · D5 근거 강도 규칙 · D6 AI 절차·선언 · D7 서지 · D8 역방향 분해 · D9 설계효과 민감도 · D10 저장소 · D11 그림·표 · D12 10% 재스크리닝) → 사용자 결정 대기.
