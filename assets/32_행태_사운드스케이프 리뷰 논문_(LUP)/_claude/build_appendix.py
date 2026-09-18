@@ -95,14 +95,41 @@ def main():
     # ★ 2026-09-18 게이트 지적: 본문에 번호로 인용된 연구는 참고문헌(권호 연도)과 연도를 맞춘다.
     #   코퍼스 연도는 온라인 게재 연도라 CT0126(2022 → 2023)·941(2023 → 2024)이 참고문헌과 달랐다.
     uid_doi = {u: v.get("doi", "") for u, v in look.items() if isinstance(v, dict)}
+    # D7: DB 검색 uid 는 author_lookup 에 DOI 가 없다 — Crossref 확인본(appendix_b_crossref_all.json)에서 보충
+    uid_doi.update({u: v["doi"] for u, v in json.load(open(os.path.join(FT, "appendix_b_crossref_all.json"), encoding="utf-8")).items()
+                    if isinstance(v, dict) and v.get("doi") and not uid_doi.get(u)})
+    # Crossref 에 없는 포함 연구(DOI 없음)는 원문 PDF 로 확인한 서지를 직접 적는다(Vancouver)
+    MANUAL_REF = {"137": "Beeco JA, Hallo JC, Baldwin ED, McGuire FA. An Examination of the Guided Night Hiking Experience "
+                        "in Parks and Protected Areas. Journal of Park and Recreation Administration. 2011;29(4):72-88.",
+                  # DOI 는 있으나 Crossref 미등록(다른 등록기관) — 원문 PDF 1쪽 서지로 직접 표기
+                  "760": "Alishahi R, Sadeghi AR, Sholeh M. Soundscape Assessment in Historical Urban Spaces Using Sound Walk "
+                         "Method and Kano Model. International Journal of Human Capital in Urban Management. 2021;6(1):11-28. "
+                         "doi:10.22034/ijhcum.2021.01.02"}
     uid_doi.update({r["uid"]: r["doi"] for r in csv.DictReader(open(os.path.join(FT, "references.csv"), encoding="utf-8-sig"))
                     if r.get("doi")})
-    ref_year = {}
-    for m in re.finditer(r"^\[\d+\] (.+)$", open(os.path.join(FT, "references_numbered.md"), encoding="utf-8").read(), re.M):
-        d, y = re.search(r"doi:(\S+)", m.group(1)), re.findall(r"\. (\d{4});", m.group(1))
-        if d and y:
-            ref_year[d.group(1).lower().rstrip(".")] = y[-1]
-    out = []
+    ref_year, ref_num = {}, {}
+    for m in re.finditer(r"^\[(\d+)\] (.+)$", open(os.path.join(FT, "references_numbered.md"), encoding="utf-8").read(), re.M):
+        d, y = re.search(r"doi:(\S+)", m.group(2)), re.findall(r"\. (\d{4});", m.group(2))
+        if d:
+            ref_num[d.group(1).lower().rstrip(".")] = m.group(1)
+            if y:
+                ref_year[d.group(1).lower().rstrip(".")] = y[-1]
+    # ★ 2026-09-18 최종 검토 D7: 포함 연구 113편을 전부 참고문헌에 싣는다(LUP §2.3 "APA 6th §6.26 referencing documents
+    #   included in your analysis"). 이미 본문에 인용된 연구는 그 번호를, 나머지는 {{inc_<uid>}} 자리표시를 Table B1 에 넣고
+    #   insert_citations.py 가 Crossref 확인 후 번호를 부여한다(부록은 참고문헌 뒤에 오므로 번호는 본문 뒤로 이어진다).
+    inc_map, inc_manual = {}, {}
+    def cite_token(uid):
+        d = (uid_doi.get(uid) or "").lower().rstrip(".")
+        if d in ref_num:
+            return f"[{ref_num[d]}]"
+        if uid in MANUAL_REF:
+            inc_manual[f"inc_{uid}"] = MANUAL_REF[uid]
+            return f"{{{{inc_{uid}}}}}"
+        if not d:
+            raise SystemExit(f"⚠️ 포함 연구 {uid} 에 DOI 가 없다 — MANUAL_REF 처리 필요")
+        inc_map[f"inc_{uid}"] = d
+        return f"{{{{inc_{uid}}}}}"
+    out, label_of = [], {}
     for r in rows:
         if r["study"].startswith("["):
             lk = look.get(r["uid"])
@@ -124,21 +151,39 @@ def main():
                    "recreation": "recreation area"}.get(r["setting"], r["setting"])
         design = {"lab experiment": "laboratory experiment",
                   "observational": "observation"}.get(r["design"], r["design"])   # Table 1·2 와 같은 말
-        out.append((study, country, cap(setting), cap(design),
+        out.append((study, cite_token(r["uid"]), country, cap(setting), cap(design),
                     cap(r["behaviour_domain"].replace("space-use", "space use")),
                     cap(r["direction"]), cap(r["quality"])))
+        label_of[r["uid"]] = study
     out.sort(key=lambda x: (x[0].lower(), x[0]))
+    json.dump(inc_map, open(os.path.join(FT, "included_refs_map.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(inc_manual, open(os.path.join(FT, "included_refs_manual.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # 사용자 ver6(2026-09-17): 부록 B 는 가로 쪽. 표시는 build_docx.py 가 구역 나눔으로 바꾼다.
     L += ["<<LANDSCAPE>>", "", "## Appendix B. Characteristics of included studies", "",
           # 표 제목은 짧게, 정의는 표 아래 주석으로(LUP 예시 Zhang et al. 2025 의 표 구성, 2026-09-17)
           f"**Table B1.** Studies included in the review (n = {len(out)}).", "",
-          "| Study | Country | Setting | Design | Behavioural domain | Direction | MMAT |",
-          "|---|---|---|---|---|---|---|"]
+          "| Study | Ref. | Country | Setting | Design | Behavioural domain | Direction | MMAT |",
+          "|---|---|---|---|---|---|---|---|"]
     L += [f"| {' | '.join(c.replace('|', '/') for c in row)} |" for row in out]
-    L += ["", "*Note.* A study can contribute to more than one behavioural domain. Direction: forward = "
-          "acoustic environment to behaviour; reverse = behaviour or activity to acoustic environment "
-          "or soundscape; both = both directions examined. MMAT = Mixed Methods Appraisal Tool 2018 "
-          "grade. NR = not reported."]
+    L += ["", "*Note.* Ref. = reference number of the study in the reference list. A study can contribute to more than "
+          "one behavioural domain. Direction: forward = acoustic environment to behaviour; reverse = behaviour or "
+          "activity to acoustic environment or soundscape; both = both directions examined. MMAT = Mixed Methods "
+          "Appraisal Tool 2018 grade. NR = not reported."]
+    # ── Appendix C: 레버–연구 대응(2026-09-18 최종 검토 D4; 자료 = design_matrix_v2.csv evidence_studies) ──
+    levers = list(csv.DictReader(open(os.path.join(FT, "design_matrix_v2.csv"), encoding="utf-8-sig")))
+    L += ["", "## Appendix C. Studies contributing to each planning lever", "",
+          f"**Table C1.** Included studies assigned to the planning levers in Table 4 (n = {len(levers)} levers).", "",
+          "| Lever | Planning action | Contributing studies |", "|---|---|---|"]
+    lever_en = {r["lever_id"]: r["lever_en"] for r in levers} if "lever_en" in levers[0] else {}
+    for r in levers:
+        uids = [u for u in r["evidence_studies"].split(";") if u]
+        cites = "; ".join(f"{label_of.get(u, u)} {cite_token(u)}" for u in uids)
+        L += [f"| {r['lever_id']} | {lever_en.get(r['lever_id']) or r.get('lever', '')} | {cites} |"]
+    L += ["", "*Note.* Assignment follows Section 2.8: a study contributes to a lever when the exposure it manipulated or "
+          "measured corresponds to an action that a designer or operator can take. Reverse-direction appraisal studies "
+          "and sensitivity-only studies are not assigned."]
+    json.dump(inc_map, open(os.path.join(FT, "included_refs_map.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(inc_manual, open(os.path.join(FT, "included_refs_manual.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     text = "\n".join(L) + "\n"
     open(os.path.join(FT, "appendix_ab.md"), "w", encoding="utf-8").write(text)
     print(f"[저장] fulltext/appendix_ab.md · 부록 A 4개 검색식 · 부록 B {len(out)}편")

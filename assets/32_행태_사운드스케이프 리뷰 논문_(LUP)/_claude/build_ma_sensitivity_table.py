@@ -124,11 +124,16 @@ def main():
     out.append(row("Adding non-independent study", v2("민감도: CT0414 추가"), False))
     # 등록 민감도 (3) '행태 의도 연구 포함' — SENS_ONLY 중 이 클러스터에 대응하는 효과는 917 뿐
     out.append(row("Adding behavioural-intention study", v2("민감도: 행태 의도 연구 포함(917)"), False))
+    out.append(row("Design-effect inflation ×1.5 (video-excerpt studies)", sens("MA3", "⑨ 설계효과 ×1.5"), False))
+    out.append(row("Design-effect inflation ×2 (video-excerpt studies)", sens("MA3", "⑨ 설계효과 ×2"), False))
+    out.append(row("Natural-sound contrasts only (exploratory)", sens("MA3", "⑩ 프레임 P"), False))
+    out.append(row("Quiet-vs-noise contrasts only (exploratory)", sens("MA3", "⑩ 프레임 N"), False))
 
     # ── 소리–행태 상관 ─────────────────────────────────────────────
     head("Sound–behaviour correlation (r)")
     main_row("correlation", "MA4", True)
     out.append(loo_row("MA4", True))
+    out.append(row("Sign recoded for the LAeq–vocal effort study", sens("MA4", "⑧ 부호 재코딩"), True))
     out.append(row("Excluding low-quality studies", sens("MA4", "저품질 제외"), True))
     out.append(row("Excluding citation-searching studies", sens("MA4", "인용추적 제외"), True))
     out.append(row("Excluding rank correlations", sens("MA4", "④ rho 제외"), True))

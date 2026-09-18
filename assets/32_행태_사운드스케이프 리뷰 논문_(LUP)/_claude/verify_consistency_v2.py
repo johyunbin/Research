@@ -108,11 +108,10 @@ def main():
     chk("PRISMA 최종 포함 113", "n = 113" in pf)
     chk("PRISMA 인용추적 포함 18", re.search(r"## 2\. 인용 추적 경로.*?질적 종합 포함 \.+ n = 18", pf, re.S) is not None)  # prisma_flow.md 는 build_prisma_flow_md.py 생성본
 
-    figs = ["Fig1_PRISMA", "Fig2_Forest", "Fig3_EvidenceMap", "Fig4_Direction",
-            "Fig5_Methods", "Fig6_Framework", "Fig7_GeoTime", "Fig8_Quality"]
+    figs = ["Fig1_PRISMA", "Fig2_Forest", "Fig4_DirectionMap", "Fig6_Framework", "Fig7_GeoTime", "Fig8_Quality"]   # 2026-09-18 D11: 8종 → 6종
     miss = [f"{f}.{e}" for f in figs for e in ("png", "pdf")
             if not os.path.exists(os.path.join(BASE, "figures", f"{f}.{e}"))]
-    chk("Figure 8종 × PNG/PDF", not miss, ", ".join(miss) if miss else "16개 파일")
+    chk("Figure 6종 × PNG/PDF", not miss, ", ".join(miss) if miss else "12개 파일")
 
     print(f"=== 정합성 검증 v2 — 통과 {len(P)} / 실패 {len(F)} ===\n")
     for x in P:

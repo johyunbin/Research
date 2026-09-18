@@ -80,13 +80,43 @@ NEW_REFS = {
     "higgins2003":   "10.1136/bmj.327.7414.557",         # I² 25/50/75% 해석 기준 (BMJ)
     # r6 2026-09-18: 9월 추가 전문평가로 MA4 에 편입된 연구(uid 80) — 3.4절 결과 서술에서 개별 인용
     "yu2008":        "10.1121/1.2821955",                # uid 80 상관 (JASA) · Crossref 확인 대상
+    # r7 2026-09-18 최종 검토 4단계: 1.3 측정 방법 예시(코퍼스 연구), 4.7 밀도–음압 예측식, 4.6 표본 공유 묶음 — DOI = appendix_b_crossref_all.json
+    "wogan2024":     "10.1016/j.heliyon.2024.e27918",     # uid 1005 Strava 자전거 통행
+    "gao2025":       "10.1016/j.tra.2025.104586",         # uid 1110 SVI 표본점
+    "meng2015":      "10.1016/j.scitotenv.2014.12.060",   # uid CT0001 군중밀도–LAeq
+    "zhao2018":      "10.3390/app8122524",                # uid 480 밀도–SPL
+    "yu2009":        "10.1121/1.3183377",                 # uid 104
+    "yu2010":        "10.1016/j.apacoust.2010.02.005",    # uid 123
+    "campbell2020":  "10.1136/bmj.l6890",                 # SWiM 지침(2.7 방향 집계)
 }
 
 # DOI 가 없는 1차 출처(표준·보고서·단행본) — 서지를 직접 적는다
 NEW_MANUAL = {}
 
+# ★ 2026-09-18 최종 검토 D7: 포함 연구 113편 전부를 참고문헌에 싣는다 — build_appendix.py 가 Table B1 에
+#   {{inc_<uid>}} 자리표시를 넣고 uid→DOI 를 fulltext/included_refs_map.json 에 기록한다(본문 미인용분만).
+_INC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fulltext", "included_refs_map.json")
+if os.path.exists(_INC):
+    import json as _json
+    NEW_REFS.update(_json.load(open(_INC, encoding="utf-8")))
+_INCM = _INC.replace("included_refs_map.json", "included_refs_manual.json")
+if os.path.exists(_INCM):
+    import json as _json
+    NEW_MANUAL.update(_json.load(open(_INCM, encoding="utf-8")))
+
 # Crossref 레코드의 표기 오류 보정(고유명사·중복 페이지 표기만 — 내용은 건드리지 않는다)
+# 포함 연구 서지(D7) — Crossref 레코드의 저자 누락·오분할 보정(원문 1쪽 byline 으로 확인)
+AUTHOR_FIX.update({
+    "inc_1191":    "Sun Q, Cheng Q, Tian J, Zhou Y",   # Crossref 저자 비어 있음(JEPPM)
+    "inc_1242":    "Ren X, Li Y, Liu H, Tognia M",    # Crossref 저자 비어 있음(LAF) — 원문 1쪽 byline
+})
 STRING_FIX = {
+    "inc_602":  [("Young Hong J, Yong Jeon J.", "Hong JY, Jeon JY.")],   # given/family 뒤바뀜
+    "inc_OAS0041": [("Korea Institute of Design Research Society, Shi YX.", "Shi YX.")],   # 학회명이 저자로
+    "inc_OAS0157": [("ADEJUBE SA.", "Adejube SA.")],   # 전부 대문자
+    "inc_709":  [("Shr Y(", "Shr YH")],          # given "Yau‐Huo (Jimmy)" 가 "Y(" 로 잘림
+    "inc_1202": [("Hou H(", "Hou H")],           # given "Huiying (Cynthia)"
+    "inc_1191": [("2026. doi:", "2026;16(3):2025-228. doi:")],   # 권호·논문번호 누락(원문 머리글)
     "sterne2011": [("343:d4002-d4002", "343:d4002")],   # page 필드가 동일값 중복
     "nielbo2013": [("2013:040059-040059", "2013;19:040059")],  # Crossref 에 권호 누락(POMA 19)
 }
@@ -163,6 +193,7 @@ def build_bib(order, refs):
             v = AUTHOR_FIX[k] + ". " + v.lstrip(". ")
         for a, b in STRING_FIX.get(k, []):
             v = v.replace(a, b)
+        v = re.sub(r"\s+", " ", v).replace("?.", "?").strip()   # Crossref 제목의 줄바꿈·"?." 이중 구두점
         out.append((i, v)); fetched.append((k, doi, v))
         time.sleep(0.35)
     return out, fetched
@@ -179,12 +210,15 @@ def main():
     print(f"[읽음] 본문 인용 토큰 {len(TOKEN.findall(body))}개소 · 서지 {len(refs)}건")
 
     body = apply_inserts(body)
-    body, order, num = renumber(body, refs)
+    # 부록(tail)의 인용 토큰도 번호를 받는다 — 참고문헌 뒤에 오므로 본문 번호 다음으로 이어진다(D7).
+    SPLIT = "\n<<REFSPLIT>>\n"
+    joined, order, num = renumber(body + SPLIT + tail, refs)
+    body, tail = joined.split(SPLIT)
     bib, fetched = build_bib(order, refs)
 
     # ── 검증 ────────────────────────────────────────────────────────
     used = set()
-    for tok in re.findall(r"\[\d+(?:,\d+)*\]", body):
+    for tok in re.findall(r"\[\d+(?:,\d+)*\]", body + tail):
         used |= {int(x) for x in tok[1:-1].split(",")}
     expect = set(range(1, len(order) + 1))
     if used != expect:

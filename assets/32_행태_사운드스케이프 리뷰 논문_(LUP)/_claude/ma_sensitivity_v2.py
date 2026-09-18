@@ -196,6 +196,19 @@ def main():
         r["tier"] = qual.get(r["uid"], "?"); r["route"] = "db-search"
     L.append(line("⑥ MA1 +481(음악 포함)", rec("MA1 보행속도", "⑥ 481 포함", walk_all, "노출·행태 이질")))
 
+    # ── 2026-09-18 최종 검토(방법 심사 M-M1·M-M2·M-M3) 추가 축 ─────────────────
+    # ⑧ MA4 부호 재코딩: CT0126(LAeq ↔ 발성 노력)은 '나쁜 소리 → 부담이 커진 행태'라 실질 방향이 반대 → z 부호 반전
+    corr_sign = [dict(r, g=(-r["g"] if r["uid"] == "CT0126" else r["g"])) for r in corr]
+    L.append(line("⑧ MA4 부호 재코딩(CT0126 반전)",
+                  rec("MA4 지각-행태 상관", "⑧ 부호 재코딩", corr_sign, "실질 방향 기준 부호 규약", True), True))
+    # ⑨ MA3 설계효과: 영상 발췌 단위 표본(931·1069)의 분산을 ×1.5·×2 로 보수적으로 부풀림(917 에 ×1.7 을 적용한 전례)
+    for f in (1.5, 2.0):
+        soc_de = [dict(r, v=(r["v"] * f if r["uid"] in ("931", "1069") else r["v"])) for r in soc]
+        L.append(line(f"⑨ MA3 설계효과 ×{f:g}", rec("MA3 사회적 상호작용", f"⑨ 설계효과 ×{f:g}", soc_de, "발췌 단위 분산 보정")))
+    # ⑩ MA3 대비 프레임 분리(규약 §2): (P) 자연음 vs 소음 = 931·1069 · (N) 조용 vs 소음 = 14·CT0025 — 각 k=2, 탐색적
+    L.append(line("⑩ MA3 (P) 자연음 대비만", rec("MA3 사회적 상호작용", "⑩ 프레임 P", [r for r in soc if r["uid"] in ("931", "1069")], "k=2 탐색적")))
+    L.append(line("⑩ MA3 (N) 조용 대비만", rec("MA3 사회적 상호작용", "⑩ 프레임 N", [r for r in soc if r["uid"] in ("14", "CT0025")], "k=2 탐색적")))
+
     with open(os.path.join(MA, "ma_sensitivity_v2.csv"), "w", newline="",
               encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["cluster", "analysis", "k", "est", "lo", "hi", "p",

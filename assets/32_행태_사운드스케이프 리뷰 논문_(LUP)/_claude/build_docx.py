@@ -70,7 +70,9 @@ CAPTIONS = {
         f"comprised backward and forward citation searching of the {_FD['prisma']['ct']['seeds']} "
         "studies included or retained for sensitivity analysis through database searching, and a "
         "supplementary search of OpenAlex for records not indexed in the three databases. Records from "
-        "citation searching were prefiltered by an automated title-level filter before screening."),
+        "citation searching were prefiltered by an automated title-level filter before screening. "
+        "The other-methods column combines citation searching and the supplementary index search; the two "
+        "identification totals of 2,073 records coincide."),
     "Fig2_Forest": (
         "Forest plots of the four behavioural clusters: (a) walking speed, (b) staying or dwell time, "
         "(c) social interaction and (d) sound–behaviour correlation. Squares show the effect size of "
@@ -82,24 +84,20 @@ CAPTIONS = {
         "Effect sizes are Hedges' g in panels (a)–(c) and r in panel (d). Triangles mark studies "
         "retrieved by citation searching. Heterogeneity (I² and Q) and the p value of the pooled effect "
         "are given below each panel; prediction intervals and sensitivity analyses are given in Table 3."),
-    "Fig3_EvidenceMap": (
-        "Evidence map of behavioural domain by sound source. Each cell gives the number of included "
-        "studies that examined the combination, and darker shading indicates more studies. A study "
-        "contributes to every combination it examined, so cell counts do not sum to the number of "
-        "included studies."),
-    "Fig4_Direction": (
-        "Direction of the relationship examined, by behavioural domain. Bars show the number of "
-        "study × behavioural-domain records classified as forward (acoustic environment to behaviour), "
-        "both, or reverse (behaviour or activity to acoustic environment or soundscape). The percentage "
-        "to the right of each bar is the share of reverse records among forward and reverse records."),
-    "Fig5_Methods": (
-        "Behavioural measurement methods used in the included studies, by publication period. "
-        "G1 = self-report; G2 = systematic observation; G3 = sensing, GPS, video or big-data "
-        "measurement of behaviour. Studies that used more than one method are counted in each "
-        "corresponding series."),
+    "Fig4_DirectionMap": (
+        "(a) Direction of the relationship examined, by behavioural domain. Bars show the number of "
+        "study–domain pairs classified as forward (acoustic environment to behaviour), both, or reverse "
+        "(behaviour or activity to acoustic environment or soundscape); the percentage to the right of each "
+        "bar is the share of reverse pairs among forward and reverse pairs. (b) Evidence map of behavioural "
+        "domain by sound source. Each cell gives the number of study–domain pairs that examined the "
+        "combination, with the number of pairs whose main finding was in the hypothesised direction "
+        "(Section 3.4) in parentheses; darker shading indicates more pairs. A study contributes to every "
+        "combination it examined, so cell counts do not sum to the number of included studies. "
+        "Other / unspecified = sound source not specified or outside the six categories."),
     "Fig6_Framework": (
         "Reciprocal evidence framework linking context, acoustic environment, soundscape "
-        "appraisal, and observable behaviour. Spatial, physical, and socio-cultural context "
+        "appraisal, and observable behaviour. The figure summarises the structure of the available "
+        "evidence and does not represent a demonstrated closed causal feedback loop. Spatial, physical, and socio-cultural context "
         "shapes the acoustic environment and moderates how acoustic conditions are interpreted "
         "and acted upon. Acoustic conditions may influence observable behaviour directly or "
         "through soundscape appraisal. Behaviour and activity can, in turn, modify the acoustic "
@@ -113,7 +111,10 @@ CAPTIONS = {
         "for each country, less frequent countries are grouped as Other (number of countries in "
         f"parentheses), and the {dict(_FD['geo']['countries']).get('Not reported', 0)} studies that did "
         "not report the country are not shown. (b) Number of studies by publication year and direction "
-        "of the relationship examined; studies published before 2010 are combined in the first bar."),
+        "of the relationship examined; studies published before 2010 are combined in the first bar. "
+        "(c) Behavioural measurement methods used in the included studies, by publication period. "
+        "G1 = self-report; G2 = systematic observation; G3 = sensing, GPS, video or big-data measurement "
+        "of behaviour. Studies that used more than one method are counted in each corresponding series."),
     "Fig8_Quality": (
         "Methodological quality of the included studies appraised with MMAT 2018. (a) Number of "
         "studies rated high (4–5 criteria met), moderate (3) or low (0–2) in each MMAT study category. "
@@ -858,7 +859,12 @@ def main():
             emit(doc, F, "tbl_cap", txt)
         elif txt.startswith("*Note.*"):             # 표 주석(LUP 예시의 표 구성) — 캡션 서식
             emit(doc, F, "tbl_cap", txt)
-            _append_clone(doc, F.tbl_after)
+            # ★ 사용자 ver1(2026-09-18): 표 주석 바로 뒤에 그림이 오면 빈 문단을 두지 않는다(Table 1 → Fig. 2)
+            k = i
+            while k < len(lines) and not lines[k].strip():
+                k += 1
+            if not (k < len(lines) and lines[k].strip().startswith("<<FIG:")):
+                _append_clone(doc, F.tbl_after)
         else:
             if re.match(r"^([-*]|\d+\.)\s+", txt):
                 listish += 1

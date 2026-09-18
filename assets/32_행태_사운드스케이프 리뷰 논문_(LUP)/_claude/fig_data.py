@@ -31,6 +31,8 @@ SOURCES = [
     ("Music / added", r"music|음악|speaker|스피커|broadcast|audio|APS|audible.*signal|masking"),
     ("Human / crowd", r"crowd|human sound|voice|conversation|대화|군중|footstep|발소리|people sound|speech"),
     ("Aircraft", r"aircraft|airport|항공|비행"),
+    # ★ 2026-09-18 최종 검토 D-J: 2.5 정의의 일곱째 범주(기타·미상)를 그림에도 싣는다 — 패턴 없음(어느 범주에도 안 걸린 레코드)
+    ("Other / unspecified", None),
 ]
 
 
@@ -53,21 +55,31 @@ def main():
     # ── Fig 3: 도메인 × 음원 ─────────────────────────────────────────
     def srcs(r):
         blob = f"{r['exposure']} {r['title']}".lower()
-        hit = [n for n, p in SOURCES if re.search(p, blob, re.I)]
+        hit = [n for n, p in SOURCES if p and re.search(p, blob, re.I)]
         if len(hit) > 1 and "General noise" in hit:
             hit = [h for h in hit if h != "General noise"]
-        return hit or ["Other"]
+        return hit or ["Other / unspecified"]
 
-    grid = defaultdict(Counter)
+    # ★ 2026-09-18 D2: 결과 방향 코딩(SWiM 방향 집계, direction_coding_merged.csv)에서 조합별로
+    #   "가설 방향의 결과를 보고했는가"를 읽어 셀마다 병기한다(양방향 연구는 순·역 어느 행이든 supports 면 지지).
+    sup = defaultdict(set)
+    for c in rd(os.path.join("direction_coding", "direction_coding_merged.csv")):
+        if c["finding_code"] == "supports":
+            sup[c["uid"]].add(c["domain"].strip().lower())
+    grid, gsup = defaultdict(Counter), defaultdict(Counter)
     for r in inc:
         for d in (x.strip().lower() for x in (r["behaviour_domain"] or "").split(";")):
             if d:
                 for s in srcs(r):
                     grid[d][s] += 1
+                    if d in sup[r["uid"]]:
+                        gsup[d][s] += 1
     D["evidence_map"] = {
         "rows": [DOM_EN[d] for d in DOMAINS],
         "cols": [n for n, _ in SOURCES],
         "cells": [[grid[d][s] for s, _ in SOURCES] for d in DOMAINS],
+        "cells_supports": [[gsup[d][s] for s, _ in SOURCES] for d in DOMAINS],
+        "n_other_records": sum(grid[d]["Other / unspecified"] for d in DOMAINS),
     }
     D["n_aircraft_records"] = sum(grid[d]["Aircraft"] for d in DOMAINS)
     D["n_aircraft_studies"] = sum(1 for r in inc if "Aircraft" in srcs(r))

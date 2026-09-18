@@ -6,13 +6,13 @@
 | Berkouk et al. (2020) | Algeria | Street | Observation | natural vs traffic sound | 54 | Low | +0.23 [−0.31, +0.76] |
 | **Staying / dwell time (Hedges' g; positive = longer stay)** | | | | | | | |
 | Aletta et al. (2016) | UK | Campus | Field experiment | music vs no music | 596 | High | +0.39 [+0.19, +0.59] |
-| Ba et al. (2020) | China | Street | Field experiment | music vs no sound | 97 | Moderate | +0.61 [+0.21, +1.02] |
-| Fu et al. (2026) | China | Mixed | Mixed | natural sound index (per-unit adjusted OR) | 241 | Moderate | +0.21 [+0.07, +0.36] |
+| Ba et al. (2020) | China | Street | Field experiment | music vs no sound | 97† | Moderate | +0.61 [+0.21, +1.02] |
+| Fu et al. (2026) | China | Mixed | Mixed | natural sound index (per-unit adjusted OR) | 241§ | Moderate | +0.21 [+0.07, +0.36] |
 | **Social interaction (Hedges' g; positive = more interaction)** | | | | | | | |
-| Chen & Kang (2023) | China | Park | Field experiment | natural vs noise (group interaction) | 73 | Moderate | +0.98 [+0.49, +1.46] |
-| Chen et al. (2024) | China | Residential | Field experiment | natural vs noise (paired interaction) | 146 | High | +0.55 [+0.22, +0.88] |
-| Moser (1988) | France | Street | Field experiment | quiet vs roadworks noise (helping) | 250 | High | +0.43 [+0.13, +0.73] |
-| Mathews & Canon (1975) ▲ | NR | Street | Field experiment | quiet vs lawnmower noise (helping) | 80 | Moderate | +1.07 [+0.45, +1.69] |
+| Chen & Kang (2023) | China | Park | Field experiment | natural vs noise (group interaction) | 73‡ | Moderate | +0.98 [+0.49, +1.46] |
+| Chen et al. (2024) | China | Residential | Field experiment | natural vs noise (paired interaction) | 146‡ | High | +0.55 [+0.22, +0.88] |
+| Moser (1988) | France | Street | Field experiment | quiet vs roadworks noise (helping) | 250§ | High | +0.43 [+0.13, +0.73] |
+| Mathews & Canon (1975) ▲ | NR | Street | Field experiment | quiet vs lawnmower noise (helping) | 80§ | Moderate | +1.07 [+0.45, +1.69] |
 | **Sound–behaviour correlation (r; acoustic or perceptual measure, either direction)** | | | | | | | |
 | Guo et al. (2024) | China | Park | Survey | pleasantness with static behaviour | 419 | Moderate | +0.56 [+0.49, +0.63] |
 | Zhou et al. (2026) | China | Street | Mixed | natural sound events with queuing | 315 | Low | +0.21 [+0.10, +0.31] |

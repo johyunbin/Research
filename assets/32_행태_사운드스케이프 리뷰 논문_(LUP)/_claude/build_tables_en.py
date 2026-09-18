@@ -52,7 +52,7 @@ def table1():
     #   코딩값으로 통일한다(9/17 검토 §4 #1·#2 — 원문 자유서술에 정규식을 돌린 옛 집계는 부록 B 와 다른 체계였다).
     #   Table 1 은 부록 B 의 설계 범주를 묶어 보여 준다: field experiment + quasi-experiment → 현장·자연실험,
     #   observational(센서·빅데이터 포함) → 현장 관찰. 세팅은 부록 B 와 같은 단일 범주(복수 세팅 = Mixed / multiple).
-    DES_MAP = {"field experiment": "Field or natural experiment", "quasi-experiment": "Field or natural experiment",
+    DES_MAP = {"field experiment": "Field or quasi-experiment", "quasi-experiment": "Field or quasi-experiment",
                "lab experiment": "Laboratory / VR experiment", "mixed": "Mixed methods (observation + survey)",
                "survey": "Survey", "observational": "Field observation (incl. sensor / big data)",
                "qualitative": "Qualitative", "NR": "Not reported"}

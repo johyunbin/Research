@@ -9,7 +9,7 @@
 | **Study design** | | |
 | Mixed methods (observation + survey) | 38 | 34% |
 | Survey | 25 | 22% |
-| Field or natural experiment | 21 | 19% |
+| Field or quasi-experiment | 21 | 19% |
 | Field observation (incl. sensor / big data) | 13 | 12% |
 | Qualitative | 10 | 9% |
 | Laboratory / VR experiment | 5 | 4% |

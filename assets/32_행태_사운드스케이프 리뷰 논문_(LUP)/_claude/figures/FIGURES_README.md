@@ -1,4 +1,4 @@
-# Paper32 — Figure 세트 (투고용, 2026-08-03)
+# Paper32 — Figure 세트 (투고용, 2026-08-03 · 2026-09-18 D11 로 8종 → 6종: 구 Fig 3·4·5 파일은 old/)
 
 생성 = `../make_figures.py` (matplotlib, 300 dpi, PNG+PDF 동시 출력). 라벨 전부 영문(투고 대비).
 수치 출처는 각 항목의 근거 파일과 1:1 대응 — 그림만 보고도 재현 가능.
@@ -7,11 +7,9 @@
 |---|---|---|---|
 | **Fig1_PRISMA** | Methods | PRISMA 2020 흐름도 (2,073 → 1,316 → 189 → 100 → 81) | `../fulltext/prisma_flow.md` |
 | **Fig2_Forest** | Results | 4개 클러스터 forest plot (보행속도·체류·사회·상관) | `../fulltext/ma/ma_summary.md` |
-| **Fig3_EvidenceMap** | Results | 행태 도메인 × 음원 히트맵 (5×6) | `../fulltext/evidence_map.md` |
-| **Fig4_Direction** | Results | 방향(forward/reverse/both) × 도메인 누적막대 | 동일 |
-| **Fig5_Methods** | Results/Discussion | 측정방법 세대 × 시기 (RQ3) | 동일 |
+| **Fig4_DirectionMap** | Results (3.7·3.9) | (a) 방향(forward/reverse/both) × 도메인 누적막대 + (b) 행태 도메인 × 음원 히트맵(5×7, 괄호 = 가설 방향 결과 수) | `fig_data.json`·`direction_coding_merged.csv` |
 | **Fig6_Framework** | Discussion(종합) | 개념 프레임워크 — 양방향 루프 + 관여경사 + 측정3세대 | `../fulltext/ma/ma_summary.md`·`quality_summary.md`·`evidence_map.md` |
-| **Fig7_GeoTime** | Limitations | 국가 분포 + 연도×방향 | `../fulltext/geo_time_counts.csv` |
+| **Fig7_GeoTime** | Limitations | (a) 국가 분포 + (b) 연도×방향 + (c) 측정방법 세대 × 시기 | `../fulltext/geo_time_counts.csv` |
 | **Fig8_Quality** | Results (RoB) | MMAT 2018 범주별 등급 + 문항별 판정 | `../fulltext/quality_all.csv`·`quality_detail_all.csv` |
 
 Fig1은 `../make_fig1_prisma_v2.py`(2갈래판이 정본 — `make_figures.py`의 구 `fig_prisma()`는 비활성화),

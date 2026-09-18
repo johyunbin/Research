@@ -7,7 +7,7 @@ Paper32 — 논문 Figure 2~5 (투고용 영문 라벨, 300 dpi)
   정본이 갱신돼도 그림이 옛 숫자를 그렸다(Fig 5 는 102편, Fig 6 은 81편 기준이었다).
 
 판형: Elsevier 2단 폭 190 mm ≈ 7.48 in 기준. 종횡비는 내용에 맞춰 정한다.
-출력: figures/Fig2_Forest · Fig3_EvidenceMap · Fig4_Direction · Fig5_Methods (png+pdf)
+출력: figures/Fig2_Forest · Fig4_DirectionMap[(a) 방향 + (b) 증거 지도] (png+pdf) — 측정 방법 패널은 make_fig7_geo_time.py (c)
 """
 import sys, os, json, math
 import numpy as np
@@ -183,13 +183,15 @@ def fig_forest():
 
 
 # ═══════════════════ Fig 3: Evidence map ═══════════════════
-def fig_evidence_map():
+def draw_evidence_map(ax):
     em = D["evidence_map"]
     M = np.array(em["cells"], float)
-    fig, ax = plt.subplots(figsize=(W2, 2.75))
     norm = plt.Normalize(vmin=0, vmax=M.max())
     ax.imshow(M, cmap=T.SEQ, aspect="auto", norm=norm)
-    ax.set_xticks(range(len(em["cols"]))); ax.set_xticklabels(em["cols"], fontsize=8)
+    # 7열이 되면서 라벨이 맞닿아 두 줄로 접는다
+    ax.set_xticks(range(len(em["cols"])))
+    ax.set_xticklabels([c.replace(" / ", " /\n").replace("Natural sounds", "Natural\nsounds")
+                        .replace("General noise", "General\nnoise") for c in em["cols"]], fontsize=8)
     ax.set_yticks(range(len(em["rows"]))); ax.set_yticklabels(em["rows"], fontsize=8)
     ax.tick_params(length=0)
     ax.set_xticks(np.arange(-.5, len(em["cols"]), 1), minor=True)
@@ -199,21 +201,20 @@ def fig_evidence_map():
     for s in ax.spines.values():
         s.set_visible(False)
     # 컬러바는 뺐다 — 모든 칸에 정확한 값이 인쇄돼 있어 중복 장식이다.
+    S = np.array(em["cells_supports"], int)   # 가설 방향의 결과를 보고한 조합 수(D2) — "n (s)"
     for i in range(M.shape[0]):
         for j in range(M.shape[1]):
             v = int(M[i, j])
-            ax.text(j, i, str(v), ha="center", va="center", fontsize=8.5,
+            ax.text(j, i, (f"{v} ({S[i, j]})" if v else "0"), ha="center", va="center", fontsize=8,
                     color=T.ink_on(T.SEQ(norm(M[i, j]))),
                     fontweight=("bold" if v == 0 else "normal"))
-    fig.tight_layout()
-    save(fig, "Fig3_EvidenceMap")
+    ax.set_title("(b)  Evidence map: behavioural domain by sound source", fontsize=9, loc="left", pad=8, fontweight="bold")
 
 
 # ═══════════════════ Fig 4: Direction ═══════════════════
-def fig_direction():
+def draw_direction(ax):
     d = D["direction"]
     y = np.arange(len(d["rows"]))[::-1]
-    fig, ax = plt.subplots(figsize=(W2, 2.65))
     h = 0.62
     SEG = [("Forward (sound → behaviour)", d["forward"], T.BLUE),
            ("Both", d["both"], T.NEUT),
@@ -233,46 +234,25 @@ def fig_direction():
     ax.set_yticks(y); ax.set_yticklabels(d["rows"], fontsize=8.5)
     ax.set_xlim(0, max(a + b + c for a, b, c in
                        zip(d["forward"], d["both"], d["reverse"])) * 1.22)
-    ax.set_xlabel("study × behavioural-domain records", fontsize=8)
+    ax.set_xlabel("study–domain pairs", fontsize=8)
     ax.tick_params(length=0)
     ax.xaxis.set_visible(False)               # 값이 전부 인쇄돼 있어 눈금이 중복이다
     for s in ("top", "right", "left", "bottom"):
         ax.spines[s].set_visible(False)
     ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=3, fontsize=7.5,
               handlelength=1.1, columnspacing=1.5, handletextpad=0.5)
-    fig.tight_layout()
-    save(fig, "Fig4_Direction")
+    ax.set_title("(a)  Direction of the relationship examined", fontsize=9, loc="left", pad=20, fontweight="bold")
 
 
-# ═══════════════════ Fig 5: Measurement generations ═══════════════════
-def fig_methods():
-    g = D["generations"]
-    x = np.arange(len(g["bands"])); w = 0.26
-    # 세대는 순서형 — 3색이 아니라 한 hue 의 3단 램프(밝음→어두움 = G1→G3)
-    SER = [("G1  Self-report", g["G1"], T.ORD3[0]),
-           ("G2  Systematic observation", g["G2"], T.ORD3[1]),
-           ("G3  Sensing · GPS · video", g["G3"], T.ORD3[2])]
-    fig, ax = plt.subplots(figsize=(W2, 2.65))
-    for i, (lab, vals, col) in enumerate(SER):
-        pos = x + (i - 1) * w
-        ax.bar(pos, vals, w * 0.9, color=col, label=lab)
-        for p, v in zip(pos, vals):
-            if v:
-                ax.text(p, v + 0.8, str(v), ha="center", fontsize=7.8, color=INK)
-    ax.set_xticks(x); ax.set_xticklabels(g["bands"], fontsize=8.5)
-    ax.set_ylim(0, max(max(v) for _, v, _ in SER) * 1.20)
-    ax.set_ylabel("studies (n)", fontsize=8)
-    ax.tick_params(length=0)
-    ax.grid(axis="y"); ax.set_axisbelow(True)
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
-    ax.legend(loc="upper left", fontsize=7.5, handlelength=1.1, handletextpad=0.5)
-    ax.margins(x=0.06)
+# ★ 2026-09-18 최종 검토 D11: 방향(구 Fig. 5)과 증거 지도(구 Fig. 7)를 한 그림의 두 패널로(그림 8종 → 6종)
+def fig_direction_map():
+    fig, axes = plt.subplots(2, 1, figsize=(W2, 5.3), gridspec_kw={"height_ratios": [0.95, 1.1], "hspace": 0.38})
+    draw_direction(axes[0]); draw_evidence_map(axes[1])
     fig.tight_layout()
-    save(fig, "Fig5_Methods")
+    save(fig, "Fig4_DirectionMap")
 
 
 if __name__ == "__main__":
     print(f"Figures → {FIG}")
-    fig_forest(); fig_evidence_map(); fig_direction(); fig_methods()
+    fig_forest(); fig_direction_map()
     print("완료 (Fig1·6·7·8 은 각 전용 스크립트)")

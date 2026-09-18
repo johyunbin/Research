@@ -93,8 +93,9 @@ def main():
     # ★ v2: 정사각 2단 적층 → **가로 병렬**. (a)는 최대 막대(중국) 하나가 축을 지배해
     #   오른쪽이 텅 비었었다 — 폭을 (a) 40 : (b) 60 으로 나눠 빈 공간을 없앤다.
     #   주황 화살표 주석은 장식이라 뺐다. 중국 막대는 진한 단계로, 라벨은 수치에 병기.
-    fig, axes = plt.subplots(1, 2, figsize=(T.W_FULL, 3.0),
-                             gridspec_kw={"width_ratios": [1.0, 1.45], "wspace": 0.52})
+    # ★ 2026-09-18 D11: (c) 측정 방법 × 시기 패널을 더해 그림 수를 줄인다(구 Fig. 6 → Fig. 2c)
+    fig, axes = plt.subplots(1, 3, figsize=(T.W_FULL, 3.0),
+                             gridspec_kw={"width_ratios": [1.0, 1.3, 1.0], "wspace": 0.5})
 
     # (a) 국가 — 'Not reported'는 순위에서 빼고 캡션으로 보고
     ax = axes[0]
@@ -163,7 +164,32 @@ def main():
     ax.set_title("(b)  Year and direction", fontsize=9, loc="left", pad=8,
                  fontweight="bold")
 
-    fig.subplots_adjust(left=0.155, right=0.985, top=0.90, bottom=0.09)
+    # (c) 측정 방법 × 시기 — fig_data.json generations(Table 1 measure_gen 단일 출처)
+    import json
+    g = json.load(open(os.path.join(FIG, "fig_data.json"), encoding="utf-8"))["generations"]
+    ax = axes[2]
+    xg = np.arange(len(g["bands"])); wg = 0.26
+    SER = [("G1 Self-report", g["G1"], T.ORD3[0]), ("G2 Observation", g["G2"], T.ORD3[1]),
+           ("G3 Sensing, GPS, video", g["G3"], T.ORD3[2])]
+    for i, (lab, vals, col) in enumerate(SER):
+        pos = xg + (i - 1) * wg
+        ax.bar(pos, vals, wg * 0.9, color=col, label=lab, zorder=3)
+        for p_, v in zip(pos, vals):
+            if v:
+                ax.text(p_, v + 0.8, str(v), ha="center", fontsize=7, color=T.INK2)
+    # 기간 라벨은 짧게 — 세 칸에 "2010–2019" 전체를 적으면 서로 겹친다
+    short = {"≤2009": "≤2009", "2010–2019": "2010–19", "2020–2026": "2020–26"}
+    ax.set_xticks(xg); ax.set_xticklabels([short.get(b, b) for b in g["bands"]], fontsize=7.5)
+    ax.margins(x=0.08)
+    ax.set_ylim(0, max(max(v) for _, v, _ in SER) * 1.30)
+    ax.set_ylabel("studies (n)", fontsize=8)
+    ax.tick_params(length=0); ax.grid(axis="y", zorder=0); ax.set_axisbelow(True)
+    for s in ("top", "right"):
+        ax.spines[s].set_visible(False)
+    ax.legend(loc="upper left", fontsize=6.8, handlelength=1.0, handletextpad=0.4, borderpad=0.2, labelspacing=0.3)
+    ax.set_title("(c)  Measurement method", fontsize=9, loc="left", pad=8, fontweight="bold")
+
+    fig.subplots_adjust(left=0.115, right=0.99, top=0.90, bottom=0.10)
     for ext in ("png", "pdf"):
         fig.savefig(os.path.join(FIG, f"Fig7_GeoTime.{ext}"), dpi=300)
     plt.close(fig)
