@@ -48,13 +48,27 @@ def table1():
             s = s.split("(")[0].strip()
         return [nm for nm, p in pats if re.search(p, s)]
 
+    # ★ 2026-09-18 최종 검토 1b: 설계·세팅 집계를 부록 B(build_appendix.py)와 같은 원천인 table1_v2.csv 의
+    #   코딩값으로 통일한다(9/17 검토 §4 #1·#2 — 원문 자유서술에 정규식을 돌린 옛 집계는 부록 B 와 다른 체계였다).
+    #   Table 1 은 부록 B 의 설계 범주를 묶어 보여 준다: field experiment + quasi-experiment → 현장·자연실험,
+    #   observational(센서·빅데이터 포함) → 현장 관찰. 세팅은 부록 B 와 같은 단일 범주(복수 세팅 = Mixed / multiple).
+    DES_MAP = {"field experiment": "Field or natural experiment", "quasi-experiment": "Field or natural experiment",
+               "lab experiment": "Laboratory / VR experiment", "mixed": "Mixed methods (observation + survey)",
+               "survey": "Survey", "observational": "Field observation (incl. sensor / big data)",
+               "qualitative": "Qualitative", "NR": "Not reported"}
+    SET_MAP = {"street": "Street", "park": "Park", "square": "Square / plaza", "campus": "Campus",
+               "residential": "Residential open space", "waterfront": "Waterfront", "recreation": "Recreation area",
+               "lab(outdoor scene)": "Laboratory (outdoor scene)", "mixed": "Mixed / multiple settings"}
     des, setc, ctry, per, gen, dirn = Counter(), Counter(), Counter(), Counter(), Counter(), Counter()
     q = Counter()
     for r in inc:
-        hit = bucket(r["design"], DES, head=True)
-        des[hit[0] if hit else "Other / not reported"] += 1
-        for b in bucket(r["setting"], SET) or ["Other"]:
-            setc[b] += 1
+        row = t1.get(r["uid"])
+        if not row:
+            sys.exit(f"table1_v2.csv 에 {r['uid']} 없음")
+        if row["design"] not in DES_MAP or row["setting"] not in SET_MAP:
+            sys.exit(f"Table 1 분류 어휘 밖: {r['uid']} design={row['design']!r} setting={row['setting']!r}")
+        des[DES_MAP[row["design"]]] += 1
+        setc[SET_MAP[row["setting"]]] += 1
         cs = norm_countries(r["country"])
         for c in (cs or ["Not reported"]):
             ctry[c] += 1
@@ -84,7 +98,7 @@ def table1():
          "| Characteristic | Studies | % |\n|---|---|---|\n"]
     L += blk("Publication period", per, ["≤2009", "2010–2019", "2020–2026"])
     L += blk("Study design", des)
-    L += blk("Setting", setc, note=" †")
+    L += blk("Setting", setc)   # 2026-09-18: 단일 범주 집계(부록 B 와 동일) — † 아님
     top = [k for k, v in ctry.most_common(8)]
     L += blk("Country", ctry, top, note=" †")
     L.append(f"| Other countries (n = {len(ctry) - len(top)}) | "

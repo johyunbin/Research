@@ -7,21 +7,23 @@
 | 2010–2019 | 26 | 23% |
 | 2020–2026 | 80 | 71% |
 | **Study design** | | |
-| Mixed observation + survey | 39 | 35% |
-| Survey | 29 | 26% |
+| Mixed methods (observation + survey) | 38 | 34% |
+| Survey | 25 | 22% |
 | Field or natural experiment | 21 | 19% |
-| Field observation | 8 | 7% |
-| Sensor / big data | 6 | 5% |
-| Other / not reported | 5 | 4% |
+| Field observation (incl. sensor / big data) | 13 | 12% |
+| Qualitative | 10 | 9% |
 | Laboratory / VR experiment | 5 | 4% |
-| **Setting** † | | |
-| Street | 49 | 43% |
-| Park | 43 | 38% |
-| Square / plaza | 16 | 14% |
-| Other | 8 | 7% |
-| Waterfront | 8 | 7% |
-| Campus | 7 | 6% |
-| Residential open space | 6 | 5% |
+| Not reported | 1 | 1% |
+| **Setting** | | |
+| Street | 40 | 35% |
+| Park | 33 | 29% |
+| Mixed / multiple settings | 12 | 11% |
+| Square / plaza | 8 | 7% |
+| Campus | 5 | 4% |
+| Laboratory (outdoor scene) | 5 | 4% |
+| Recreation area | 4 | 4% |
+| Residential open space | 3 | 3% |
+| Waterfront | 3 | 3% |
 | **Country** † | | |
 | China | 48 | 42% |
 | Germany | 9 | 8% |

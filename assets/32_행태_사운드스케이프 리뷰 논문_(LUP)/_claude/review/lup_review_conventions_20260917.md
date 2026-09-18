@@ -24,6 +24,8 @@
 | 심사 | **이중 익명** — 표지(저자·소속·사사·이해상충·교신 주소)와 익명 원고를 따로 제출 |
 | 생성형 AI | 원고 작성 과정에서 AI 도구를 썼다면 **투고 시 선언 필수**, 참고문헌 앞 별도 절("Declaration of generative AI and AI-assisted technologies in the manuscript preparation process"). 문법·맞춤법·참고문헌 확인용 기본 도구는 제외 |
 | 자료 | Option C — 자료 저장소에 공개하고 인용·링크, 불가하면 사유 진술. Data statement 필수 |
+| 그림(artwork) ⟳2026-09-18 추가 | Guide for Authors 는 Elsevier 공통 artwork 지침으로 위임(브라우저 확인). Elsevier 지침: 형식 EPS·PDF·TIFF·JPEG(또는 Office 파일) · 해상도 halftone 300 dpi·combination 500 dpi·line art 1000 dpi · 폭 single 90 mm·1.5 column 140 mm·double 190 mm(최소 30 mm) · 글자 인쇄 크기 7 pt(첨자 6 pt 이상) · 색공간 RGB · 그림마다 별도 파일, 본문에 전부 인용, 등장 순 번호 |
+| 리뷰 유형 재확인 ⟳2026-09-18 | §2.3 Review Articles 원문: "typically between 6000 and 10,000 words in length, including references and tables" · "follow APA 6th Edition guidelines (Section 6.26) for referencing documents included in your analysis" · "explicitly indicate the originality and need for the review, cover a wide and international range of literature and provide a brief assessment of previously published reviews". 참고: Research Papers 는 4,000–8,000 단어·참고문헌 25–60건 권장(리뷰에는 미적용) |
 
 ## 2. Zhang et al. (2025) 구성 — 같은 분야 메타분석 예시
 | 요소 | 내용 |
