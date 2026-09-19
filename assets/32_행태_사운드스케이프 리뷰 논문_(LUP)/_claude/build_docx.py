@@ -29,8 +29,13 @@ from docx.text.paragraph import Paragraph
 sys.stdout.reconfigure(encoding="utf-8")
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
-SRC = os.path.join(ROOT, "01_논문작업",
-                   sys.argv[1] if len(sys.argv) > 1 else "Manuscript_KO.md")
+_ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+ANONYMOUS = "--anonymous" in sys.argv       # 투고용 익명 원고: 서론부터 참고문헌까지(표지·초록·선언부는 별도 파일로 낸다)
+OUT_PATH = None
+if "--out" in sys.argv:
+    OUT_PATH = sys.argv[sys.argv.index("--out") + 1]
+    _ARGS = [a for a in _ARGS if a != OUT_PATH]
+SRC = os.path.join(ROOT, "01_논문작업", _ARGS[0] if _ARGS else "Manuscript_KO.md")
 FIGDIR = os.path.join(BASE, "figures")
 TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver3.docx")
 #   ver1(2026-09-17 서론 점검본): 본문 양쪽 정렬 · 절/소절 제목 앞 빈 줄
@@ -722,7 +727,8 @@ def main():
             i += 1
             continue
         if st_ln.startswith("# "):                                   # 논문 제목
-            emit(doc, F, "title", st_ln[2:])
+            if not ANONYMOUS:
+                emit(doc, F, "title", st_ln[2:])
             i += 1
             continue
         if st_ln.startswith("## "):
@@ -730,12 +736,20 @@ def main():
             if name == "Author information":        # 경계 마커 — 지면에 싣지 않는다
                 mode = "front"
             elif name == "Abstract":
+                if ANONYMOUS:
+                    mode = "skip"
+                    i += 1
+                    continue
                 if mode == "front" and "address" in F.pPr and not _is_spacer(_last(doc)):
                     emit(doc, F, "fm_gap")                  # 교신 주소 뒤 빈 줄(사용자 ver7)
                 _append_clone(doc, F.brk["abstract"])
                 emit(doc, F, "abs_head", "ABSTRACT")
                 mode = "abstract"; n_head += 1
             elif name == "Declarations":            # 경계 마커 — 결론 뒤 선언부
+                if ANONYMOUS:
+                    mode = "skip"
+                    i += 1
+                    continue
                 _append_clone(doc, F.brk["decl"])
                 mode, decl_started = "decl", False
             elif name == "References":
@@ -750,8 +764,8 @@ def main():
                 emit(doc, F, "h1", name)
                 mode = "supp"; n_head += 1
             else:
-                first = mode == "abstract"
-                if first and "intro" in F.brk:      # 사용자 ver6: 서론 앞 쪽 나눔 없음
+                first = mode in ("abstract", "skip")
+                if first and "intro" in F.brk and not ANONYMOUS:      # 사용자 ver6: 서론 앞 쪽 나눔 없음
                     _append_clone(doc, F.brk["intro"])
                 heading(doc, F, "h1", name, gap=not first)
                 mode = "body"; n_head += 1
@@ -817,6 +831,8 @@ def main():
                 buf.append(lines[i].strip()); i += 1
         txt = " ".join(buf)
 
+        if mode == "skip" or (ANONYMOUS and mode == "front"):
+            continue
         if mode == "front":
             if SUPER.match(txt):                         # ¹ 소속
                 emit(doc, F, "affil", txt)
@@ -841,7 +857,11 @@ def main():
             else:
                 emit(doc, F, "decl_body", txt)
         elif mode == "refs":
-            emit(doc, F, "ref", txt)
+            pr = emit(doc, F, "ref", txt)
+            if txt.startswith("References marked with"):   # 별표 안내문(APA) — 서지가 아니므로 내어쓰기를 뺀다
+                ind = pr._p.pPr.find(qn("w:ind")) if pr._p.pPr is not None else None
+                if ind is not None:
+                    pr._p.pPr.remove(ind)
         elif re.match(r"^\*\*RQ\d\.\*\*", txt):
             emit(doc, F, "rq", txt)
         elif CAPTION.match(txt):
@@ -893,6 +913,11 @@ def main():
     ver = 0
     while ver in taken:
         ver += 1
+    if OUT_PATH:                                   # 투고 폴더용 파일 등 — 지정한 곳에만 쓰고 구판 이관은 하지 않는다
+        doc.save(OUT_PATH)
+        print(f"[완료] 문단 {len(doc.paragraphs)} · 표 {n_tbl} · 절제목 {n_head} · 그림 {n_fig}" + (" · 익명 원고" if ANONYMOUS else ""))
+        print(f"[저장] {OUT_PATH}")
+        return OUT_PATH
     out = os.path.join(outdir, f"Manuscript_{tag}_{day}_ver{ver}.docx")
     doc.save(out)
     # ★ 구판 자동 격리: 방금 만든 것을 뺀 같은 태그의 ver 빌드는 old/ 로 옮긴다

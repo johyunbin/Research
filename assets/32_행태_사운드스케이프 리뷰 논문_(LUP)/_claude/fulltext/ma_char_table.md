@@ -5,7 +5,7 @@
 | Franěk et al. (2019) | Czechia | Street | Field experiment | birdsong vs city noise (Exp 1 and 2) | 101 | Low | −0.62 [−1.12, −0.12] |
 | Berkouk et al. (2020) | Algeria | Street | Observation | natural vs traffic sound | 54 | Low | +0.23 [−0.31, +0.76] |
 | **Staying / dwell time (Hedges' g; positive = longer stay)** | | | | | | | |
-| Aletta et al. (2016) | UK | Campus | Field experiment | music vs no music | 596 | High | +0.39 [+0.19, +0.59] |
+| Aletta, Lepore, et al. (2016) | UK | Campus | Field experiment | music vs no music | 596 | High | +0.39 [+0.19, +0.59] |
 | Ba et al. (2020) | China | Street | Field experiment | music vs no sound | 97† | Moderate | +0.61 [+0.21, +1.02] |
 | Fu et al. (2026) | China | Mixed | Mixed | natural sound index (per-unit adjusted OR) | 241§ | Moderate | +0.21 [+0.07, +0.36] |
 | **Social interaction (Hedges' g; positive = more interaction)** | | | | | | | |

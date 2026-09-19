@@ -43,7 +43,7 @@ FOREST_LABEL = {
     "461": "Franěk et al. (2018)",
     "532": "Franěk et al. (2019)",
     "617": "Berkouk et al. (2020)",
-    "323": "Aletta et al. (2016)",
+    "323": "Aletta, Lepore, et al. (2016)",   # APA: 같은 해의 Aletta, Kang, & Axelsson (2016) 과 구별
     "665": "Ba et al. (2020)",
     "1280": "Fu et al. (2026)",
     "931": "Chen & Kang (2023)",

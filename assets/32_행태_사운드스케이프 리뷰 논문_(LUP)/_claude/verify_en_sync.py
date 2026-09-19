@@ -3,7 +3,7 @@
 Paper32 — 영문본 기계 대조 (KO 정본 ↔ Manuscript_EN.md)
 
 영문본은 한글 정본에서 파생되므로, 수치를 다시 계산하지 않고 **단위(문단)별 동치**를 본다.
-  ① 숫자 다중집합(정수·소수·%·부호) ② 인용 토큰 [n] ③ 통계 기호 표기(*g* 등) ④ Fig./Table/Appendix 참조
+  ① 숫자 다중집합(정수·소수·%·부호) ② 인용: 저자–연도(APA) — 단위마다 저자 성의 다중집합이 같아야 한다(연도는 ①이 본다) ③ 통계 기호 표기(*g* 등) ④ Fig./Table/Appendix 참조
   ⑤ 전역: 한글 잔존 · 긴 대시 · 금지 표현 · AI 언급 위치 ⑥ 번역 대상이 아닌 줄이 바이트 동일한가
   ⑦ 단어 수(초록·절별·표·참고문헌) → translation/wordcount_en.md
 사용: python verify_en_sync.py            (불일치가 있으면 exit 1)
@@ -18,6 +18,11 @@ EN_MD = os.path.join(BASE, "..", "01_논문작업", "Manuscript_EN.md")
 HANGUL = re.compile(r"[가-힣]")
 NUM = re.compile(r"(?<![A-Za-z])[+\-]?\d[\d,]*(?:\.\d+)?%?")
 CITE = re.compile(r"\[\d+(?:,\s?\d+)*\]")
+# APA 변환(2026-09-20) 뒤: 참고문헌의 저자 성(apa/refs_apa.json)이 본문에 나온 횟수를 단위별로 맞춘다
+_REFS = os.path.join(BASE, "apa", "refs_apa.json")
+SURNAMES = sorted({a for r in json.load(open(_REFS, encoding="utf-8")) for a in r["authors"][:6]} if os.path.exists(_REFS) else [],
+                  key=len, reverse=True)
+SURNAME_RE = re.compile(r"(?<![A-Za-zÀ-ž])(" + "|".join(re.escape(x) for x in SURNAMES) + r")(?![A-Za-zÀ-ž])") if SURNAMES else None
 STAT = re.compile(r"\*[A-Za-zτ]{1,2}\*[²]?")
 REF = re.compile(r"(?:Fig\.|Table|Appendix|Supplementary Material|보충자료)\s?[A-Z]?\d*[a-c]?")
 MONTHS = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
@@ -74,6 +79,10 @@ def main():
             miss = list((+miss).elements()); extra = list((ne - nk).elements())
             if miss or extra:
                 problems.append(f"{tag} 숫자: EN 에 없음 {miss} · EN 에만 {extra}")
+        if SURNAME_RE is not None:
+            nk, ne = collections.Counter(SURNAME_RE.findall(k)), collections.Counter(SURNAME_RE.findall(e))
+            if nk != ne:
+                problems.append(f"{tag} 인용 저자: EN 에 없음 {list((nk - ne).elements())} · EN 에만 {list((ne - nk).elements())}")
         ck, ce = collections.Counter(c.replace(" ", "") for c in CITE.findall(k)), collections.Counter(c.replace(" ", "") for c in CITE.findall(e))
         if ck != ce:
             problems.append(f"{tag} 인용: EN 에 없음 {list((ck - ce).elements())} · EN 에만 {list((ce - ck).elements())}")
