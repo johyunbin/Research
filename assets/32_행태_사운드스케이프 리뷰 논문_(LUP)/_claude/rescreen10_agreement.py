@@ -52,8 +52,8 @@ def main():
         if dec not in NEW_MAP:
             problems.append(f"ID {no}: 판정 없음 또는 형식 오류({dec!r})")
             continue
-        if dec == "exclude" and not code.startswith("EX"):
-            problems.append(f"ID {no}: Exclude 인데 배제 코드 없음")
+        # ★ 2026-09-19: 배제 코드는 선택 입력 — 주지표(넘김 vs 배제 κ)는 코드 없이 계산된다.
+        #   코드가 한 건도 없으면 보조 지표(배제 코드 일치)는 "기록하지 않음"으로 보고한다.
         rows.append((no, NEW_MAP[dec], code, row[col["Title"]]))
     if problems:
         print("미완성 항목:")
@@ -90,8 +90,9 @@ def main():
          f"- 일치율 {po2:.1%} · Cohen's κ = {k2:.2f} (95% CI {ci2[0]:.2f} to {ci2[1]:.2f}) · PABAK = {pabak:.2f}", "",
          "## 보조 지표", "",
          f"- 3수준(Include/Uncertain/Exclude) 일치율 {po3:.1%} · κ = {k3:.2f} (95% CI {ci3[0]:.2f} to {ci3[1]:.2f})",
-         f"- 둘 다 배제한 {len(both_ex)}건의 배제 코드 일치 {code_agree}건"
-         + (f" ({code_agree / len(both_ex):.1%})" if both_ex else ""), "",
+         (f"- 둘 다 배제한 {len(both_ex)}건의 배제 코드 일치 {code_agree}건"
+          + (f" ({code_agree / len(both_ex):.1%})" if both_ex else "")) if any(c for _, _, c, _ in rows)
+         else f"- 배제 코드는 재판정에서 기록하지 않았다(둘 다 배제 {len(both_ex)}건 — 코드 일치는 산출하지 않음)", "",
          "## 넘김/배제 불일치 레코드", ""]
     if disagree:
         L += ["| ID | 원 판정 | 재판정 | 제목 |", "|---|---|---|---|"]
