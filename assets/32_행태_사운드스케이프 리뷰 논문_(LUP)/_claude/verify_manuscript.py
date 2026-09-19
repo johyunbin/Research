@@ -122,7 +122,7 @@ def main():
     rev_pct = round(dirn["reverse"] / (dirn["forward"] + dirn["reverse"]) * 100)
     must = {f"코퍼스 {facts['최종 포함 96']}": rf"\b{facts['최종 포함 96']}\b",
             f"DB 갈래 {n_db}": rf"\b{n_db}\b", f"인용추적 {n_ct}": rf"\b{n_ct}\b",
-            f"보조검색 {n_oas}": rf"보조 색인 경로에서는[^\n]*{n_oas}편을 포함했다",
+            f"보조검색 {n_oas}": rf"보조 색인 (?:경로|검색)에서는[^\n]*{n_oas}편을 포함했다",
             f"현장·자연실험 비율 {round(fe / len(inc) * 100)}%": rf"(?<!\d){round(fe / len(inc) * 100)}%",
             # (2026-09-19 분량 절감: 3.1 의 '인용 추적 기여율 20%' 문장을 뺐다 — 필수 항목에서 제외)
             f"역방향 비율 {rev_pct}%": rf"(?<!\d){rev_pct}%"}
@@ -147,7 +147,9 @@ def main():
         if fj[key].get("back_r"):
             est, lo, hi = math.tanh(est), math.tanh(lo), math.tanh(hi)
         want = f"= {f2(est)}, 95% CI [{f2(lo)}, {f2(hi)}]"
-        if want not in ms:
+        # 2026-09-19 재작성본은 "*g* = +0.68(95% CI [...]" 처럼 괄호로 잇기도 한다 — 값이 같으면 통과
+        want_alt = f"= {f2(est)}(95% CI [{f2(lo)}, {f2(hi)}]"
+        if want not in ms and want_alt not in ms:
             ma_bad.append(f"{nm} '{want}' — 원고 본문에 없음")
         if f"*p* = {p['p']:.3f}" not in ms:
             ma_bad.append(f"{nm} p = {p['p']:.3f} — 원고 본문에 없음")
@@ -168,7 +170,8 @@ def main():
     m3 = sorted([r for r in raw if r["cluster"].startswith("MA3") and r["analysis"].startswith("LOO")],
                 key=lambda r: r["est"])
     low = f"*g* = {f2(m3[0]['est'])}, *p* = {m3[0]['p']:.3f}"
-    if low not in ms:
+    low_alt = f"*g* = {f2(m3[0]['est'])}(*p* = {m3[0]['p']:.3f})"
+    if low not in ms and low_alt not in ms:
         ma_bad.append(f"MA3 LOO 최저 '{low}' — 3.5절에 없음")
 
     # 원고의 Table 2·3 이 생성본(build_ma_char_table.py · build_ma_sensitivity_table.py)과 같은가

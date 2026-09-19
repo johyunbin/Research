@@ -26,59 +26,59 @@
 
 [14] Zhang R, Ma H, Wang C, Zhang Y, Kang J. The associations between landscape elements and soundscape perception: A meta-analysis. Landscape and Urban Planning. 2025;263:105463. doi:10.1016/j.landurbplan.2025.105463
 
-[15] Wogan R, Kennedy J. Crowdsourced cycling data applications to estimate noise pollution exposure during urban cycling. Heliyon. 2024;10:e27918. doi:10.1016/j.heliyon.2024.e27918
+[15] Franěk M, Režný L, Šefara D, Cabal J. Effect of Traffic Noise and Relaxations Sounds on Pedestrian Walking Speed. International Journal of Environmental Research and Public Health. 2018;15:752. doi:10.3390/ijerph15040752
 
-[16] Gao M, Fang C. Decoding the impact of audiovisual street environment features on cycling volumes: Insights from street view imagery and machine learning. Transportation Research Part A: Policy and Practice. 2025;199:104586. doi:10.1016/j.tra.2025.104586
+[16] Franěk M, Režný L, Šefara D, Cabal J. Effect of birdsongs and traffic noise on pedestrian walking speed during different seasons. PeerJ. 2019;7:e7711. doi:10.7717/peerj.7711
 
-[17] Huang D, Tian M, Yuan L. Sustainable design of running friendly streets: Environmental exposures predict runnability by Volunteered Geographic Information and multilevel model approaches. Sustainable Cities and Society. 2023;89:104336. doi:10.1016/j.scs.2022.104336
+[17] Chen X, Kang J. Natural sounds can encourage social interactions in urban parks. Landscape and Urban Planning. 2023;239:104870. doi:10.1016/j.landurbplan.2023.104870
 
-[18] Wang Y, Wu Y, Qin T, Van de Weghe N, Huang H. Assessing the impact of urban soundscapes on physical activity: insights from a systematic review. Cities & Health. 2026:1-26. doi:10.1080/23748834.2026.2683259
+[18] Chen X, Kang J, Wang M. The impact of the community's sound environment on social interactions among residents. Building and Environment. 2024;266:112094. doi:10.1016/j.buildenv.2024.112094
 
-[19] Buxton RT, Pearson AL, Allou C, Fristrup K, Wittemyer G. A synthesis of health benefits of natural sounds and their distribution in national parks. Proceedings of the National Academy of Sciences. 2021;118. doi:10.1073/pnas.2013097118
+[19] Wogan R, Kennedy J. Crowdsourced cycling data applications to estimate noise pollution exposure during urban cycling. Heliyon. 2024;10:e27918. doi:10.1016/j.heliyon.2024.e27918
 
-[20] Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021:n71. doi:10.1136/bmj.n71
+[20] Gao M, Fang C. Decoding the impact of audiovisual street environment features on cycling volumes: Insights from street view imagery and machine learning. Transportation Research Part A: Policy and Practice. 2025;199:104586. doi:10.1016/j.tra.2025.104586
 
-[21] Culbert JH, Hobert A, Jahn N, Haupka N, Schmidt M, Donner P, et al. Reference coverage analysis of OpenAlex compared to Web of Science and Scopus. Scientometrics. 2025;130:2475-2492. doi:10.1007/s11192-025-05293-3
+[21] Huang D, Tian M, Yuan L. Sustainable design of running friendly streets: Environmental exposures predict runnability by Volunteered Geographic Information and multilevel model approaches. Sustainable Cities and Society. 2023;89:104336. doi:10.1016/j.scs.2022.104336
 
-[22] Hong QN, Fàbregues S, Bartlett G, Boardman F, Cargo M, Dagenais P, et al. The Mixed Methods Appraisal Tool (MMAT) version 2018 for information professionals and researchers. Education for Information. 2018;34:285-291. doi:10.3233/efi-180221
+[22] Wang Y, Wu Y, Qin T, Van de Weghe N, Huang H. Assessing the impact of urban soundscapes on physical activity: insights from a systematic review. Cities & Health. 2026:1-26. doi:10.1080/23748834.2026.2683259
 
-[23] Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020:l6890. doi:10.1136/bmj.l6890
+[23] Buxton RT, Pearson AL, Allou C, Fristrup K, Wittemyer G. A synthesis of health benefits of natural sounds and their distribution in national parks. Proceedings of the National Academy of Sciences. 2021;118. doi:10.1073/pnas.2013097118
 
-[24] Hedges LV. Distribution Theory for Glass's Estimator of Effect size and Related Estimators. Journal of Educational Statistics. 1981;6:107-128. doi:10.3102/10769986006002107
+[24] Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021:n71. doi:10.1136/bmj.n71
 
-[25] Chinn S. A simple method for converting an odds ratio to effect size for use in meta-analysis. Statistics in Medicine. 2000;19:3127-3131. doi:10.1002/1097-0258(20001130)19:22<3127::aid-sim784>3.0.co;2-m
+[25] Culbert JH, Hobert A, Jahn N, Haupka N, Schmidt M, Donner P, et al. Reference coverage analysis of OpenAlex compared to Web of Science and Scopus. Scientometrics. 2025;130:2475-2492. doi:10.1007/s11192-025-05293-3
 
-[26] Hartung J, Knapp G. On tests of the overall treatment effect in meta‐analysis with normally distributed responses. Statistics in Medicine. 2001;20:1771-1782. doi:10.1002/sim.791
+[26] Hong QN, Fàbregues S, Bartlett G, Boardman F, Cargo M, Dagenais P, et al. The Mixed Methods Appraisal Tool (MMAT) version 2018 for information professionals and researchers. Education for Information. 2018;34:285-291. doi:10.3233/efi-180221
 
-[27] Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327:557-560. doi:10.1136/bmj.327.7414.557
+[27] Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, et al. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ. 2020:l6890. doi:10.1136/bmj.l6890
 
-[28] Higgins JPT, Thompson SG, Spiegelhalter DJ. A Re-Evaluation of Random-Effects Meta-Analysis. Journal of the Royal Statistical Society Series A: Statistics in Society. 2009;172:137-159. doi:10.1111/j.1467-985x.2008.00552.x
+[28] Hedges LV. Distribution Theory for Glass's Estimator of Effect size and Related Estimators. Journal of Educational Statistics. 1981;6:107-128. doi:10.3102/10769986006002107
 
-[29] Sterne JAC, Sutton AJ, Ioannidis JPA, Terrin N, Jones DR, Lau J, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ. 2011;343:d4002. doi:10.1136/bmj.d4002
+[29] Chinn S. A simple method for converting an odds ratio to effect size for use in meta-analysis. Statistics in Medicine. 2000;19:3127-3131. doi:10.1002/1097-0258(20001130)19:22<3127::aid-sim784>3.0.co;2-m
 
-[30] Jin T, Lu J, Shao Y. Exploring the Impact of Visual and Aural Elements in Urban Parks on Human Behavior and Emotional Responses. Land. 2024;13:1468. doi:10.3390/land13091468
+[30] Hartung J, Knapp G. On tests of the overall treatment effect in meta‐analysis with normally distributed responses. Statistics in Medicine. 2001;20:1771-1782. doi:10.1002/sim.791
 
-[31] Joo HE, Clark JAG, Kremer P, Aronson MFJ. Socio-environmental drivers of human-nature interactions in urban green spaces. Urban Ecosystems. 2024;27:2397-2413. doi:10.1007/s11252-024-01593-3
+[31] Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327:557-560. doi:10.1136/bmj.327.7414.557
 
-[32] Beeco JA, Hallo JC, Baldwin ED, McGuire FA. An Examination of the Guided Night Hiking Experience in Parks and Protected Areas. Journal of Park and Recreation Administration. 2011;29(4):72-88.
+[32] Higgins JPT, Thompson SG, Spiegelhalter DJ. A Re-Evaluation of Random-Effects Meta-Analysis. Journal of the Royal Statistical Society Series A: Statistics in Society. 2009;172:137-159. doi:10.1111/j.1467-985x.2008.00552.x
 
-[33] Peng Z, Liu W, Teng M, Zhang Y, Keyhani AB, Wang P. Multisensory Interactions in Greenway Plazas of Differing Openness and Effects on User Behaviors. Urban Science. 2026;10:60. doi:10.3390/urbansci10010060
+[33] Sterne JAC, Sutton AJ, Ioannidis JPA, Terrin N, Jones DR, Lau J, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ. 2011;343:d4002. doi:10.1136/bmj.d4002
 
-[34] Franěk M, Režný L, Šefara D, Cabal J. Effect of Traffic Noise and Relaxations Sounds on Pedestrian Walking Speed. International Journal of Environmental Research and Public Health. 2018;15:752. doi:10.3390/ijerph15040752
+[34] Jin T, Lu J, Shao Y. Exploring the Impact of Visual and Aural Elements in Urban Parks on Human Behavior and Emotional Responses. Land. 2024;13:1468. doi:10.3390/land13091468
 
-[35] Franěk M, Režný L, Šefara D, Cabal J. Effect of birdsongs and traffic noise on pedestrian walking speed during different seasons. PeerJ. 2019;7:e7711. doi:10.7717/peerj.7711
+[35] Joo HE, Clark JAG, Kremer P, Aronson MFJ. Socio-environmental drivers of human-nature interactions in urban green spaces. Urban Ecosystems. 2024;27:2397-2413. doi:10.1007/s11252-024-01593-3
 
-[36] Berkouk D, Bouzir TAK, Maffei L, Masullo M. Examining the Associations between Oases Soundscape Components and Walking Speed: Correlation or Causation?. Sustainability. 2020;12:4619. doi:10.3390/su12114619
+[36] Beeco JA, Hallo JC, Baldwin ED, McGuire FA. An Examination of the Guided Night Hiking Experience in Parks and Protected Areas. Journal of Park and Recreation Administration. 2011;29(4):72-88.
 
-[37] Aletta F, Lepore F, Kostara-Konstantinou E, Kang J, Astolfi A. An Experimental Study on the Influence of Soundscapes on People’s Behaviour in an Open Public Space. Applied Sciences. 2016;6:276. doi:10.3390/app6100276
+[37] Peng Z, Liu W, Teng M, Zhang Y, Keyhani AB, Wang P. Multisensory Interactions in Greenway Plazas of Differing Openness and Effects on User Behaviors. Urban Science. 2026;10:60. doi:10.3390/urbansci10010060
 
-[38] Ba M, Kang J, Li Z. The effects of sounds and food odour on crowd behaviours in urban public open spaces. Building and Environment. 2020;182:107104. doi:10.1016/j.buildenv.2020.107104
+[38] Berkouk D, Bouzir TAK, Maffei L, Masullo M. Examining the Associations between Oases Soundscape Components and Walking Speed: Correlation or Causation?. Sustainability. 2020;12:4619. doi:10.3390/su12114619
 
-[39] Fu Y, Zhang N, Gao Q, Dai H, Chen Q, Gao W. Research on the Effect of Rural Composite Environments on the Spatiotemporal Behavior and Perception of the Elderly: A Case Study of Qingdao, China. Buildings. 2026;16:1973. doi:10.3390/buildings16101973
+[39] Aletta F, Lepore F, Kostara-Konstantinou E, Kang J, Astolfi A. An Experimental Study on the Influence of Soundscapes on People’s Behaviour in an Open Public Space. Applied Sciences. 2016;6:276. doi:10.3390/app6100276
 
-[40] Chen X, Kang J. Natural sounds can encourage social interactions in urban parks. Landscape and Urban Planning. 2023;239:104870. doi:10.1016/j.landurbplan.2023.104870
+[40] Ba M, Kang J, Li Z. The effects of sounds and food odour on crowd behaviours in urban public open spaces. Building and Environment. 2020;182:107104. doi:10.1016/j.buildenv.2020.107104
 
-[41] Chen X, Kang J, Wang M. The impact of the community's sound environment on social interactions among residents. Building and Environment. 2024;266:112094. doi:10.1016/j.buildenv.2024.112094
+[41] Fu Y, Zhang N, Gao Q, Dai H, Chen Q, Gao W. Research on the Effect of Rural Composite Environments on the Spatiotemporal Behavior and Perception of the Elderly: A Case Study of Qingdao, China. Buildings. 2026;16:1973. doi:10.3390/buildings16101973
 
 [42] Moser G. Urban stress and helping behavior: Effects of environmental overload and noise on behavior. Journal of Environmental Psychology. 1988;8:287-298. doi:10.1016/s0272-4944(88)80035-5
 
@@ -86,28 +86,28 @@
 
 [44] Montes González D, Barrigón Morillas JM, Rey-Gozalo G. Effects of noise on pedestrians in urban environments where road traffic is the main source of sound. Science of The Total Environment. 2023;857:159406. doi:10.1016/j.scitotenv.2022.159406
 
-[45] Franěk M, van Noorden L, Režný L. Tempo and walking speed with music in the urban context. Frontiers in Psychology. 2014;5. doi:10.3389/fpsyg.2014.01361
+[45] Meng Q, Kang J. The influence of crowd density on the sound environment of commercial pedestrian streets. Science of The Total Environment. 2015;511:249-258. doi:10.1016/j.scitotenv.2014.12.060
 
-[46] Franěk M, Režný L. Environmental Features Influence Walking Speed: The Effect of Urban Greenery. Land. 2021;10:459. doi:10.3390/land10050459
+[46] Yu L, Kang J. Effects of social, demographical and behavioral factors on the sound level evaluation in urban open spaces. The Journal of the Acoustical Society of America. 2008;123:772-783. doi:10.1121/1.2821955
 
-[47] Deng L, Kang J, Zhao W, Jambrošić K. Cross-National Comparison of Soundscape in Urban Public Open Spaces between China and Croatia. Applied Sciences. 2020;10:960. doi:10.3390/app10030960
+[47] Franěk M, van Noorden L, Režný L. Tempo and walking speed with music in the urban context. Frontiers in Psychology. 2014;5. doi:10.3389/fpsyg.2014.01361
 
-[48] Nguyen TL, Puyoo-Hialle M, Nguyen TTHN. Cultural influences on urban soundscape perception: A comparison of French, Japanese, and Vietnamese participants. Applied Acoustics. 2026;254:111414. doi:10.1016/j.apacoust.2026.111414
+[48] Franěk M, Režný L. Environmental Features Influence Walking Speed: The Effect of Urban Greenery. Land. 2021;10:459. doi:10.3390/land10050459
 
-[49] Papadakis NM, Aletta F, Kang J, Oberman T, Mitchell A, Stavroulakis GE. Translation and cross-cultural adaptation methodology for soundscape attributes – A study with independent translation groups from English to Greek. Applied Acoustics. 2022;200:109031. doi:10.1016/j.apacoust.2022.109031
+[49] Deng L, Kang J, Zhao W, Jambrošić K. Cross-National Comparison of Soundscape in Urban Public Open Spaces between China and Croatia. Applied Sciences. 2020;10:960. doi:10.3390/app10030960
 
-[50] Teo L, Van Elswyk ME, Lau CS, Shanahan CJ. Title-plus-abstract versus title-only first-level screening approach: a case study using a systematic review of dietary patterns and sarcopenia risk to compare screening performance. Systematic Reviews. 2023;12. doi:10.1186/s13643-023-02374-3
+[50] Nguyen TL, Puyoo-Hialle M, Nguyen TTHN. Cultural influences on urban soundscape perception: A comparison of French, Japanese, and Vietnamese participants. Applied Acoustics. 2026;254:111414. doi:10.1016/j.apacoust.2026.111414
 
-[51] Yu L, Kang J. Effects of social, demographical and behavioral factors on the sound level evaluation in urban open spaces. The Journal of the Acoustical Society of America. 2008;123:772-783. doi:10.1121/1.2821955
+[51] Papadakis NM, Aletta F, Kang J, Oberman T, Mitchell A, Stavroulakis GE. Translation and cross-cultural adaptation methodology for soundscape attributes – A study with independent translation groups from English to Greek. Applied Acoustics. 2022;200:109031. doi:10.1016/j.apacoust.2022.109031
 
-[52] Yu L, Kang J. Modeling subjective evaluation of soundscape quality in urban open spaces: An artificial neural network approach. The Journal of the Acoustical Society of America. 2009;126:1163-1174. doi:10.1121/1.3183377
+[52] Teo L, Van Elswyk ME, Lau CS, Shanahan CJ. Title-plus-abstract versus title-only first-level screening approach: a case study using a systematic review of dietary patterns and sarcopenia risk to compare screening performance. Systematic Reviews. 2023;12. doi:10.1186/s13643-023-02374-3
 
-[53] Yu L, Kang J. Factors influencing the sound preference in urban open spaces. Applied Acoustics. 2010;71:622-633. doi:10.1016/j.apacoust.2010.02.005
+[53] Yu L, Kang J. Modeling subjective evaluation of soundscape quality in urban open spaces: An artificial neural network approach. The Journal of the Acoustical Society of America. 2009;126:1163-1174. doi:10.1121/1.3183377
 
-[54] Guski R, Schreckenberg D, Schuemer R. WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Annoyance. International Journal of Environmental Research and Public Health. 2017;14:1539. doi:10.3390/ijerph14121539
+[54] Yu L, Kang J. Factors influencing the sound preference in urban open spaces. Applied Acoustics. 2010;71:622-633. doi:10.1016/j.apacoust.2010.02.005
 
-[55] Basner M, McGuire S. WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep. International Journal of Environmental Research and Public Health. 2018;15:519. doi:10.3390/ijerph15030519
+[55] Guski R, Schreckenberg D, Schuemer R. WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Annoyance. International Journal of Environmental Research and Public Health. 2017;14:1539. doi:10.3390/ijerph14121539
 
-[56] Meng Q, Kang J. The influence of crowd density on the sound environment of commercial pedestrian streets. Science of The Total Environment. 2015;511:249-258. doi:10.1016/j.scitotenv.2014.12.060
+[56] Basner M, McGuire S. WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep. International Journal of Environmental Research and Public Health. 2018;15:519. doi:10.3390/ijerph15030519
 
 [57] Zhao X, Zhang S, Meng Q, Kang J. Influence of Contextual Factors on Soundscape in Urban Open Spaces. Applied Sciences. 2018;8:2524. doi:10.3390/app8122524

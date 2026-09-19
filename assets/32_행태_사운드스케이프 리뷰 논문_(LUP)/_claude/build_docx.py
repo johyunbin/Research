@@ -81,7 +81,7 @@ CAPTIONS = {
         "(a) Number of study–domain pairs classified as forward, both or reverse, by behavioural domain; percentages "
         "give the share of reverse pairs among forward and reverse pairs. (b) Evidence map of behavioural domain by "
         "sound source: each cell gives the number of study–domain pairs, with the number whose main finding was in "
-        "the hypothesised direction (Section 3.4) in parentheses. A study contributes to every combination it "
+        "the hypothesised direction (Section 3.3) in parentheses. A study contributes to every combination it "
         "examined. Other / unspecified = source not specified or outside the six categories."),
     "Fig6_Framework": (
         "Reciprocal evidence framework linking context, acoustic environment, soundscape appraisal and observable "
