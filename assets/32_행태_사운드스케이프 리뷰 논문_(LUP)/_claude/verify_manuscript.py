@@ -124,7 +124,7 @@ def main():
             f"DB 갈래 {n_db}": rf"\b{n_db}\b", f"인용추적 {n_ct}": rf"\b{n_ct}\b",
             f"보조검색 {n_oas}": rf"보조 색인 경로에서는[^\n]*{n_oas}편을 포함했다",
             f"현장·자연실험 비율 {round(fe / len(inc) * 100)}%": rf"(?<!\d){round(fe / len(inc) * 100)}%",
-            f"인용추적 기여율 {round(n_ct / n_db * 100)}%": rf"(?<!\d){round(n_ct / n_db * 100)}%",
+            # (2026-09-19 분량 절감: 3.1 의 '인용 추적 기여율 20%' 문장을 뺐다 — 필수 항목에서 제외)
             f"역방향 비율 {rev_pct}%": rf"(?<!\d){rev_pct}%"}
     missing = [k for k, pat in must.items() if not re.search(pat, ms)]
 

@@ -127,7 +127,11 @@ def split_manuscript(t):
     # 참고문헌 뒤 첫 부록(2026-09-17 보충자료 → 부록 A·B 전환). 구판 원고 호환을 위해 둘 다 찾는다.
     j = t.find("---\n\n## Appendix A")
     if j < 0:
-        j = t.index("---\n\n## Supplementary material")
+        j = t.find("---\n\n## Supplementary material")
+    if j < 0:
+        # ★ 2026-09-19 분량 절감: 부록 A·B·C 를 보충자료로 옮겨 참고문헌이 원고의 끝이다(끝의 구분선 "---" 는 꼬리로 둔다)
+        m = re.search(r"\n---\s*$", t)
+        j = m.start() + 1 if m else len(t)
     return t[:i], t[i:j], t[j:]
 
 

@@ -65,68 +65,41 @@ def _pl(k):
 #   읽는 법(기호·색·단위·집계 규칙)만 쓴다. 결과 해석이나 강조("the clearest gap", "provides the
 #   empirical basis")는 본문 결과·논의 절의 몫이라 캡션에서 뺐다.
 CAPTIONS = {
+    # ★ 2026-09-19 분량 절감: 캡션 733 → 약 370단어(본문·표 주석과 겹치는 설명 삭제)
     "Fig1_PRISMA": (
-        "PRISMA 2020 flow diagram of study identification, screening and inclusion. Other methods "
-        f"comprised backward and forward citation searching of the {_FD['prisma']['ct']['seeds']} "
-        "studies included or retained for sensitivity analysis through database searching, and a "
-        "supplementary search of OpenAlex for records not indexed in the three databases. Records from "
-        "citation searching were prefiltered by an automated title-level filter before screening. "
-        "The other-methods column combines citation searching and the supplementary index search; the two "
-        "identification totals of 2,073 records coincide."),
+        "PRISMA 2020 flow diagram. Other methods combine backward and forward citation searching of the "
+        f"{_FD['prisma']['ct']['seeds']} studies retained from the database search, whose records passed an automated "
+        "title filter before screening, and a supplementary OpenAlex search. The two identification totals of "
+        "2,073 records coincide."),
     "Fig2_Forest": (
-        "Forest plots of the four behavioural clusters: (a) walking speed, (b) staying or dwell time, "
-        "(c) social interaction and (d) sound–behaviour correlation. Squares show the effect size of "
-        "each study, and their size reflects the study's weight in the random-effects model (REML with "
-        "the Hartung–Knapp adjustment); horizontal lines are 95% confidence intervals. Diamonds show the "
-        "pooled estimate and its 95% confidence interval, and the dashed vertical line marks no effect. "
-        "The columns on the right give each effect size with its 95% confidence interval and its "
-        "weight (%). "
-        "Effect sizes are Hedges' g in panels (a)–(c) and r in panel (d). Triangles mark studies "
-        "retrieved by citation searching. Heterogeneity (I² and Q) and the p value of the pooled effect "
-        "are given below each panel; prediction intervals and sensitivity analyses are given in Table 3."),
+        "Forest plots of the four clusters: (a) walking speed, (b) staying, (c) social interaction and "
+        "(d) sound–behaviour correlation. Squares are study effects sized by random-effects weight, with 95% "
+        "confidence intervals; diamonds are pooled estimates (REML with the Hartung–Knapp adjustment). Effect sizes "
+        "are Hedges' g in (a)–(c) and r in (d). Triangles mark studies retrieved by citation searching. Prediction "
+        "intervals and sensitivity analyses are given in Table 3."),
     "Fig4_DirectionMap": (
-        "(a) Direction of the relationship examined, by behavioural domain. Bars show the number of "
-        "study–domain pairs classified as forward (acoustic environment to behaviour), both, or reverse "
-        "(behaviour or activity to acoustic environment or soundscape); the percentage to the right of each "
-        "bar is the share of reverse pairs among forward and reverse pairs. (b) Evidence map of behavioural "
-        "domain by sound source. Each cell gives the number of study–domain pairs that examined the "
-        "combination, with the number of pairs whose main finding was in the hypothesised direction "
-        "(Section 3.4) in parentheses; darker shading indicates more pairs. A study contributes to every "
-        "combination it examined, so cell counts do not sum to the number of included studies. "
-        "Other / unspecified = sound source not specified or outside the six categories."),
+        "(a) Number of study–domain pairs classified as forward, both or reverse, by behavioural domain; percentages "
+        "give the share of reverse pairs among forward and reverse pairs. (b) Evidence map of behavioural domain by "
+        "sound source: each cell gives the number of study–domain pairs, with the number whose main finding was in "
+        "the hypothesised direction (Section 3.4) in parentheses. A study contributes to every combination it "
+        "examined. Other / unspecified = source not specified or outside the six categories."),
     "Fig6_Framework": (
-        "Reciprocal evidence framework linking context, acoustic environment, soundscape "
-        "appraisal, and observable behaviour. The figure summarises the structure of the available "
-        "evidence and does not represent a demonstrated closed causal feedback loop. Spatial, physical, and socio-cultural context "
-        "shapes the acoustic environment and moderates how acoustic conditions are interpreted "
-        "and acted upon. Acoustic conditions may influence observable behaviour directly or "
-        "through soundscape appraisal. Behaviour and activity can, in turn, modify the acoustic "
-        "environment through occupancy and human sound production. The dashed red arrow marks the "
-        "reverse-direction studies in which activity and occupancy were related to soundscape appraisal "
-        "rather than to a measured change in the acoustic environment. Behavioural outcomes are "
-        "organised below the framework along an engagement gradient from avoidance and passing to "
-        "staying, interacting, and appropriating; this gradient is used as a synthesis device and "
-        "is not a validated behavioural scale."),
+        "Reciprocal evidence framework linking context, acoustic environment, soundscape appraisal and observable "
+        "behaviour. It summarises the structure of the available evidence and does not represent a demonstrated "
+        "closed causal feedback loop. The dashed red arrow marks reverse-direction studies in which activity and "
+        "occupancy were related to soundscape appraisal rather than to a measured change in the acoustic environment. "
+        "The engagement gradient is a synthesis device, not a validated behavioural scale."),
     "Fig7_GeoTime": (
-        f"Geographic and temporal distribution of the {_FD['n_included']} included studies. "
-        "(a) Number of studies by country of data collection. Multi-country studies are counted once "
-        "for each country, less frequent countries are grouped as Other (number of countries in "
-        f"parentheses), and the {dict(_FD['geo']['countries']).get('Not reported', 0)} studies that did "
-        "not report the country are not shown. (b) Number of studies by publication year and direction "
-        "of the relationship examined; studies published before 2010 are combined in the first bar. "
-        "(c) Behavioural measurement methods used in the included studies, by publication period. "
-        "G1 = self-report; G2 = systematic observation; G3 = sensing, GPS, video or big-data measurement "
-        "of behaviour. Studies that used more than one method are counted in each corresponding series."),
+        f"Distribution of the {_FD['n_included']} included studies by (a) country of data collection (multi-country "
+        f"studies counted once per country; {dict(_FD['geo']['countries']).get('Not reported', 0)} studies not reporting "
+        "the country are not shown), (b) publication year and direction examined (studies before 2010 combined), and "
+        "(c) behavioural measurement method by period (G1 = self-report; G2 = systematic observation; G3 = sensing, "
+        "GPS, video or big-data measurement; studies using several methods are counted in each)."),
     "Fig8_Quality": (
-        "Methodological quality of the included studies appraised with MMAT 2018. (a) Number of "
-        "studies rated high (4–5 criteria met), moderate (3) or low (0–2) in each MMAT study category. "
-        "(b) Share of studies rated Yes, Can't tell or No on selected items, grouped by the proportion "
-        "of studies meeting the criterion. Item numbers follow MMAT 2018: the first digit is the study "
-        "category (1 = qualitative, 2 = randomised controlled trial, 3 = non-randomised, 4 = quantitative "
-        "descriptive) and the second is the criterion within that category. "
-        "The fraction to the right of each bar is the number of "
-        "studies meeting the criterion over the number of studies to which the item applies. "
-        "Can't tell indicates that the information needed to judge the criterion was not reported."),
+        "Methodological quality appraised with MMAT 2018. (a) Studies rated high (4–5 criteria met), moderate (3) or "
+        "low (0–2) by MMAT category. (b) Share of studies rated Yes, Can't tell or No on selected items; item numbers "
+        "follow MMAT 2018 (first digit = study category, second = criterion), and fractions give studies meeting the "
+        "criterion over studies to which it applies."),
 }
 
 

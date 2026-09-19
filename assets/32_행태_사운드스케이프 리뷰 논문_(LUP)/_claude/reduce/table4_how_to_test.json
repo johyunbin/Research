@@ -1,0 +1,12 @@
+{
+ "L1": "Dwell time and passer-by counts in playback vs no-playback periods at the same spot (matched hours, ≥2 weeks)",
+ "L2": "Before–after observation of interaction and staying with the sound feature on and off; log LAeq and source audibility",
+ "L3": "Route-choice counts on quieter vs louder alternatives with concurrent LAeq (GPS or manual counts, ≥1 week)",
+ "L4": "Scan-sample staying and interaction at the same location during and outside operating hours of the noise source, with LAeq",
+ "L5": "Use counts and activity type on the quiet side vs the exposed side of the same space; LAeq difference logged",
+ "L6": "Density, staying and interaction mapped across zoned areas before and after zoning; concurrent sound-level grid",
+ "L7": "Passage-to-stop conversions and visitor totals during programmed vs unprogrammed hours; sound levels at fixed points",
+ "L8": "Trajectory and detection-time observation at crossings with and without the signal (paired periods)",
+ "L9": "Timed walking speed on the same segment with and without natural-sound exposure; report exposure delivery",
+ "L10": "Conversation distance and self-reported vocal effort at candidate sites with concurrent LAeq"
+}

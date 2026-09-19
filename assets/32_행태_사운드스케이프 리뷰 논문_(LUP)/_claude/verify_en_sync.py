@@ -80,8 +80,11 @@ def main():
         sk, se = collections.Counter(STAT.findall(k)), collections.Counter(STAT.findall(e))
         if sk != se:
             problems.append(f"{tag} 통계 기호: KO {dict(sk)} ↔ EN {dict(se)}")
-        rk = collections.Counter(x.replace("보충자료", "Supplementary Material").replace(" ", "") for x in REF.findall(k))
-        re_ = collections.Counter(x.replace(" ", "") for x in REF.findall(e))
+        # "보충자료(Table S1)" ↔ "Supplementary Table S1" 은 같은 참조다(2026-09-19 보충자료 축소 뒤 표기)
+        k_ref = k.replace("보충자료(Table S", "Table S")
+        e_ref = e.replace("Supplementary Table S", "Table S")
+        rk = collections.Counter(x.replace("보충자료", "Supplementary Material").replace(" ", "") for x in REF.findall(k_ref))
+        re_ = collections.Counter(x.replace(" ", "") for x in REF.findall(e_ref))
         if rk != re_:
             problems.append(f"{tag} 그림·표 참조: KO {dict(rk)} ↔ EN {dict(re_)}")
         if HANGUL.search(e):
