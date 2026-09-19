@@ -159,8 +159,6 @@ Methodological quality is mixed. Of the 113 studies, 25 (22%) were rated high on
 
 <<FIG:Fig8_Quality>>
 
-<<NOGAP>>
-
 ### 3.3 Direction of the reported associations
 
 Most reported findings run as hypothesised. Of the 155 pairs with a forward finding, 144 could be judged, 110 (76%) running that way against 8 the other, with 18 showing no significant association and 8 mixed. The share ran from 87% for staying and 81% for social interaction to 64% for activity. More staying where music was played [41,42,44] and less interaction where noise was higher [45,46,47] are typical of the findings counted here. By MMAT rating it was 89% for studies rated high, 65% for moderate and 78% for low, so it did not fall as methodological quality rose. A study examining both directions contributed a pair to each (Section 2.6), so this tally, which includes studies outside the meta-analyses, differs from the 248 pairs in Section 3.5.

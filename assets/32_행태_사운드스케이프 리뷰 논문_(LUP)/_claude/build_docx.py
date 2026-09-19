@@ -32,7 +32,7 @@ ROOT = os.path.dirname(BASE)
 SRC = os.path.join(ROOT, "01_논문작업",
                    sys.argv[1] if len(sys.argv) > 1 else "Manuscript_KO.md")
 FIGDIR = os.path.join(BASE, "figures")
-TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver2.docx")
+TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver3.docx")
 #   ver1(2026-09-17 서론 점검본): 본문 양쪽 정렬 · 절/소절 제목 앞 빈 줄
 #   ver2(2026-09-17 사용자 ver6 편집본): 3선 표 · 가로 쪽(Table 2·4·B1) · 그림 1·8 재작도 · 서론 앞 쪽 나눔 없음
 #   ver3(2026-09-17 사용자 ver7 최종 수정본, "내가 최종 수정한 버전을 가지고 향후 작업"): 교신저자 블록 복원
@@ -41,6 +41,8 @@ TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver2.d
 #        가로 구역 여백) + Table 2 한 쪽 맞춤(표·주석 10 pt · 열 폭 재배분 · 구역 나눔 문단 간격 0)
 #   20260920_ver2(update_template_20260920_ver2.py): 사용자가 KO ver5 에서 고친 Table 2·3 을 견본으로 교체 —
 #        Table 2 는 11 pt 로 복귀 + 자간 −0.4 pt(한 쪽 유지), Table 3 은 자간 −0.4 pt + 새 열 폭
+#   20260920_ver3(update_template_20260920_ver3.py): 사용자가 KO ver6 에서 그림·표 캡션을 12 pt 로 키움
+#        (Table 2 캡션과 모든 표 주석은 11 pt) — 캡션·주석 서식은 서식본의 그 표 것을 따른다(cap_fmt·note_fmt)
 USER_FIGDIR = os.path.join(FIGDIR, "user")     # 사용자가 다시 그린 그림(원본 = 01_논문작업/Figure.pptx)
 # 열 폭을 서식본 값 대신 내용으로 다시 나누는 표 — 사용자 위임(2026-09-17 "table 3과 4 는 글이 길어서
 # 폭을 조절하는데 한계"): 행 이름·MMAT 열을 줄이면서 폭도 새로 나눈다. 나머지 표는 사용자 폭 그대로.
@@ -187,6 +189,7 @@ class Fmt:
             "rq": at(lambda s: s.startswith("RQ1."), "연구 질문 목록"),   # 글머리 기호 목록(사용자 2026-09-17)
             "fig_cap": at(lambda s: s.startswith("Fig. 1."), "그림 캡션"),
             "tbl_cap": at(lambda s: s.startswith("Table 1."), "표 캡션"),
+            "tbl_note": at(lambda s: s.startswith("Note."), "표 주석"),
             "decl_body": i_decl + 1, "decl_gap": i_decl + 2,
             "ref": at(lambda s: s.startswith("[1] "), "참고문헌"),
         }
@@ -228,7 +231,8 @@ class Fmt:
         body = tpl.element.body
         els = list(body)
         self.tables = []          # (표 라벨, 머리글 서명, 표 요소)
-        self.note_sz = {}         # 표 라벨 → 주석 글꼴 크기(반포인트) — 서식본에서 주석이 캡션과 다른 크기일 때만
+        self.cap_fmt = {}         # 표 라벨 → 그 표 캡션의 (문단 서식, 런 서식) — 사용자가 표마다 크기를 달리 둔다
+        self.note_fmt = {}        # 표 라벨 → 그 표 주석의 (문단 서식, 런 서식)   (ver6: 캡션 12 pt · Table 2 캡션과 주석은 11 pt)
         self.sect_portrait = None  # 세로 구역을 끝내는 문단(견본)
         self.sect_land = {}        # 표 라벨 → 그 표의 가로 구역을 끝내는 문단
         self.fig_w = {}            # 그림 이름 → 삽입 폭(EMU)
@@ -239,16 +243,16 @@ class Fmt:
                 self.tables.append((label, sig, _clean(el)))
                 nt = el.getnext()
                 if nt is not None and nt.tag == qn("w:p") and _text(nt).strip().startswith("Note."):
-                    sz = next((z.get(qn("w:val")) for z in nt.iter(qn("w:sz"))), None)
-                    cap = self.rPr["tbl_cap"].find(qn("w:sz")) if self.rPr["tbl_cap"] is not None else None
-                    if sz and (cap is None or cap.get(qn("w:val")) != sz):
-                        self.note_sz[label] = sz
+                    npp = nt.find(qn("w:pPr"))
+                    self.note_fmt[label] = (_clean(npp) if npp is not None else None, _base_rpr(Paragraph(nt, None)))
                 continue
             if el.tag != qn("w:p"):
                 continue
             m = re.match(r"^(Table [A-Z]?\d+)\.", _text(el).strip())
             if m:
                 label = m.group(1)
+                cpp = el.find(qn("w:pPr"))
+                self.cap_fmt[label] = (_clean(cpp) if cpp is not None else None, _base_rpr(Paragraph(el, None)))
             sp = el.find(qn("w:pPr") + "/" + qn("w:sectPr"))
             if sp is not None:
                 if _landscape(sp):
@@ -378,11 +382,13 @@ def heading(doc, F, role, text, gap=True):
     return emit(doc, F, role, text)
 
 
-def emit(doc, F, role, text=""):
+def emit(doc, F, role, text="", fmt=None):
+    """fmt=(문단 서식, 런 서식)을 주면 역할 견본 대신 그 서식을 쓴다(표별 캡션·주석)."""
     p = doc.add_paragraph()
-    _set_ppr(p, F.pPr[role])
+    pPr, rPr = fmt if fmt is not None else (F.pPr[role], F.rPr[role])
+    _set_ppr(p, pPr)
     if text:
-        add_rich(p, text, F.rPr[role], sup=role in ("author", "affil"))
+        add_rich(p, text, rPr, sup=role in ("author", "affil"))
     return p
 
 
@@ -842,19 +848,9 @@ def main():
             m_lab = re.match(r"^\*\*(Table [A-Z]?\d+)\.\*\*", txt)
             if m_lab:
                 cur_label = m_lab.group(1)
-            emit(doc, F, "tbl_cap", txt)
-        elif txt.startswith("*Note.*"):             # 표 주석(LUP 예시의 표 구성) — 캡션 서식
-            pn = emit(doc, F, "tbl_cap", txt)
-            if cur_label in F.note_sz:              # 서식본에서 글꼴을 줄인 표(Table 2)는 주석도 같은 크기
-                for r in pn._p.iter(qn("w:r")):
-                    rpr = r.find(qn("w:rPr"))
-                    if rpr is None:
-                        rpr = OxmlElement("w:rPr"); r.insert(0, rpr)
-                    for tag in ("w:sz", "w:szCs"):
-                        z = rpr.find(qn(tag))
-                        if z is None:
-                            z = OxmlElement(tag); rpr.append(z)
-                        z.set(qn("w:val"), F.note_sz[cur_label])
+            emit(doc, F, "tbl_cap", txt, fmt=F.cap_fmt.get(cur_label) if m_lab else None)
+        elif txt.startswith("*Note.*"):             # 표 주석(LUP 예시의 표 구성) — 서식본의 그 표 주석 서식
+            emit(doc, F, "tbl_note", txt, fmt=F.note_fmt.get(cur_label))
             # ★ 사용자 ver1(2026-09-18): 표 주석 바로 뒤에 그림이 오면 빈 문단을 두지 않는다(Table 1 → Fig. 2)
             k = i
             while k < len(lines) and not lines[k].strip():

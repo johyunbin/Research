@@ -159,7 +159,7 @@ Seoul, 04763, Republic of Korea
 
 <<FIG:Fig8_Quality>>
 
-<<NOGAP>>
+
 
 ### 3.3 Direction of the reported associations
 

@@ -13,6 +13,12 @@ from docx.shared import Pt, Cm
 from docx.enum.section import WD_ORIENT
 
 sys.stdout.reconfigure(encoding="utf-8")
+# ★ 2026-09-20: 일회성 이관 스크립트 — 다시 돌리지 않는다. 보충자료 docx 는 사용자가 Word 에서 서식을 고쳐 덮어쓴 파일이
+#   정본이다(3선 표 · Times New Roman 12 pt · 세로 → 가로(Table S2) → 세로 구역 · 서지 내어쓰기). 이 스크립트는 끝에서
+#   Supplementary_material_*.docx 를 지우고 새로 만들기 때문에 재실행하면 그 서식이 사라진다.
+#   내용이 바뀌면 사용자 파일 안에서 글자만 고친다(python-docx 로 런 텍스트 교체 — 서식 유지).
+if "--force" not in sys.argv:
+    raise SystemExit("⚠️ 일회성 스크립트 — 보충자료 docx 는 사용자 서식본이 정본이라 다시 만들지 않는다(머리말 참조)")
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
 WORK = os.path.join(BASE, "..", "01_논문작업")
