@@ -143,20 +143,20 @@ def main():
             ("both", T.NEUT, "Both"),
             ("reverse", T.TERRA, "Reverse")]
     x = np.arange(len(span), dtype=float)
-    x[1:] += 0.55                     # 압축 칸과 연도축 사이 시각적 분리
+    x[1:] += 1.15                     # 압축 칸과 연도축 사이 시각적 분리(2026-09-20: "≤'09"와 "'10" 라벨이 맞닿아 간격을 넓힘)
     bottom = np.zeros(len(span))
     for key, col, lab in cats:
         v = np.array([cnt(s, key) for s in span], float)
         ax.bar(x, v, bottom=bottom, width=0.76, color=col, edgecolor=T.SURF,
                linewidth=0.5, label=lab, zorder=3)
         bottom += v
-    ax.axvline(0.78, color=T.GRID, lw=0.9, zorder=1)
+    ax.axvline(1.08, color=T.GRID, lw=0.9, zorder=1)
     ax.set_ylabel("studies (n)", fontsize=8)
     ax.grid(axis="y", zorder=0); ax.set_axisbelow(True)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     ax.set_xticks(x)
-    ax.set_xticklabels(["≤'09"] + [(f"'{t % 100:02d}" if t % 2 == 0 else "")
+    ax.set_xticklabels(["≤'09"] + [(f"'{t % 100:02d}" if t % 2 == 0 and t != CUT else "")
                                    for t in range(CUT, y1 + 1)], fontsize=7.5)
     ax.set_xlim(-0.8, x[-1] + 0.8)
     ax.legend(loc="upper left", fontsize=7.5, ncol=1, handlelength=1.0,
@@ -178,8 +178,9 @@ def main():
             if v:
                 ax.text(p_, v + 0.8, str(v), ha="center", fontsize=7, color=T.INK2)
     # 기간 라벨은 짧게 — 세 칸에 "2010–2019" 전체를 적으면 서로 겹친다
-    short = {"≤2009": "≤2009", "2010–2019": "2010–19", "2020–2026": "2020–26"}
-    ax.set_xticks(xg); ax.set_xticklabels([short.get(b, b) for b in g["bands"]], fontsize=7.5)
+    # 2026-09-20 사용자 지적: "2010–19"와 "2020–26"이 맞닿아 읽기 어렵다 → 두 줄 라벨(시작 연도 / 끝 연도)로 나눈다
+    short = {"≤2009": "≤2009", "2010–2019": "2010–\n2019", "2020–2026": "2020–\n2026"}
+    ax.set_xticks(xg); ax.set_xticklabels([short.get(b, b) for b in g["bands"]], fontsize=7.5, linespacing=1.0)
     ax.margins(x=0.08)
     ax.set_ylim(0, max(max(v) for _, v, _ in SER) * 1.30)
     ax.set_ylabel("studies (n)", fontsize=8)
@@ -189,7 +190,7 @@ def main():
     ax.legend(loc="upper left", fontsize=6.8, handlelength=1.0, handletextpad=0.4, borderpad=0.2, labelspacing=0.3)
     ax.set_title("(c)  Measurement method", fontsize=9, loc="left", pad=8, fontweight="bold")
 
-    fig.subplots_adjust(left=0.115, right=0.99, top=0.90, bottom=0.10)
+    fig.subplots_adjust(left=0.115, right=0.99, top=0.90, bottom=0.13)
     for ext in ("png", "pdf"):
         fig.savefig(os.path.join(FIG, f"Fig7_GeoTime.{ext}"), dpi=300)
     plt.close(fig)
