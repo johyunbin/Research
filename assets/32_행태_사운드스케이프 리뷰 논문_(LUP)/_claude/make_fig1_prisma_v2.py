@@ -37,9 +37,11 @@ O = {
     "cit": CT["identified"], "supp": SP["identified"],
     "dup": SP["duplicates"], "auto": CT["deprioritised"],
     "screened": CT["screened_title"] + SP["screened"],
-    "excluded": CT["excl_title"] + CT["excl_abs"] + SP["excluded"],
-    "sought": CT["sought"] + SP["sought"],
-    "not_retrieved": CT["not_retrieved"] + SP["not_retrieved"] + SP["prescreen"],
+    # ★ 2026-09-19(최종 검토 D11): 보조 검색의 "확보 전 배제 2건(학술지 논문 아님)"은 미확보가 아니라 적격성으로 걸러낸
+    #   것이므로 'Records excluded' 에 넣고 'Reports sought' 에서 뺀다 → 그림의 미확보 6 + 5 = 본문 11건.
+    "excluded": CT["excl_title"] + CT["excl_abs"] + SP["excluded"] + SP["prescreen"],
+    "sought": CT["sought"] + SP["sought"] - SP["prescreen"],
+    "not_retrieved": CT["not_retrieved"] + SP["not_retrieved"],
     "assessed": CT["assessed"] + SP["assessed"],
     # ★ 2026-09-18: 보조 검색 갈래에도 민감도 전용(OAS0005)이 생겼다 — 두 갈래 합으로 센다
     "sens": CT["sens"] + SP.get("sens", 0), "included": CT["included"] + SP["included"],

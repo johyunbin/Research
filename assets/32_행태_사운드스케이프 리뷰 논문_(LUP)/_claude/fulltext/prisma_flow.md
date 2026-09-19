@@ -107,6 +107,6 @@ INCLUDED
     분석 대상 ....................................... n = 122
 ```
 
-- Fig. 1 의 '기타 방법' 열은 인용 추적과 보조 검색을 합친 값이다. 보조 검색의 확보 전 배제 2건은 그 열의 'Reports not retrieved' 에 합산한다(make_fig1_prisma_v2.py 규칙).
+- Fig. 1 의 '기타 방법' 열은 인용 추적과 보조 검색을 합친 값이다. 보조 검색의 확보 전 배제 2건(학술지 논문 아님)은 그 열의 'Records excluded' 에 합산하고 'Reports sought for retrieval' 에서 뺀다(make_fig1_prisma_v2.py 규칙, 2026-09-19).
 - 데이터베이스 경로와 인용 추적 경로의 식별 레코드가 모두 2,073건인 것은 우연의 일치다.
 - 전문 배제 사유 코드: X2 세팅 부적격 · X3 음환경 노출(역방향: 행태→음환경 경로) 없음 · X4 관찰 가능한 행태 결과 없음 · X5 비실증 · X6 학술지 논문 아님 · X7 영어 아님. 레코드별 코드 = `fulltext/ft_exclusion_reasons.csv`, 확보 상태 = `fulltext/retrieval_status_all.csv`.

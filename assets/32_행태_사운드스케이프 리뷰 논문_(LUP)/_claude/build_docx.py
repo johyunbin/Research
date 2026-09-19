@@ -101,7 +101,9 @@ CAPTIONS = {
         "shapes the acoustic environment and moderates how acoustic conditions are interpreted "
         "and acted upon. Acoustic conditions may influence observable behaviour directly or "
         "through soundscape appraisal. Behaviour and activity can, in turn, modify the acoustic "
-        "environment through occupancy and human sound production. Behavioural outcomes are "
+        "environment through occupancy and human sound production. The dashed red arrow marks the "
+        "reverse-direction studies in which activity and occupancy were related to soundscape appraisal "
+        "rather than to a measured change in the acoustic environment. Behavioural outcomes are "
         "organised below the framework along an engagement gradient from avoidance and passing to "
         "staying, interacting, and appropriating; this gradient is used as a synthesis device and "
         "is not a validated behavioural scale."),
