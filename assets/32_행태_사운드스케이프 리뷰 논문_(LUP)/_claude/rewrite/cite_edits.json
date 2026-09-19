@@ -1,0 +1,182 @@
+[
+  {
+    "id": "U0047",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "wearable sensors [19,20,21], and acoustic",
+    "en_new": "wearable sensors {{#19,#20,#21,p88,p145}}, and acoustic",
+    "ko_old": "측정할 수 있고[19,20,21], 음향",
+    "ko_new": "측정할 수 있고{{#19,#20,#21,p88,p145}}, 음향",
+    "reason": "p88은 피트니스 앱 GPS 궤적으로 가로별 자전거 통행량을, p145는 공유자전거 OD 빅데이터를 행태 측정에 쓴 대규모 센싱 연구다."
+  },
+  {
+    "id": "U0049",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "alter the acoustic environment of neighbouring dwellings.",
+    "en_new": "alter the acoustic environment of neighbouring dwellings {{p121,p140,p142}}.",
+    "ko_old": "인접 주거의 음환경을 바꾸는지를 묻는다.",
+    "ko_new": "인접 주거의 음환경을 바꾸는지를 묻는다{{p121,p140,p142}}.",
+    "reason": "p121·p142는 군중밀도에서 음압을 예측했고(밀도 연동 음원레벨 모형, SPL +8.49 dBA/단위), p140은 광장무가 LAeq를 23~45 dBA 높였음을 보고해 문장의 두 예시와 정확히 대응한다."
+  },
+  {
+    "id": "U0109",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "Streets and parks were the commonest settings, mixed methods combining observation with a survey the commonest design,",
+    "en_new": "Streets and parks were the commonest settings, ahead of squares and campuses {{p74,p106}}, mixed methods combining observation with a survey the commonest design,",
+    "ko_old": "세팅은 가로와 공원이 가장 많았고, 관찰과 설문을 결합한 혼합 연구가 가장 흔한 설계였으며,",
+    "ko_new": "세팅은 가로와 공원이 가장 많았고 그 뒤를 광장과 캠퍼스{{p74,p106}}가 이었으며, 관찰과 설문을 결합한 혼합 연구가 가장 흔한 설계였고,",
+    "reason": "p74는 광장(Oxford Square), p106은 캠퍼스 옥외공간을 세팅으로 한 포함 연구로, 가로·공원 다음 순위인 세팅 범주의 예시다."
+  },
+  {
+    "id": "U0109",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "field or quasi-experiments numbered 21 studies (19%).",
+    "en_new": "field or quasi-experiments numbered 21 studies (19%). Playback experiments in parks, squares and waterfronts are among them {{p71,p81,p115}}.",
+    "ko_old": "현장실험 또는 준실험은 21편(19%)이었다.",
+    "ko_new": "현장실험 또는 준실험은 21편(19%)이었다. 공원·광장·수변에서 소리를 재생한 실험이 여기 포함된다{{p71,p81,p115}}.",
+    "reason": "세 편 모두 설계가 field experiment이며 각각 수변 산책로(p71)·도시공원(p81)·광장(p115)에서 숨긴 스피커로 음악·소음을 재생한 실험이다."
+  },
+  {
+    "id": "U0166",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "to 64% for activity. By MMAT rating",
+    "en_new": "to 64% for activity. More staying where music was played {{p71,p81,p138}} and less interaction where noise was higher {{p116,p117,p124}} are typical of the findings counted here. By MMAT rating",
+    "ko_old": "활동 64%까지 걸쳐 있었다. MMAT 등급별로는",
+    "ko_new": "활동 64%까지 걸쳐 있었다. 음악을 재생한 곳에서 체류가 늘고{{p71,p81,p138}} 소음이 큰 곳에서 상호작용이 줄어든 결과{{p116,p117,p124}}가 여기 집계된 전형적인 사례다. MMAT 등급별로는",
+    "reason": "p71·p81·p138은 staying/forward:supports(음악 재생 시 체류시간·체류 비율 증가), p116·p117·p124는 social/forward:supports(소음 증가 시 대화 중단·발성 증대·상호작용 감소)로 코딩된 조합이다."
+  },
+  {
+    "id": "U0260",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "almost unrelated to loudness ratings (*r* = −0.01).",
+    "en_new": "almost unrelated to loudness ratings (*r* = −0.01). Other studies followed single activities: a temporary open-air market and street square dancing each raised measured levels {{p114,p140}}.",
+    "ko_old": "거의 무관하다는 결과를 얻었다(*r* = −0.01).",
+    "ko_new": "거의 무관하다는 결과를 얻었다(*r* = −0.01). 임시 노천시장이나 가로의 광장무처럼 개별 활동을 따라가 실측 음압의 상승을 보고한 연구도 있다{{p114,p140}}.",
+    "reason": "p114는 임시 노천시장이 음압을 2.4 dBA 높였다고, p140은 광장무가 스피커 1 m 지점 LAeq를 23~45 dBA 높였다고 보고했다(둘 다 reverse:supports(acoustic/both))."
+  },
+  {
+    "id": "U0262",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "had an acoustic outcome, however, and the rest rested on appraisal.",
+    "en_new": "had an acoustic outcome {{p87,p121,p135}}, however, and the rest rested on appraisal {{p84,p101,p108}}.",
+    "ko_old": "24건(12%)뿐이고 나머지는 사운드스케이프 평가에 기대고 있다.",
+    "ko_new": "24건(12%)뿐이고{{p87,p121,p135}} 나머지는 사운드스케이프 평가에 기대고 있다{{p84,p101,p108}}.",
+    "reason": "p87·p121·p135는 역방향 결과가 음향 측정(음향지수·음원레벨·Leq)이고, p84·p101·p108은 역방향 결과가 사운드스케이프 평가인 조합으로 코딩돼 두 유형을 각각 예시한다."
+  },
+  {
+    "id": "U0268",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "to 27 from 2020 onwards, but over the same period",
+    "en_new": "to 27 from 2020 onwards, drawing on wearable exposure sensors, Bluetooth and Wi-Fi detection, and drone or street-camera counts {{p112,p121,p135,p142}}, but over the same period",
+    "ko_old": "2020년 이후 27편으로 늘었고, 같은 기간",
+    "ko_new": "2020년 이후 27편으로 늘었으며 웨어러블 노출 센서, 블루투스·와이파이 탐지, 드론·가로 카메라 계수가 여기 쓰였고{{p112,p121,p135,p142}}, 같은 기간",
+    "reason": "네 편 모두 행태 측정세대 G3으로 코딩됐다 — p112 웨어러블 소음·GPS, p135 블루투스·와이파이 MAC 탐지, p142 드론 사진 군중계수, p121 가로 카메라 YOLOv8 계수."
+  },
+  {
+    "id": "U0270",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "came from only 2 studies.",
+    "en_new": "came from only 2 studies {{p90,p99}}.",
+    "ko_old": "조합 4건도 2편에서 나왔다.",
+    "ko_new": "조합 4건도 2편에서 나왔다{{p90,p99}}.",
+    "reason": "증거지도 음원 분류를 재실행한 결과 Aircraft 열에 잡히는 포함 연구는 p99와 p90 두 편뿐이며 도메인은 공간이용·활동 두 개(조합 4건)로 본문 수치와 일치한다."
+  },
+  {
+    "id": "U0274",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "programming music in public space, providing or enhancing natural sounds, providing quieter routes for walking and cycling, and removing, relocating or rescheduling mechanical and maintenance noise.",
+    "en_new": "programming music in public space {{p21,p115,p138}}, providing or enhancing natural sounds {{p79,p131}}, providing quieter routes for walking and cycling {{p92,p112,p139}}, and removing, relocating or rescheduling mechanical and maintenance noise {{p69,p71,p81,p116}}.",
+    "ko_old": "공공공간의 음악 프로그래밍, 자연음의 제공과 강화, 보행·자전거의 정온 경로 제공, 기계·유지관리 소음의 제거·이전·일정 조정이다.",
+    "ko_new": "공공공간의 음악 프로그래밍{{p21,p115,p138}}, 자연음의 제공과 강화{{p79,p131}}, 보행·자전거의 정온 경로 제공{{p92,p112,p139}}, 기계·유지관리 소음의 제거·이전·일정 조정이다{{p69,p71,p81,p116}}.",
+    "reason": "design_matrix_v2.csv의 레버별 기여 연구 목록에 그대로 들어 있는 연구들이다(L1=p21·p115·p138, L2=p79·p131, L3=p92·p112·p139, L4=p69·p71·p81·p116)."
+  },
+  {
+    "id": "U0274",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "among them quiet zones, acoustic zoning and the programming of sound-generating activities,",
+    "en_new": "among them quiet zones {{p76,p89,p108}}, acoustic zoning {{p101,p114,p121}} and the programming of sound-generating activities {{p105,p113,p140}},",
+    "ko_old": "정온 구역, 음향 조닝, 소리를 내는 활동의 프로그래밍이 들어가며,",
+    "ko_new": "정온 구역{{p76,p89,p108}}, 음향 조닝{{p101,p114,p121}}, 소리를 내는 활동의 프로그래밍{{p105,p113,p140}}이 들어가며,",
+    "reason": "각각 L5(p76·p89·p108)·L6(p101·p114·p121)·L7(p105·p113·p140) 기여 연구이며, L5 세 편은 지지·귀무·역방향으로 갈려 '방향이 갈린다'는 문장과도 맞는다."
+  },
+  {
+    "id": "U0311",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "in masking, individual control and attention.",
+    "en_new": "in masking, individual control and attention. A further headphone study manipulated the timing of participants' own footstep sounds {{p42}}.",
+    "ko_old": "주의에서 환경음 노출과 다르다.",
+    "ko_new": "주의에서 환경음 노출과 다르다. 참가자 자신의 발소리 타이밍을 조작한 또 다른 헤드폰 연구도 있다{{p42}}.",
+    "reason": "전체본 3.5절이 인용 추적으로 회수됐으나 노출 구성개념이 달라 합성에서 뺀 연구로 [42]를 들었던 자리의 복원이다 — p42는 ANC 헤드폰으로 자기 발소리를 ±150 ms 지연·가속했다."
+  },
+  {
+    "id": "U0325",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "noise in spaces intended for social interaction, often through",
+    "en_new": "noise in spaces intended for social interaction {{p69,p81,p116}}, often through",
+    "ko_old": "사회적 상호작용이 의도된 공간에서 기계·유지관리 소음을 통제하는 것으로, 대개",
+    "ko_new": "사회적 상호작용이 의도된 공간에서 기계·유지관리 소음을 통제하는 것으로{{p69,p81,p116}}, 대개",
+    "reason": "세 편 모두 Table 4의 L4(기계·유지관리 소음) 기여 연구이며, 환기팬 소음(p69)·잔디깎기 소음(p81)·가로의 기계적 굉음(p116)에서 공간 수용·체류·대화가 줄었다고 보고했다."
+  },
+  {
+    "id": "U0327",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "Music may increase dwell time and approach to the sound source, yet",
+    "en_new": "A user-operated audio installation in a park increased lingering and interaction without displacing existing users {{p21}}. Music may increase dwell time and approach to the sound source, yet",
+    "ko_old": "음악은 체류시간과 음원으로의 접근을 늘릴 수 있지만,",
+    "ko_new": "이용자가 직접 조작하는 오디오 설치물은 기존 이용자를 밀어내지 않으면서 체류와 상호작용을 늘렸다{{p21}}. 음악은 체류시간과 음원으로의 접근을 늘릴 수 있지만,",
+    "reason": "p21(Musikiosk, MMAT high)은 이용자 조작형 음악 설치가 사회적 상호작용과 머무름을 늘리고 기존 이용자를 밀어내지 않았다고 보고했다 — L1 기여 연구."
+  },
+  {
+    "id": "U0329",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "when siting spaces intended for conversation, where",
+    "en_new": "when siting spaces intended for conversation {{p116,p117}}, where",
+    "ko_old": "회화 간섭을 고려할 필요가 있는데, 이런",
+    "ko_new": "회화 간섭을 고려할 필요가 있는데{{p116,p117}}, 이런",
+    "reason": "p117은 소음 지표가 커질수록 대면 대화 중단·목소리 높이기가 함께 증가함을(r≈0.5–0.7), p116은 굉음 뒤 대화 기여가 최소화·지연됨을 영상 코딩으로 보고했다."
+  },
+  {
+    "id": "U0331",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "as a universal route to physical activity, since",
+    "en_new": "as a universal route to physical activity {{p76,p89}}, since",
+    "ko_old": "보편적 경로로 보는 견해에 대해서도 증거는 혼재했는데,",
+    "ko_new": "보편적 경로로 보는 견해에 대해서도 증거는 혼재했는데{{p76,p89}},",
+    "reason": "p89는 정온한 면·녹지 접근성이 좋을수록 걷기·운동이 늘었다고(supports), p76은 지각 음량과 'quiet area' 가치가 방문빈도를 전혀 예측하지 못했다고(null) 보고해 증거의 혼재를 함께 보여 준다."
+  },
+  {
+    "id": "U0335",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "combined methods from two or more generations, which supports",
+    "en_new": "combined methods from two or more generations {{p103,p105}}, which supports",
+    "ko_old": "30편이 두 세대 이상의 방법을 함께 사용해 삼각검증이",
+    "ko_new": "30편이 두 세대 이상의 방법을 함께 사용해{{p103,p105}} 삼각검증이",
+    "reason": "두 편 모두 행태 측정세대가 G1·G2·G3 셋 다로 코딩돼(자기보고+체계적 관찰+센서/계수기) 세대 결합 연구의 예시가 된다."
+  },
+  {
+    "id": "U0349",
+    "type": "cite",
+    "severity": "B",
+    "en_old": "from the density of people [45,57] have",
+    "en_new": "from the density of people {{#45,#57,p121,p142}} have",
+    "ko_old": "인원 밀도로 음압을 예측하는 몇 안 되는 식[45,57]은",
+    "ko_new": "인원 밀도로 음압을 예측하는 몇 안 되는 식{{#45,#57,p121,p142}}은",
+    "reason": "p121은 군중밀도에 음원레벨을 선형 연동한 예측모형을 실측과 3 dB 이내로 검증했고, p142는 군중밀도와 연동된 인간음 비율에 따라 SPL이 단위당 +8.49 dBA 선형 증가함을 제시했다."
+  }
+]

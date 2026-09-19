@@ -99,6 +99,12 @@ _INC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fulltext", "inc
 if os.path.exists(_INC):
     import json as _json
     NEW_REFS.update(_json.load(open(_INC, encoding="utf-8")))
+# ★ 2026-09-20 인용 확대: 분량 절감 때 뺀 서지(전체판 146건 중 89건 — 이미 Crossref 로 확인·서식화된 문자열)를
+#   `{{p<전체판 번호>}}` 토큰으로 다시 부를 수 있게 한다(재조회 없이 문자열 그대로 사용).
+_POOL = _INC.replace("included_refs_map.json", "citation_pool_manual.json")
+if os.path.exists(_POOL):
+    import json as _json
+    NEW_MANUAL.update(_json.load(open(_POOL, encoding="utf-8")))
 _INCM = _INC.replace("included_refs_map.json", "included_refs_manual.json")
 if os.path.exists(_INCM):
     import json as _json

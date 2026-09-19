@@ -1,0 +1,2165 @@
+[
+ {
+  "key": "p20",
+  "reference": "Nielbo FL, Steele D, Guastavino C. Investigating soundscape affordances through activity appropriateness. Proceedings of Meetings on Acoustics. 2013;19:040059. doi:10.1121/1.4800502",
+  "included_study": false
+ },
+ {
+  "key": "p21",
+  "reference": "Steele D, Bild E, Tarlao C, Guastavino C. Soundtracking the Public Space: Outcomes of the Musikiosk Soundscape Intervention. International Journal of Environmental Research and Public Health. 2019;16:1865. doi:10.3390/ijerph16101865",
+  "included_study": true,
+  "uid": "566",
+  "label": "Steele et al. (2019)",
+  "country": "Canada",
+  "setting": "park",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "staying; social; space-use",
+  "direction": "both",
+  "measure_generation": "G1;G2",
+  "mmat": "high",
+  "exposure": "Musikiosk - an unsupervised gazebo installation letting park users play their own audio content over publicly provided speakers during summer 2015",
+  "behaviour_measure": "behavioural observations of park use; activity categorisation before vs after installation; lingering interaction and sharing behaviours",
+  "key_finding": "The user-controlled music installation increased social interaction and lingering behaviours and animated an underused section of the park without displacing existing users while perceived soundscape calmness and appropriateness were not affected.",
+  "direction_coding": [
+   "staying/forward:supports",
+   "social/forward:supports",
+   "space-use/forward:supports",
+   "social/reverse:null(appraisal)"
+  ],
+  "levers": [
+   "L1",
+   "L7"
+  ]
+ },
+ {
+  "key": "p42",
+  "reference": "Schrapel M, Happe J, Rohs M. EnvironZen: Immersive Soundscapes via Augmented Footstep Sounds in Urban Areas. i-com. 2022;21:219-237. doi:10.1515/icom-2022-0020",
+  "included_study": true,
+  "uid": "CT0335",
+  "label": "[CT0335] EnvironZen: Immersive Soundscapes …",
+  "country": "Germany",
+  "setting": "street",
+  "design": "field experiment",
+  "n": "16 (in-situ 현장실험 참…",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "high",
+  "exposure": "ANC 헤드폰(Sony WH-3000-XM3)으로 Beach·Forest·Mountain 사운드스케이프와 동기 증강 발소리(Sand·Leaves·Gravel) 재생; 구간 G·H에서 발소리 주기를 2초마다 5 ms씩 증감해 최대 ±150 ms(또는 60초)까지 지연·가속; 실측 발소리 지연 351.9 ms(SD 104.8, 블루투스 300 ms 포함); 접근 차량 경고음은 8방위 공간음향",
+  "behaviour_measure": "보행속도(인식 스텝 간 시간 평균으로 산출) 및 경로선택(잘못된 방향에서 wooden plank 발소리로 유도) — GPS·가속도·인식 스텝수·타임스탬프 기록",
+  "key_finding": "발소리 피드백을 약간 지연시키면 보행이 느려졌고 특정 발소리는 직관적 길찾기 단서로 기능했다(효과 크기 미제시)",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p51",
+  "reference": "Guo X, Jiang SY, Liu J, Chen Z, Hong XC. Understanding the Role of Visitor Behavior in Soundscape Restorative Experiences in Urban Parks. Forests. 2024;15:1751. doi:10.3390/f15101751",
+  "included_study": true,
+  "uid": "1076",
+  "label": "Guo et al. (2024)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "419",
+  "domains": "staying; activity",
+  "direction": "both",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "perceived soundscape pleasantness and eventfulness in five urban parks; measured LAeq 3-min 43.9-67.7 dBA",
+  "behaviour_measure": "self-reported static versus dynamic behaviour types and visit intensity (visit frequency, time of stay)",
+  "key_finding": "Pleasant and eventful soundscapes promoted static behaviours (dynamic behaviours were driven only by eventfulness), and static behaviour in turn mediated the effect of soundscape characteristics on restorative experience, accounting for 8% of the total effect.",
+  "direction_coding": [
+   "staying/forward:supports",
+   "activity/forward:supports",
+   "staying/reverse:supports(appraisal)",
+   "activity/reverse:null(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p52",
+  "reference": "Bao Y, Gao M, Zhao C, Zhou X. White Spaces Unveiled: Investigating the Restorative Potential of Environmentally Perceived Characteristics in Urban Parks during Winter. Forests. 2023;14:2329. doi:10.3390/f14122329",
+  "included_study": true,
+  "uid": "980",
+  "label": "Bao et al. (2023)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "180",
+  "domains": "staying; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "겨울 백색공간의 사운드스케이프 지각(평온감 relaxed·soothed·calm·sober, 쾌적감 cheerful·satisfied·happy·comfortable 7점)과 픽셀그리드로 정량화한 경관요소(하늘·눈·시설·상록수·낙엽수 가지) — 객관 음향측정은 미실시(저자 한계로 명시)",
+  "behaviour_measure": "겨울 옥외 환경노출 지속시간 자기보고(약 10분/20분/30분/40분/50분/1시간/2시간 7점)와 이용 중인 원로 유형(PP/SP/WP)",
+  "key_finding": "환경노출 지속시간이 길수록 사운드스케이프 회복지각(특히 fascination·being away)과 경관 회복지각이 모두 유의하게 높았고 노출시간은 경관요소→PRS 경로의 부분매개로 작용했으며(상록수 34.85%·눈 32.12%·가지 27.91%), 원로 유형별로 사운드스케이프 평온·쾌적·회복성에 유의차가 있어 primary path가 가장 높았고, 체류시간은 성별로 갈려 여성은 20~40분 단기 방문·남성은 45분~2시간 이상에 집중됐다",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p53",
+  "reference": "Cao J, Kang J. The influence of companion factors on soundscape evaluations in urban public spaces. Sustainable Cities and Society. 2021;69:102860. doi:10.1016/j.scs.2021.102860",
+  "included_study": true,
+  "uid": "CT0184",
+  "label": "[CT0184] The influence of companion factors…",
+  "country": "United Kingdom; China",
+  "setting": "square",
+  "design": "survey",
+  "n": "304 (Sheffield 184…",
+  "domains": "social; activity",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "두 도시 광장의 현장 음환경 — Peace Garden LAeq 65.0–71.7 dB / Guanqian Square LAeq 70.8–75.2 dB; 4개 음원 범주(자연: wind·birds·water·trees / 도시: store music·traffic·construction / 인간: speaking·footsteps·children / 악기: music·bells)를 인지·선호",
+  "behaviour_measure": "자기보고 동반 상태(alone vs accompanied)·관계강도 4수준(partner/spouse·family·friends·alone; Hall 대인거리·Gehl 4유형 기반)·그룹 규모(1·2·3…)·활동유형 8종(아이/노인 동반·친구 만남·스포츠 등 여가·휴식·혼자 즐기기·자연 감상·통행 등)",
+  "key_finding": "동반자가 있는 사람은 혼자인 사람보다 말소리(OR 1.767)·아이 소리(OR 2.153)를 더 인지하고 'safe'·'social' 사운드를 더 선호했으며 관계강도가 높을수록 아이 소리 인지(연인 OR 4.400)와 인간음 선호(연인 OR 2.845)가 증가했다; 단 사회적 음 선호 회귀모형 R²=0.027로 설명력은 낮고 site 통제 시 일부 효과 소멸",
+  "direction_coding": [
+   "social/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p54",
+  "reference": "Zhou L, Yu W, Zhang Y, Zhou W, Wu T. Effect of soundscapes and crowd density on economic behavior in commercial streets. Applied Acoustics. 2026;242:111101. doi:10.1016/j.apacoust.2025.111101",
+  "included_study": true,
+  "uid": "1221",
+  "label": "Zhou et al. (2026)",
+  "country": "China",
+  "setting": "street",
+  "design": "mixed",
+  "n": "315",
+  "domains": "staying; space-use",
+  "direction": "forward",
+  "measure_generation": "G1;G3",
+  "mmat": "low",
+  "exposure": "상업가로 5개 구역(S1-S5)의 음환경 — BSWA308 실측 LAeq·L10·L50·L90·Sudden sound pressure와 지각 사운드스케이프(eventfulness·calmness·chaoticness), 음원 유형별 라우드니스·발생빈도·선호",
+  "behaviour_measure": "경제행태 5지표 중 대기시간(Queuing time)과 360도 파노라마 영상 픽셀그리드로 산출한 군중밀도(CPD4·CPD8·CPD12·CFD); 나머지 3지표는 소비의향·추천·재방문 의향",
+  "key_finding": "객관 음향지표(LAeq·L10·L50·L90)와 지각 사운드스케이프 차원이 대기시간을 포함한 경제행태 지표와 유의하게 연관되었고 파사드 군중밀도(CFD)와 Sudden sound pressure가 가장 견고한 예측변수였다",
+  "direction_coding": [
+   "staying/forward:supports",
+   "space-use/forward:NA"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p55",
+  "reference": "Mansouri Y, Matallah ME, Attar A, Mahar WA, Attia S. The Impact of Soundscape on Pedestrian Comfort, Perception and Walking Experience in Béjaïa, Algeria. Acoustics. 2025;7:64. doi:10.3390/acoustics7040064",
+  "included_study": true,
+  "uid": "1177",
+  "label": "Mansouri et al. (2025)",
+  "country": "Algeria",
+  "setting": "street",
+  "design": "mixed",
+  "n": "50+58",
+  "domains": "movement; space-use",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "In-situ urban soundscape of five morphologically distinct zones in the old city and lower city (LAeq measured); natural, social/human and mechanical (traffic) sound components; morning versus afternoon variation",
+  "behaviour_measure": "Reported avoidance of mechanically noisy streets; walking pleasantness and sound comfort ratings along predefined itineraries; weekly sound-perception heat maps by zone; mental maps of routes and soun",
+  "key_finding": "Natural and social sounds increased perceived comfort and safety whereas mechanical noise was associated with discomfort and avoidance behaviour in those streets, and sound comfort was moderately positively correlated with walking pleasantness",
+  "direction_coding": [
+   "movement/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p56",
+  "reference": "Ba M, Li Z, Kang J. Research on the Combined Effects of Plant Odor and Traffic Noise on Crowd Behaviors in Urban Environments. Landscape Architecture Frontiers. 2024;12:47. doi:10.15302/j-laf-1-020106",
+  "included_study": true,
+  "uid": "941",
+  "label": "Ba et al. (2023)",
+  "country": "China",
+  "setting": "street",
+  "design": "field experiment",
+  "n": "NR",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "low",
+  "exposure": "Traffic noise at two levels (low 55.6 dBA vs high 70.5 dBA, at least 10 dB apart) crossed with lilac (Syringa amurensis) plant odour concentration graded none to strong on a 7-point scale",
+  "behaviour_measure": "Crowd walking path (lateral position of the trajectory relative to the noise and odour sources) and crowd walking speed in m/s, extracted from drone observation video",
+  "key_finding": "At high SPL pedestrian paths shifted away from the traffic-noise side and moved up to about 0.3 m toward the odour source as odour strengthened, and mean crowd speed slowed from 1.24 m/s to 1.18 m/s, whereas path and speed were almost unaffected at low SPL",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L9"
+  ]
+ },
+ {
+  "key": "p67",
+  "reference": "Adejube SA. Prayers at Dawn, Fuji at Noon: Music, Spirituality and Everyday Wellbeing among Urban Informal Workers in Ibadan. Àgídìgbo: ABUAD Journal of the Humanities. 2025;13:655-670. doi:10.53982/agidigbo.2025.1302.15-j",
+  "included_study": true,
+  "uid": "OAS0157",
+  "label": "[OAS0157] Prayers at Dawn, Fuji at Noon: Mus…",
+  "country": "Nigeria",
+  "setting": "mixed",
+  "design": "qualitative",
+  "n": "20 (목적표집한 시장 상인·모터…",
+  "domains": "social; activity; staying",
+  "direction": "both",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "작업자가 스스로 재생·연행하는 음환경 — 오전 6시~10시 가스펠·공동기도·권면(Sola Allyson 'Jiji mo ji loni'; Beautiful Nubia 'Owuro l'ojo'; Tope Alabi 'Agbara Nla'; Yinka Ayefele 'Olorun to tobi') → 오전 10시 이후 세속음악 fuji·highlife·Afrobeats(Pasuma; Saheed",
+  "behaviour_measure": "비참여관찰로 기록한 목요일 아침 이보 상인 합동 찬양·기도 모임(합창·박수·짧은 권면)과 상인 간 참여, 한 상인이 오디오를 틀면 이웃 상인들이 따라 부르는 행동, 견습생의 농담·춤·손짓 호객, 운전기사의 작업·주행 템포, 음악 유무에 따른 손님의 매장 체류. 필드노트에 '참여자의 신체적·사회적 반응'을 함께 기록",
+  "key_finding": "오전 가스펠·기도가 도덕적 준비와 집단 결속을 만들고(Dugbe 시장 목요일 합동 찬양은 환경정화시간대 10시 전까지 진행), 오전 10시 무렵부터 fuji·Afrobeats로 전환되며 신체 에너지·사회적 상호작용·호객을 지속시킨다. Gbagi 점주는 음악을 틀지 않으면 손님이 머물지 않는다고 진술했고 Dugbe 견습생은 Asake·Davido가 나오면 춤추고 농담하며 판매가 쉬워진다고 보고. 노동자들이 성·속 사운드를 의도적으로 배치해 작업일의 사운드스케이프를 스스로 형성한다는 점에서 역방향 성격도 함께 지님",
+  "direction_coding": [
+   "social/forward:supports",
+   "social/reverse:supports(acoustic)",
+   "activity/forward:supports",
+   "activity/reverse:supports(acoustic)",
+   "staying/forward:supports"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p68",
+  "reference": "Aletta F, Van Renterghem T. Associations between Personal Attitudes towards COVID-19 and Public Space Soundscape Assessment: An Example from Antwerp, Belgium. International Journal of Environmental Research and Public Health. 2021;18:11774. doi:10.3390/ijerph182211774",
+  "included_study": true,
+  "uid": "694",
+  "label": "Aletta & Van Renterghem (2021)",
+  "country": "Belgium",
+  "setting": "park",
+  "design": "survey",
+  "n": "109",
+  "domains": "movement; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Ring road 고속도로 교통소음이 지배적인 녹지 자전거·보행로, LA,50 62-65 dBA, 식생 berm 방음·조경 개입 구간",
+  "behaviour_measure": "자기보고 코로나 대응 행태 변화(대중교통 이용 감소·자전거 이용 증가·공공장소 회피)와 공공공간 환경질 중요도 변화",
+  "key_finding": "대중교통을 피하고 자전거를 더 타는 등 실제로 행태를 바꾼 응답자는 같은 장소의 사운드스케이프를 덜 vibrant/exciting 하게 평가했고, 팬데믹 우려가 큰 집단은 자연음과 인근 도로 교통음을 더 많이 지각했다",
+  "direction_coding": [
+   "movement/reverse:supports(appraisal)",
+   "space-use/reverse:null(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p69",
+  "reference": "Alishahi R, Sadeghi AR, Sholeh M. Soundscape Assessment in Historical Urban Spaces Using Sound Walk Method and Kano Model. International Journal of Human Capital in Urban Management. 2021;6(1):11-28. doi:10.22034/ijhcum.2021.01.02",
+  "included_study": true,
+  "uid": "760",
+  "label": "Alishahi et al. (2021)",
+  "country": "Iran",
+  "setting": "mixed",
+  "design": "mixed",
+  "n": "129",
+  "domains": "space-use; staying",
+  "direction": "forward",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "시라즈 Zandieh 역사도심 공공공간의 음원 — 자연·인공·인간 음원 분류, 지하도 환기팬 소음과 가로 교통소음이 지배적, 사운드워크 기반 sound map·noise map 작성",
+  "behaviour_measure": "음원 근접도에 따른 이용자 행태 관찰(평일 오전·정오·야간 각 20분씩 3회 관찰·behavioral pattern 도면화)",
+  "key_finding": "이용자의 69%가 지하도 환기팬 등 소음을 가장 크게 지각해 공간 수용성이 낮아졌고 음원 근접도에 따라 관찰된 행태 패턴이 달라졌으며, 59%가 자연음을 76%가 정온함을 선호한 반면 vibrant 공간 선호는 11%에 그쳤다",
+  "direction_coding": [
+   "space-use/forward:supports",
+   "staying/forward:supports"
+  ],
+  "levers": [
+   "L4"
+  ]
+ },
+ {
+  "key": "p70",
+  "reference": "Alves S, Di Gabriele M, Carillo S, Masullo M, Maffei L. Exploring the soundscape and the atmosphere of the Gigli di Nola cultural festival in Italy. Emotion, Space and Society. 2021;41:100848. doi:10.1016/j.emospa.2021.100848",
+  "included_study": true,
+  "uid": "724",
+  "label": "Alves et al. (2021)",
+  "country": "Italy",
+  "setting": "street",
+  "design": "mixed",
+  "n": "120",
+  "domains": "movement; social; activity; space-use",
+  "direction": "both",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "Gigli di Nola 축제 사운드스케이프 — Macchine 인근과 관람 동선에서 바이노럴 녹음(LAmin·LAeq·LAmax·percentile), 베이스드럼 120-150 Hz 대역 필터로 추출한 약 108 bpm의 2/4 및 6/8 리듬",
+  "behaviour_measure": "bearers의 공간 기동(marcia·mezzo·girata 등 Giglio 전진·회전 동작)과 박자 대응 관계, non-bearers의 축제 참여·동선 — 현장노트·사진·스펙트로그램 대조로 기록",
+  "key_finding": "약 108 bpm(Andante)의 음악 리듬이 bearers의 기동과 행렬 진행을 유도하고 사운드스케이프가 축제 분위기를 지배해 bearers·non-bearers 행태에 영향을 미치는 한편, 참여자들의 행위가 그 사운드스케이프를 만들어내는 상호구성 관계가 확인되었다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "social/forward:supports",
+   "activity/forward:supports",
+   "space-use/forward:supports",
+   "activity/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p71",
+  "reference": "Ba M, Li Z, Kang J. The effects of the interaction between sewage odour and sounds on crowd behaviours in urban waterfront park. Applied Acoustics. 2025;229:110378. doi:10.1016/j.apacoust.2024.110378",
+  "included_study": true,
+  "uid": "1178",
+  "label": "Ba et al. (2025)",
+  "country": "China",
+  "setting": "waterfront",
+  "design": "field experiment",
+  "n": "NR",
+  "domains": "movement; staying",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "hidden-loudspeaker playback of light music (100.99 bpm) or highly annoying fan sound versus no sound, crossed with presence/absence of sewage odour on a 40 m x 4 m park walkway",
+  "behaviour_measure": "crowd path position (approach to or recession from the source, ordinate y at path intersections), average crowd speed, duration time in the area",
+  "key_finding": "Music attracted crowds toward the source, significantly reduced walking speed and increased duration, whereas fan sound and sewage odour drove crowds away, raised speed and shortened duration; odour strengthened the approach/recede trends but the positive effect of music exceeded the negative effect of odour.",
+  "direction_coding": [
+   "movement/forward:supports",
+   "staying/forward:supports"
+  ],
+  "levers": [
+   "L1",
+   "L4"
+  ]
+ },
+ {
+  "key": "p72",
+  "reference": "Bild E, Pfeffer K, Coler M, Rubin O, Bertolini L. Public Space Users’ Soundscape Evaluations in Relation to Their Activities. An Amsterdam-Based Study. Frontiers in Psychology. 2018;9. doi:10.3389/fpsyg.2018.01593",
+  "included_study": true,
+  "uid": "492",
+  "label": "Bild et al. (2018)",
+  "country": "Netherlands",
+  "setting": "mixed",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "activity; social; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1;G2",
+  "mmat": "moderate",
+  "exposure": "everyday in-situ soundscapes of three Amsterdam public spaces with no intervention; users' ranked soundscape evaluations and free-response descriptions of what they heard",
+  "behaviour_measure": "observable activity categories and their locations recorded by non-intrusive behavioural mapping; level of social interaction of the activity (solitary vs socially interactive)",
+  "key_finding": "Socially interactive users rated their soundscapes as more suitable and less disruptive for their activity than solitary users - so the social level of the ongoing activity shapes soundscape evaluation (magnitudes not in excerpt).",
+  "direction_coding": [
+   "social/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p73",
+  "reference": "Bild E, Pfeffer K, Coler M, Bertolini L. An Exploratory Study on the Influence of Activities on Public Space Users' Descriptions of Their Auditory Environments on Site: The Case of Amsterdam. Acta Acustica united with Acustica. 2019;105:449-463. doi:10.3813/aaa.919327",
+  "included_study": true,
+  "uid": "520",
+  "label": "Bild et al. (2019)",
+  "country": "Netherlands",
+  "setting": "park",
+  "design": "qualitative",
+  "n": "92",
+  "domains": "activity; social; staying",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "Amsterdam Oosterpark 두 하위구역(S1 대형 개방 잔디밭·S2)의 실제 현장 청각환경 — 이용자가 자유기술한 음원(직접적 인간음 우세), 별도 음향 실측 없음",
+  "behaviour_measure": "자기기술한 공원 내 활동을 사회적 상호작용 수준(solitary vs socially interactive)과 의미범주로 open coding 분류",
+  "key_finding": "활동의 사회적 상호작용 수준이 이용자의 청각환경 기술에 관찰가능한 영향을 미쳐, 사회적 상호작용 활동군은 나열한 음원 종류와 구문(syntactic) 수준 기술에서 solitary 군과 달랐다",
+  "direction_coding": [
+   "social/reverse:supports(appraisal)",
+   "activity/reverse:null(appraisal)",
+   "staying/reverse:NA(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p74",
+  "reference": "Bishop K, Marshall N. Towards an Evidence-based Model for Assessing Urban Squares as Social Places. The International Journal of Interdisciplinary Social and Community Studies. 2014;9:33-44. doi:10.18848/2324-7576/cgp/v09i01/53520",
+  "included_study": true,
+  "uid": "271",
+  "label": "Bishop & Marshall (2014)",
+  "country": "Australia",
+  "setting": "square",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "movement; staying; space-use",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "Oxford Square 현장 사운드스케이프 — 음향 녹음 기반 물리 측정과 기술적·경험적·정신음향적 지각 측정 병행; 물리·지각 측정 모두 높은 음압수준 확인, 인공·자연·기계음 혼재",
+  "behaviour_measure": "behaviour mapping — 보행 경로(desire line), 시간대별 보행량, 주요 활동별 관찰 건수, 계단·화단 연석 착석 및 체류 지속, 성별·집단 크기별 이용자 수",
+  "key_finding": "높은 소음을 포함한 감각 조건이 장시간 체류를 저해해 광장은 주로 3개 가로를 잇는 통과 링크로만 기능했고 착석은 있어도 오래 머무르지 않았으며, 사운드스케이프가 광장 이용에 가장 큰 영향을 미치는 감각 요소로 확인됐다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "staying/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p75",
+  "reference": "Boles WE, Hayward SC. Effects of Urban Noise and Sidewalk Density upon Pedestrian Cooperation and Tempo. The Journal of Social Psychology. 1978;104:29-35. doi:10.1080/00224545.1978.9924035",
+  "included_study": true,
+  "uid": "7",
+  "label": "Boles & Hayward (1978)",
+  "country": "NR",
+  "setting": "street",
+  "design": "NR",
+  "n": "NR",
+  "domains": "movement; social",
+  "direction": "forward",
+  "measure_generation": "NR",
+  "mmat": "low",
+  "exposure": "urban noise + sidewalk density (스캔 PDF로 본문 텍스트 미확보 — 음원·레벨·조작 구체 NR)",
+  "behaviour_measure": "보행 템포(pedestrian tempo)와 협조·원조 행동(cooperation) — 구체 측정지표 NR",
+  "key_finding": "스캔 PDF로 본문 미확보 — 제목상 도시 소음과 보도 밀도가 보행자 협조행동과 보행 템포에 미치는 영향을 다루나 결과 방향·크기는 확인 불가",
+  "direction_coding": [
+   "movement/forward:NA",
+   "social/forward:NA"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p76",
+  "reference": "Burrows E, O’Mahony M, Geraghty D. How Urban Parks Offer Opportunities for Physical Activity in Dublin, Ireland. International Journal of Environmental Research and Public Health. 2018;15:815. doi:10.3390/ijerph15040815",
+  "included_study": true,
+  "uid": "CT0175",
+  "label": "[CT0175] How Urban Parks Offer Opportunitie…",
+  "country": "Ireland",
+  "setting": "park",
+  "design": "survey",
+  "n": "865명 (학생 585 + 교직원…",
+  "domains": "space-use; activity",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "자기보고 공원 음량 인상 4범주 — Very quiet 6.1% / Quiet 49.4% / Adequate 39.7% / Noisy or very noisy 4.9%(참조범주), 및 '이 공원이 quiet area로서 가치 있다' 동의 4범주. 음압레벨 실측 없음",
+  "behaviour_measure": "공원 방문빈도 4범주(주 3회 초과 12.5% / 주 1회 27.6% / 월 1회 32.4% / 월 1회 미만 27.5%)를 다항로지스틱 종속변수로 측정. 체류시간(<30분/1시간/2시간 이상)과 방문 주목적(걷기 33.9%·조깅/스포츠 10.3%·휴식 35.1%·사교 16.2%)은 독립변수",
+  "key_finding": "지각 음량과 'quiet area' 가치는 어느 방문빈도 모델에서도 유의한 예측변수가 아니었고(귀무), 거주 근접성(도보권 OR 8.1)·방문 요일·방문 이유가 방문빈도를 지배",
+  "direction_coding": [
+   "space-use/forward:null",
+   "activity/forward:null"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p77",
+  "reference": "Calafiore A, Tong K. Does noise pollution influence modal choices? A random forest application. PLOS One. 2025;20:e0325249. doi:10.1371/journal.pone.0325249",
+  "included_study": true,
+  "uid": "1115",
+  "label": "Calafiore & Tong (2025)",
+  "country": "United Kingdom; Australia",
+  "setting": "street",
+  "design": "observational",
+  "n": "NR",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "high",
+  "exposure": "modelled environmental noise levels (noise maps) intersected with commuting itineraries, together with built-environment density, land-use and amenity variables",
+  "behaviour_measure": "commuting travel mode choice (walk, bicycle, car) and route-level noise exposure",
+  "key_finding": "Noise levels were among the relevant predictors of commuting mode choice in Greater London (crossing quieter roads mattered more than crossing loud ones) while built-environment characteristics dominated in Brisbane, and cycling patterned more like driving than like walking.",
+  "direction_coding": [
+   "movement/forward:mixed"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p78",
+  "reference": "Cao J, Kang J. A Perceptual Structure of Soundscapes in Urban Public Spaces Using Semantic Coding Based on the Grounded Theory. International Journal of Environmental Research and Public Health. 2023;20:2932. doi:10.3390/ijerph20042932",
+  "included_study": true,
+  "uid": "888",
+  "label": "[888] A Perceptual Structure of Soundsca…",
+  "country": "China; United Kingdom",
+  "setting": "square",
+  "design": "qualitative",
+  "n": "23 participants (1…",
+  "domains": "activity; social; movement",
+  "direction": "both",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "Everyday in-situ acoustic environments of four urban public spaces, no manipulation; sound sources noted by the researcher (wind, birds, water/fountains, music, cars/traffic, talking, footsteps, children); LAeq measured ",
+  "behaviour_measure": "Interview-reported companion type, reason for visit, current activity and visit habit (Table 2 background questions), coded into activity 'images' by social relationship (friend, family, couple) (sect",
+  "key_finding": "Users' activities, organised by social relationships, shaped soundscape preferences: a 'friend image' was tied to eventful soundscapes (festivals, performances), a 'family image' to relaxing, peaceful nature sounds and a 'couple image' to quietness and a private sound environment, as people preferred sounds that supported their activities (section 3.4.2, section 4). In the forward direction, users coped with unwanted",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)",
+   "social/reverse:supports(appraisal)",
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p79",
+  "reference": "Cerwén G, Pedersen E, Pálsdóttir AM. The Role of Soundscape in Nature-Based Rehabilitation: A Patient Perspective. International Journal of Environmental Research and Public Health. 2016;13:1229. doi:10.3390/ijerph13121229",
+  "included_study": true,
+  "uid": "372",
+  "label": "Cerwén et al. (2016)",
+  "country": "Sweden",
+  "setting": "campus",
+  "design": "qualitative",
+  "n": "59",
+  "domains": "space-use; staying; movement; social",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "재활정원 사운드스케이프 — 자연음(바람에 흔들리는 식생·연못과 폭포 물소리·새소리)·기술음(약 0.6 km 동쪽 E6 고속도로 교통소음, 지자체 LAeq 24h 소음지도 제시)·인간음(치료사와 동료 목소리·자갈길 발소리); 현장 음압 실측은 없음",
+  "behaviour_measure": "정원 내 체류 장소 선택·회피(소음 최소 구역 선택, 연못 물소리 곁 체류), 포장재별 보행 속도 변화, 사회적 접근·회피(자갈길 발소리 경고 활용·흡연구역 은신처화·사교/사적 구역의 암묵적 코드)",
+  "key_finding": "환자들은 소리 특성에 따라 정원 내 자리를 의도적으로 선택·회피했고(고속도로 소음이 가장 적은 구역 선택 vs 연못 물소리 곁 체류), 자갈길 발소리가 타인의 접근을 미리 알려 사회적 회피를 가능하게 했으며, 딱딱한 자갈에서 나무 데크로 바뀔 때 보행 속도가 느려졌다",
+  "direction_coding": [
+   "space-use/forward:supports",
+   "staying/forward:supports",
+   "movement/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": [
+   "L2"
+  ]
+ },
+ {
+  "key": "p80",
+  "reference": "Chen X, Kang J. Effects of natural sound tempo and social conditions on social Interaction: An interactive virtual experiment. Journal of Environmental Psychology. 2025;104:102630. doi:10.1016/j.jenvp.2025.102630",
+  "included_study": true,
+  "uid": "1122",
+  "label": "Chen & Kang (2025)",
+  "country": "UK (저자 소속 UCL 기준; 참가자 국적 NR)",
+  "setting": "lab(outdoor scene)",
+  "design": "lab experiment",
+  "n": "NR",
+  "domains": "social; movement",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Unity3D 가상 도시공원에서 새소리와 분수 물소리를 각각 느림(30% 압축)·보통·빠름(30% 연장) 템포로 조작하고 NPC 저밀도·고밀도 조건 교차(총 12 시나리오)",
+  "behaviour_measure": "가상공간 자유이동 중 NPC와의 상호작용 행태 기록과 설문 기반 사회적 상호작용 의향(willingness for social interaction)",
+  "key_finding": "물소리 템포가 빠를수록 중·상 수준 사회적 조건을 가진 참가자의 사회적 상호작용 의향이 유의하게 증가한 반면 새소리 템포 변화는 유의한 효과가 없었다",
+  "direction_coding": [
+   "social/forward:mixed",
+   "movement/forward:NA"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p81",
+  "reference": "Chen Y, Chen Z, Lin S, Lin X, Li S, Li T, et al. Thermal–Acoustic Interaction Impacts on Crowd Behaviors in an Urban Park. Forests. 2023;14:1758. doi:10.3390/f14091758",
+  "included_study": true,
+  "uid": "971",
+  "label": "Chen et al. (2023)",
+  "country": "China",
+  "setting": "park",
+  "design": "field experiment",
+  "n": "NR",
+  "domains": "movement; staying; space-use",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "played sound sources (grass-cutting noise, melodious music, no sound source) crossed with low/moderate/high thermal levels; LAeq and UTCI monitored",
+  "behaviour_measure": "number of people (crowd flow), number of persons staying and staying time, approach/avoidance path choice relative to the sound source, walking speed",
+  "key_finding": "Music attracted more visitors and slowed walking pace, whereas grass-cutting noise (especially under high temperature) reduced crowd flow, shortened staying time and produced avoidance paths away from the source.",
+  "direction_coding": [
+   "movement/forward:supports",
+   "staying/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L1",
+   "L4"
+  ]
+ },
+ {
+  "key": "p82",
+  "reference": "Derbal R, Rahmane A. Acoustic and perceptual spatial delimitation in public places - a multi-criteria method. STUDIES IN ENGINEERING AND EXACT SCIENCES. 2024;5:e12872. doi:10.54021/seesv5n3-086",
+  "included_study": true,
+  "uid": "OAS0198",
+  "label": "[OAS0198] Acoustic and perceptual spatial de…",
+  "country": "France; Algeria",
+  "setting": "square",
+  "design": "mixed",
+  "n": "NR (인터뷰 응답자 수·측정지점…",
+  "domains": "space-use; social; staying",
+  "direction": "forward",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "광장 중앙 분수의 물소리 대 도시 교통 소음(urban drone). Fig.2 Place Victor Hugo 축(지점1=분수 → 지점4=대로) dB(A) 원문값 — 'Etat d'Animation' 68 / 70,8 / 72 / 74; 'Etat Calme' 73 / 59 / 56 / 49; 'Silence nocturne en site urbain' 44 / 44 / 44 / 44. F",
+  "behaviour_measure": "광장 내 벤치의 배치와 이용(§3.1.2), 분수 소음을 중심으로 한 동심원형 벤치·카페 테이블 배열=음향 구역화(§4), 소구역별 이용 빈도와 일상활동의 시점·빈도·공간적 범위(§4), 사운드 시퀀스 기술에 기록된 지점별 현장 활동(분수 가장자리 착석 대화·카페 테라스·아동의 외침) (§3.3.2). 별도의 체계적 행태관찰 프로토콜·계수 자료는 없음",
+  "key_finding": "분수 소리가 형태적 경계와 어긋나는 '음향 공간'을 만들어 광장 이용을 구역화한다. §3.1.2 Place Victor Hugo에서는 지점2를 넘어서면 소음이 정보가치 없는 정상 상태가 되며 이 경계가 사람들의 공간 이용에서 가시적이고 벤치의 배치·이용이 음환경에 크게 좌우된다고 기술. §3.2.2 Sidi Djellis에서는 밀폐된 광장의 반사로 분수음이 증폭되어 응답자들이 '온종일 머물 수 있다'고 진술. §4 결론에서 물소리가 도시소음보다 우세한 소구역이 더 자주 이용되며 일부 광장은 벤치·카페 테이블이 분수 소음을 중심으로 동심원 패턴을 이룬다고 보고",
+  "direction_coding": [
+   "space-use/forward:supports",
+   "staying/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p83",
+  "reference": "Di Loreto S, Serpilli F, Lori V. Soundscape Approach in the Seaport of Ancona: A Case Study. Acoustics. 2022;4:492-516. doi:10.3390/acoustics4020031",
+  "included_study": true,
+  "uid": "858",
+  "label": "Di Loreto et al. (2022)",
+  "country": "Italy",
+  "setting": "waterfront",
+  "design": "mixed",
+  "n": "228",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "8개 클러스터 현장 바이노럴 녹음(HATS type 4100·CS-10EM, 2021년 10월 주간 11:00–16:00)을 헤드폰 재생; SPL 26.0–53.8 dBA, loudness 47.81–67.50 phone, sharpness 0.66–1.43 acum, roughness 0.34–2.96 asper, fluctuation strength 0.17–1.10 vacil",
+  "behaviour_measure": "자기보고 행태변수 — 해당 장소 방문빈도(매일~비정기), 체류시간(장소에 머무는 정도), 방문 동기; 주관적 데이터셋 정규화(normalization)에 사용",
+  "key_finding": "응답자 53%가 매일 방문·9%가 비정기 방문이었고 방문빈도·체류시간·동기를 사운드스케이프 평가 데이터의 정규화 도구로 투입했으나, 행태변수와 평가의 관계를 검정한 결과는 보고되지 않음; 보고된 결과는 음향·심리음향 지표와 주관평가(pleasant·annoying·calm 등)의 회귀관계와 클러스터별 SQI·PA",
+  "direction_coding": [
+   "space-use/reverse:NA(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p84",
+  "reference": "Fang X, Gao T, Hedblom M, Xu N, Xiang Y, Hu M, et al. Soundscape Perceptions and Preferences for Different Groups of Users in Urban Recreational Forest Parks. Forests. 2021;12:468. doi:10.3390/f12040468",
+  "included_study": true,
+  "uid": "761",
+  "label": "Fang et al. (2021)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "2034",
+  "domains": "staying; activity; social; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "22 sounds regularly heard in 6 urban recreational forest parks - natural (birds; insects; dogs; ducks; leaves; wind; water); artificial (mowing; construction; engines; bicycles; speech; children; footsteps; diabolo; trai",
+  "behaviour_measure": "length of stay in the park; visit frequency; park familiarity; presence of companions; type of recreational activity",
+  "key_finding": "The longer attendees remained in the park the more positive their overall soundscape preference; having companions and specific types of recreational use increased the frequent perception of artificial sounds; and greater park familiarity and older age raised tolerance toward sounds others find annoying",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "social/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p85",
+  "reference": "Fang X, Qi Y, Hedblom M, Gao T, Qiu L. Do soundscape perceptions vary over length of stay within urban parks? Journal of Outdoor Recreation and Tourism. 2024;45:100728. doi:10.1016/j.jort.2023.100728",
+  "included_study": true,
+  "uid": "CT0007",
+  "label": "[CT0007] Do soundscape perceptions vary ove…",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "2034 valid (2068 응…",
+  "domains": "staying",
+  "direction": "reverse",
+  "measure_generation": "G1;G3",
+  "mmat": "moderate",
+  "exposure": "공원 현장의 8개 개별음 — 자연음(새소리·잎사귀 스침), 기계음(방송음악·자전거 주행), 인간음(주변대화·발소리), 교통소음(자동차·오토바이) — 및 전체 사운드스케이프; 10개 사이트 평균 음압 59 dBA(B&K 2250 class 1, 1 s logging, 15분 측정)",
+  "behaviour_measure": "사이트 내 자기보고 체류시간 4구간(<30 min / 30 min-1 h / 1-3 h / >3 h)을 GLM 독립변수로 투입 — 26.6%(542명)·36.2%(737명)·29.7%(604명)·7.4%(151명); 연령·동반자·방문빈도 등 11개 사회·인구·행태 항목은 공변량",
+  "key_finding": "35개 지각 지표 중 7개만 체류시간에 유의하게 변화 — 전체 지각 loudness는 30분-1시간에 정점을 찍고 3시간 이후 유의하게 낮아졌으며, 새·잎사귀·방송음악·자전거 소리의 지각 발생빈도는 1시간 내 유의 증가 후 자연음은 안정·기계음은 1-3시간에 정점; 새 음원의 시각적 확인은 3시간 이후에야 늘어남",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p86",
+  "reference": "Feldstein IT, Cavallo V. The Impact of Auditory Traffic Perception on Pedestrians’ Street-Crossing Behavior: Insights from Real and Virtual Environments. PRESENCE: Virtual and Augmented Reality. 2025;34:303-321. doi:10.1162/pres.a.8",
+  "included_study": true,
+  "uid": "CT0391",
+  "label": "[CT0391] The Impact of Auditory Traffic Per…",
+  "country": "Germany",
+  "setting": "mixed",
+  "design": "field experiment",
+  "n": "30 participants (1…",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "moderate",
+  "exposure": "Presence versus absence of auditory perception of an approaching vehicle. In the real street, the sound-deprived group wore hearing protection while the other group heard the environment normally; in the virtual environm",
+  "behaviour_measure": "Shortest accepted time-to-contact (TTC) at the moment the participant judged crossing to be no longer safe: standing one step into the street, participants stepped back onto the curb, crossing a photo",
+  "key_finding": "Pedestrians who could not hear the approaching vehicle accepted significantly shorter time-to-contact, that is behaved more riskily, in both settings: the mean accepted TTC was 0.30 s shorter without sound in the real street and 0.28 s shorter without sound in the virtual environment, an average reduction of about 10% from the real-street baseline of 2.9 s (§4.2 [page 8], §5.1 [page 9]). The effect of removing sound ",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L8"
+  ]
+ },
+ {
+  "key": "p87",
+  "reference": "Fu W, Ran C, Huang J, Chen Z, Fan S, Fang W, et al. Can acoustic indices reflect the characteristics of public recreational behavioral in urban green spaces? Ecological Indicators. 2023;154:110729. doi:10.1016/j.ecolind.2023.110729",
+  "included_study": true,
+  "uid": "901",
+  "label": "Fu et al. (2023)",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "35 sites",
+  "domains": "activity; movement; space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "도시녹지 35개 지점의 연속 음향 녹음 기반 음향지수 — ACI·ADI·AR·NDSI와 10개 주파수 구간 PSD, 개장시간 6:00-22:00 전 시간대 측정",
+  "behaviour_measure": "관찰로 기록한 공공 여가행태의 유형별 인원·빈도와 그 시간대별·공간별 변이(통과 보행이 최다 유형)",
+  "key_finding": "ACI·ADI·AR은 공공 여가행태와 동일한 W자형 일변동과 공간분포를 보였고(NDSI는 반대 패턴), 상관분석과 GLMM에서 음향지수가 방문객 활동 동태를 유의하게 반영했으며 PSD의 5-6·6-7·9-10 kHz 구간이 서로 다른 여가행태 정보를 담았다",
+  "direction_coding": [
+   "activity/reverse:supports(acoustic)",
+   "movement/reverse:supports(acoustic)",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p88",
+  "reference": "Gao M, Fang C. Unveiling the nonlinear effects of street-level audiovisual environments on urban cycling volume. Journal of Transport & Health. 2026;49:102313. doi:10.1016/j.jth.2026.102313",
+  "included_study": true,
+  "uid": "1306",
+  "label": "Gao & Fang (2026)",
+  "country": "China",
+  "setting": "street",
+  "design": "observational",
+  "n": "NR",
+  "domains": "movement; space-use",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "low",
+  "exposure": "Baidu 스트리트뷰 이미지에 사전학습 딥러닝을 적용해 추정한 가로 단위 사운드스케이프 — 자연음 성분·기계음(교통) 성분·소음 강도, 시각 개방도·지각된 안전·미관 등 시청각 지표와 POI·가로망 built environment 지표 동시 투입",
+  "behaviour_measure": "가로 구간(street segment)별 자전거 통행량(cycling volume) — KEEP 피트니스 앱 GPS 궤적 집계",
+  "key_finding": "시각 개방도가 크고 자연음 존재가 강하며 소음 강도가 낮고 지각 안전이 높은 가로일수록 자전거 통행량이 뚜렷하게 많았으며, 음향 변수는 변수별 임계값·포화가 있는 비선형 관계를 보였다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p89",
+  "reference": "Gidlöf-Gunnarsson A, Öhrström E. Noise and well-being in urban residential environments: The potential role of perceived availability to nearby green areas. Landscape and Urban Planning. 2007;83:115-126. doi:10.1016/j.landurbplan.2007.03.003",
+  "included_study": true,
+  "uid": "71",
+  "label": "Gidlöf-Gunnarsson & Öhrström (2007)",
+  "country": "Sweden",
+  "setting": "residential",
+  "design": "survey",
+  "n": "500",
+  "domains": "activity; space-use",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "도로교통소음 LAeq,24h 60–68 dB(최대노출 파사드, mean 62 dB·S.D. 2.14 free field), 조용한 면(LAeq,24h ≤45 dB free field) 접근 유무 2조건, 인접 녹지 이용가능성 지각 3수준",
+  "behaviour_measure": "주거지 주변 걷기·운동 빈도(매일/주 1회 이상/월 1회 이상/거의 없음)와 교통소음이 옥외 체류 욕구를 방해한 빈도(never/sometimes/often) 자기보고",
+  "key_finding": "두 소음조건 모두에서 인접 녹지 이용가능성이 '좋을수록' 장기 소음 짜증과 스트레스 관련 심리사회적 증상 유병이 감소하고 옥외공간 이용(걷기·운동)이 증가했다",
+  "direction_coding": [
+   "activity/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p90",
+  "reference": "Guo Y, Jiang X, Zhang L, Zhang H, Jiang Z. Effects of Sound Source Landscape in Urban Forest Park on Alleviating Mental Stress of Visitors: Evidence from Huolu Mountain Forest Park, Guangzhou. Sustainability. 2022;14:15125. doi:10.3390/su142215125",
+  "included_study": true,
+  "uid": "821",
+  "label": "Guo et al. (2022)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "266",
+  "domains": "space-use; activity",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "도시숲공원 9개 표본지점의 음원 유형 — 자연음(새소리·매미·물흐름·바람에 흔들리는 잎), 인공설비음(교통·방송음악·항공기·공사), 인간활동음(대화·발자국·청소·아이들 놀이)",
+  "behaviour_measure": "자기보고 이용행태 지표 — 주간 공원 이용 빈도, 방문 시간대, 방문 시간(체류) 및 이용 유형",
+  "key_finding": "방문 빈도가 높을수록 음원 지각 민감도가 높았고 방문 시간대·연령·학력에 따라 사운드스케이프 지각과 스트레스 완화 평가가 유의하게 달랐으며, 새소리 등 자연음이 심리적 스트레스 완화에 가장 크게 기여했다",
+  "direction_coding": [
+   "space-use/reverse:supports(appraisal)",
+   "activity/reverse:NA(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p91",
+  "reference": "Han T, Tang L, Liu J, Jiang S, Yan J. The Influence of Multi-Sensory Perception on Public Activity in Urban Street Spaces: An Empirical Study Grounded in Landsenses Ecology. Land. 2024;14:50. doi:10.3390/land14010050",
+  "included_study": true,
+  "uid": "CT0220",
+  "label": "[CT0220] The Influence of Multi-Sensory Per…",
+  "country": "China",
+  "setting": "street",
+  "design": "survey",
+  "n": "471 (40개 조사지점; ser…",
+  "domains": "staying; social; activity; movement",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "지각 사운드스케이프 2문항 'The soundscape is pleasant'·'The soundscape is eventful'(1 strongly disagree ~ 7 strongly agree, 1분 관찰 후 평정)를 청각(Sound) 잠재변수로 구성해 PLS-SEM에서 가로공간 특성(도로·건물·녹지·수변)과 행태 사이 매개변수로 투입; 물리 음향 측정치(dB) 없음",
+  "behaviour_measure": "자기보고 활동빈도 8종 7점 척도(1 rarely ~ 7 very frequently) — 정적: breathe the fresh air·chat·play cards·sunbathe / 동적: run·walk·walk the dog·shopping (SEM 단계에서 walking·shopping 지표는 요인부하 기준 미달로 모형에서 제외)",
+  "key_finding": "도로·수변 특성은 행태에 직접효과와 함께 청각·후각·촉각 지각을 매개로 한 정(+)의 간접효과를 보였고, 녹지는 청각·촉각 지각을 통해 정적 행태에 부(-)의 영향을 미쳤다; 저자 결론은 후각 지각의 영향이 가장 크다는 것",
+  "direction_coding": [
+   "staying/forward:NA",
+   "social/forward:NA",
+   "activity/forward:NA",
+   "movement/forward:NA"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p92",
+  "reference": "Herrmann-Lunecke MG, Mora R, Vejares P. Perception of the built environment and walking in pericentral neighbourhoods in Santiago, Chile. Travel Behaviour and Society. 2021;23:192-206. doi:10.1016/j.tbs.2021.01.002",
+  "included_study": true,
+  "uid": "746",
+  "label": "Herrmann-Lunecke et al. (2021)",
+  "country": "Chile",
+  "setting": "street",
+  "design": "qualitative",
+  "n": "120",
+  "domains": "movement; activity",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "산티아고 6개 도심인접(pericentral) 근린 보행경로의 환경요소 — 교통소음·자동차 통행이 주요 부정 요소, 가로수·넓은 보도·활성 용도가 긍정 요소(음압레벨 실측 없음)",
+  "behaviour_measure": "walking interview(고얼롱) 중 자기보고한 보행 용이·방해 요인, 경로 선택과 회피, 유발 정서",
+  "key_finding": "교통소음은 자동차 통행·좁고 훼손된 보도·어려운 횡단과 함께 보행을 방해하는 요소로 보고되었고 스트레스·공포·분노를 유발했으며, 특히 고령자와 여성에서 두드러졌다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "activity/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p93",
+  "reference": "Hong JY, Jeon JY. Comparing associations among sound sources, human behaviors, and soundscapes on central business and commercial streets in Seoul, Korea. Building and Environment. 2020;186:107327. doi:10.1016/j.buildenv.2020.107327",
+  "included_study": true,
+  "uid": "602",
+  "label": "Hong & Jeon (2020)",
+  "country": "South Korea",
+  "setting": "street",
+  "design": "mixed",
+  "n": "120 obs",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "서울 8개 가로(CBD 3·상업 5)의 음환경 — 5분 바이노럴 녹음 기반 음향 파라미터(레벨·스펙트로-시간 특성), 설문상 음원 우세도 5점 척도(traffic·human·natural·music·others)",
+  "behaviour_measure": "가로별 비디오 녹화 관찰로 산출한 crowd density(군집밀도)",
+  "key_finding": "상업가로에서는 crowd density가 사운드스케이프 예측의 핵심 지표였고 인간활동 음이 Pleasantness와 Eventfulness를 함께 높인 반면, CBD에서는 교통소음 음향 파라미터가 지배적이어서 Eventfulness 증가가 Pleasantness 감소로 이어졌다",
+  "direction_coding": [
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p94",
+  "reference": "Hosseini A, Kowkabi L. Measuring the Soundscape Quality in Urban Spaces: A Case Study of Historic Urban Area. Sustainability. 2023;15:4255. doi:10.3390/su15054255",
+  "included_study": true,
+  "uid": "930",
+  "label": "Hosseini & Kowkabi (2023)",
+  "country": "Iran",
+  "setting": "street",
+  "design": "survey",
+  "n": "288",
+  "domains": "space-use; social",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "urban sonic environment quality (pleasantness, evocative/inspiring role, space interactivity); area sound levels recorded 60-91 dB",
+  "behaviour_measure": "self-reported attendance in the public open space (purpose of attendance, willingness to attend, accompanying friends/family)",
+  "key_finding": "Sonic environment quality predicted people attendance on the historic pedestrian street: unpleasant sound conditions lowered willingness to attend and discouraged bringing friends and family, reinforcing individualistic use.",
+  "direction_coding": [
+   "space-use/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p95",
+  "reference": "Huang Z, Fu W, Tang X. Dynamic Perspectives: Spatiotemporal Characteristics and Time-Segmented Environmental Drivers of Public Recreational Behavior in Urban Parks. Land. 2026;15:811. doi:10.3390/land15050811",
+  "included_study": true,
+  "uid": "1218",
+  "label": "[1218] Dynamic Perspectives: Spatiotempor…",
+  "country": "China",
+  "setting": "park",
+  "design": "observational",
+  "n": "NR individuals (da…",
+  "domains": "space-use; activity; social; staying",
+  "direction": "forward",
+  "measure_generation": "G2;G3",
+  "mmat": "moderate",
+  "exposure": "Temporal soundscape recorded concurrently with behaviour observations at each monitoring point (Sony PCM-D100); spectrogram analysis identified dominant sound sources classified as natural sounds (NS; mainly birdsong, 54",
+  "behaviour_measure": "SOPARC-coded counts per monitoring point per hourly scan (06:00–21:00) of visitors by gender and age group (children, young, middle-aged, older adults) and by activity type: static behaviour — relaxat",
+  "key_finding": "After FDR adjustment, morning recreational sounds were positively correlated with middle-aged visitor counts and social interaction activities, morning management sounds positively with children's counts, and night-time traffic sounds negatively with middle-aged visitor counts (Figure 12). In time-segmented regressions, morning SIA was explained mainly by recreational sounds (standardized beta = 0.627) and their inte",
+  "direction_coding": [
+   "space-use/forward:mixed",
+   "activity/forward:supports",
+   "social/forward:supports",
+   "staying/forward:null"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p96",
+  "reference": "Hüg MX, Tommasini FC, Bermejo F, Evin DA, Cano Brusa M. Chromatic recurrences applied to joint walking time series of a blind mother–child dyad. The European Physical Journal Special Topics. 2026. doi:10.1140/epjs/s11734-026-02140-1",
+  "included_study": true,
+  "uid": "1211",
+  "label": "Hüg et al. (2026)",
+  "country": "Argentina",
+  "setting": "street",
+  "design": "observational",
+  "n": "2 (1 dyad)",
+  "domains": "movement; social",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "도시 보행 중 서로 다른 음향 맥락(교통·도시 소음 환경, 대화(speech) 활동 유무)",
+  "behaviour_measure": "영상 코딩한 모자 동반보행 시계열 — 보행속도, 동조·비동조 걸음 구간, chromatic recurrence 지표(REC·MaxLV·TTV·ENTV)",
+  "key_finding": "모자는 자발적 걸음 동조를 보였고 동조 구간은 더 짧고 예측가능한 반면 비동조 구간은 더 길고 덜 예측가능했으며 보행속도는 발화(speech) 활동에 따라 달라졌다",
+  "direction_coding": [
+   "movement/forward:null",
+   "social/forward:supports"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p97",
+  "reference": "Jo HI, Jeon JY. The influence of human behavioral characteristics on soundscape perception in urban parks: Subjective and observational approaches. Landscape and Urban Planning. 2020;203:103890. doi:10.1016/j.landurbplan.2020.103890",
+  "included_study": true,
+  "uid": "666",
+  "label": "Jo & Jeon (2020)",
+  "country": "France (공원 촬영지); 실험실 소재 국가 NR",
+  "setting": "lab(outdoor scene)",
+  "design": "lab experiment",
+  "n": "30",
+  "domains": "social; staying; activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "파리 3개 공원(Arènes de Lutèce·Champ de Mars·Jardin des Tuileries) 12개 지점의 360도 오디오-비주얼 VR 자극(지점별 30초 간격 5개 시점) — 음원 요소 traffic·humans·birdsong·water 지각 평가",
+  "behaviour_measure": "영상 관찰로 정량화한 인간 행태 특성 — 사회적 상호작용(alone vs group), 체류 조건(공원 내 체류 vs 통과), 활동 유형(walking·jogging/running 등)별 인원수",
+  "key_finding": "다른 사람이 내는 소리는 지각된 tranquility·peacefulness를 낮추고 dynamic·lively 경험을 높였으며, 공원 선호의 1차 결정요인은 활동 유형이 아니라 사람의 유무였다",
+  "direction_coding": [
+   "social/reverse:supports(appraisal)",
+   "staying/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p98",
+  "reference": "Kim JG, Shin WS. Forest Therapy Alone or with a Guide: Is There a Difference between Self-Guided Forest Therapy and Guided Forest Therapy Programs? International Journal of Environmental Research and Public Health. 2021;18:6957. doi:10.3390/ijerph18136957",
+  "included_study": true,
+  "uid": "726",
+  "label": "Kim & Shin (2021)",
+  "country": "South Korea",
+  "setting": "campus",
+  "design": "field experiment",
+  "n": "37",
+  "domains": "activity; movement; social",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "산림치유 활동 유형 — 자율형(가이드 없이 1.7 km 루프 단독 보행·스트레칭·호흡·명상) vs 안내형(치료사 인솔 집단활동: 숲길 걷기·맨발 걷기·포크댄스·오리엔티어링·로프게임); 음환경은 별도 측정 없이 에세이 내 청각요소(새소리·바람소리·낙엽 밟는 소리) 언급으로 포착",
+  "behaviour_measure": "무작위 배정된 산림활동 유형(단독 자율 보행 vs 집단 가이드 활동)과 에세이에 보고된 사회적 상호작용 범주 언급 빈도",
+  "key_finding": "단독 자율형 보행군은 청각요소(새소리·낙엽 밟는 소리)를 치유인자로 언급한 비율이 47.4%로 안내형 집단활동군 20.4%보다 유의하게 높아 활동 형태가 옥외 사운드스케이프 지각의 현저성을 좌우했고, 반대로 안내형 집단활동군은 사회적 상호작용 언급이 48.1% 대 8.8%로 우세했다",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)",
+   "movement/reverse:supports(appraisal)",
+   "social/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p99",
+  "reference": "Krog NH, Engdahl B, Tambs K. Effects of Changed Aircraft Noise Exposure on the Use of Outdoor Recreational Areas. International Journal of Environmental Research and Public Health. 2010;7:3890-3915. doi:10.3390/ijerph7113890",
+  "included_study": true,
+  "uid": "121",
+  "label": "Krog et al. (2010)",
+  "country": "Norway",
+  "setting": "recreation",
+  "design": "quasi-experiment",
+  "n": "1264+1370",
+  "domains": "space-use; activity",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "change in aircraft noise from the 1998 relocation of Norway's main airport; old airport closed leaving high-altitude overflights and helicopters while the new airport was expanded",
+  "behaviour_measure": "visitor vs non-visitor status at t2; frequency of use of the area in the past three months; aircraft noise reported as a reason for not visiting",
+  "key_finding": "Changed aircraft noise exposure influenced individual choices to use the local outdoor recreational areas - with noise reported as a reason for non-use - but use was largely stable and also fluctuated for reasons unrelated to noise (magnitudes not in excerpt).",
+  "direction_coding": [
+   "space-use/forward:mixed",
+   "activity/forward:null"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p100",
+  "reference": "Kuldna P, Poltimäe DH, Tuhkanen H. Perceived importance of and satisfaction with nature observation activities in urban green areas. Journal of Outdoor Recreation and Tourism. 2020;29:100227. doi:10.1016/j.jort.2019.100227",
+  "included_study": true,
+  "uid": "CT0223",
+  "label": "[CT0223] Perceived importance of and satisf…",
+  "country": "Estonia; Finland",
+  "setting": "park",
+  "design": "survey",
+  "n": "802 visitors aged …",
+  "domains": "staying; space-use; activity",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Reverse: self-reported visit behaviours (planned duration of the current visit <1 h / 1–2 h / 2–5 h / >5 h; years of visiting history; usual visiting days; yes/no use of nature trail or boardwalk, information boards and ",
+  "behaviour_measure": "Self-reported planned duration of the current visit (4 categories), length of visiting history (first time to >10 years), usual visiting days (weekdays / weekend-holidays / both), and yes/no use of na",
+  "key_finding": "Visitors planning to stay more than 5 h were more satisfied with listening to nature sounds at the site than those staying less than an hour (ordered logit coef 1.35, OR 3.9, p<0.05), whereas 1–2 h and 2–5 h stays, visiting history, reading information boards and using nature trails/boardwalks (and the birdwatching tower in a 3-site model) showed no significant association. Visitors who usually came on weekdays as we",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "space-use/reverse:null(appraisal)",
+   "activity/reverse:null(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p101",
+  "reference": "Lai P, Ou D, Zheng H. Exploring Acoustic-Visual perception and satisfaction in urban Parks: Based on behavioral analysis. Ecological Indicators. 2024;162:112022. doi:10.1016/j.ecolind.2024.112022",
+  "included_study": true,
+  "uid": "1018",
+  "label": "Lai et al. (2024)",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "1044",
+  "domains": "staying; movement; activity",
+  "direction": "reverse",
+  "measure_generation": "G1;G2",
+  "mmat": "high",
+  "exposure": "Urban park acoustic environment: LAeq measured for 10 min at each sampling site plus identified sound sources (traffic noise, music, human sounds, natural sounds) across fitness trails, open squares, tree-shaded squares ",
+  "behaviour_measure": "Behavioural state of each respondent classified as sitting, walking or acoustic behaviour and sustained for over 15 min, recorded by both observation and questioning",
+  "key_finding": "Respondents in different behavioural states (sitting, walking, acoustic) reported different acoustic-visual perceptions and satisfaction, so behavioural state conditioned soundscape evaluation and predicted acoustic, visual and overall satisfaction",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "movement/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)"
+  ],
+  "levers": [
+   "L6"
+  ]
+ },
+ {
+  "key": "p102",
+  "reference": "Lenzi S, Sádaba J, Lindborg P. Soundscape in Times of Change: Case Study of a City Neighbourhood During the COVID-19 Lockdown. Frontiers in Psychology. 2021;12. doi:10.3389/fpsyg.2021.570741",
+  "included_study": true,
+  "uid": "762",
+  "label": "Lenzi et al. (2021)",
+  "country": "Spain",
+  "setting": "square",
+  "design": "quasi-experiment",
+  "n": "50 days",
+  "domains": "movement; space-use; activity; social",
+  "direction": "reverse",
+  "measure_generation": "G2;G3",
+  "mmat": "moderate",
+  "exposure": "COVID-19 락다운 3단계에 따른 근린 광장 음환경 변화 — 5분 현장 녹음, Loudness·Acoustic Complexity·Acoustic Richness, Natural/Human/Technological 음원 분류",
+  "behaviour_measure": "지각된 인간 음원(대화·보행음) 비중, 자동차 대비 personal mobility device 음원 비중, 관찰 일지·사진에 기록된 거리 활동",
+  "key_finding": "옥외 인간활동의 중단과 재개가 사운드스케이프를 좌우해 Eventfulness·Acoustic Complexity·Acoustic Richness는 기간 중 유의하게 증가하고 Technological sounds는 감소했으며, 3단계의 거리생활 복귀와 개인이동수단 확산이 Eventfulness·Loudness 증가를 이끌었다",
+  "direction_coding": [
+   "movement/reverse:supports(both)",
+   "space-use/reverse:supports(both)",
+   "activity/reverse:supports(both)",
+   "social/reverse:supports(both)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p103",
+  "reference": "Levenhagen MJ, Miller ZD, Petrelli AR, Ferguson LA, Shr YH, Gomes DGE, et al. Ecosystem services enhanced through soundscape management link people and wildlife. People and Nature. 2021;3:176-189. doi:10.1002/pan3.10156",
+  "included_study": true,
+  "uid": "709",
+  "label": "[709] Ecosystem services enhanced throug…",
+  "country": "USA",
+  "setting": "recreation",
+  "design": "field experiment",
+  "n": "537 survey respond…",
+  "domains": "movement; space-use",
+  "direction": "both",
+  "measure_generation": "G1;G2;G3",
+  "mmat": "high",
+  "exposure": "Reverse: educational A-frame signs (e.g. 'Enter Quietly') asking visitors to speak softly, mute phones/electronics and have children walk quietly, placed in alternating weekly blocks (existing quiet signage covered in si",
+  "behaviour_measure": "Visitor walking speed (m/s) timed between visual markers on 9 trail walkways (23.6-59.1 m); hourly visitor count on the trail (log10, calibrated counters) as the crowd/visitation predictor of sound le",
+  "key_finding": "Quiet-behaviour signage lowered daily-averaged L50 from 40.8 to 39.6 dB(A) (-1.19 dB(A)), and sound level rose more slowly with visitor numbers when signs were present (500 visitors: 44.0 vs 38.4 dB(A)), an acoustic equivalent of a 20.6% reduction in visitation. Walking speed did not differ between sign-absent and sign-present blocks (1.03 vs 1.01 m/s). Reported ability to hear natural sounds did not differ by treatm",
+  "direction_coding": [
+   "movement/forward:null",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p104",
+  "reference": "Li H, Luo W, Hou Y, Xia Y, Yao J, Kang N, et al. Factors Affecting Perceived Health Benefits and Use Behaviors in Urban Green Spaces During the COVID-19 Pandemic in Southern China Megacities. Frontiers in Public Health. 2021;9. doi:10.3389/fpubh.2021.759444",
+  "included_study": true,
+  "uid": "725",
+  "label": "Li et al. (2021)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "628",
+  "domains": "space-use; activity",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "perceived quality/quantity of urban green space soundscape rated on a 5-point Likert scale as one of 15 UGS component items (landscape characteristics block) during the COVID-19 pandemic",
+  "behaviour_measure": "frequency of visits; duration of visits; activity intensity",
+  "key_finding": "Soundscape (together with green space access and maintenance) significantly predicted perceived physical/mental/social health benefits; but use behaviours (visit frequency; duration; activity intensity) were determined mainly by sociodemographic context and only weakly by UGS components; with place attachment mediating effects on visit frequency and duration",
+  "direction_coding": [
+   "space-use/forward:null",
+   "activity/forward:null"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p105",
+  "reference": "Lin J, Wang X, Lin G. Performance and atmosphere in urban public spaces: Street music in Guangzhou, China. Geographical Research. 2024;62:279-292. doi:10.1111/1745-5871.12632",
+  "included_study": true,
+  "uid": "OAS0011",
+  "label": "[OAS0011] Performance and atmosphere in urba…",
+  "country": "China",
+  "setting": "mixed",
+  "design": "mixed",
+  "n": "200 valid audience…",
+  "domains": "staying; social; space-use",
+  "direction": "both",
+  "measure_generation": "G1;G2;G3",
+  "mmat": "low",
+  "exposure": "Live street music (busking) as an added sound source in urban public space: guitar, violin and saxophone performance whose genre, tempo, lyrics and amplification are adapted to the venue - at busy plazas and commercial s",
+  "behaviour_measure": "Stopping to listen and appreciate the performance; staying/lingering at a performance site and duration of stay; applauding, including clapping after other audience members' applause; singing along wi",
+  "key_finding": "Street music elicited observable engagement from passers-by: about 65% of respondents said they would stop and appreciate street music if permitted, 38% said the atmosphere of the venue made them stay and listen, and 69% clapped after others had applauded, with further responses including video recording, singing along and holding up phone flashlights (§5·§7·Fig. 2). Engagement was contingent on the setting: at high-",
+  "direction_coding": [
+   "staying/forward:supports",
+   "social/forward:supports",
+   "space-use/forward:supports",
+   "space-use/reverse:supports(both)"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p106",
+  "reference": "Lin D, Li T, Chen Z, Li L. Effects of interactions between thermal and acoustic environments on subjective comfort evaluations in outdoor public spaces. Journal of Asian Architecture and Building Engineering. 2025;24:367-382. doi:10.1080/13467581.2023.2292069",
+  "included_study": true,
+  "uid": "1121",
+  "label": "Lin et al. (2025)",
+  "country": "China",
+  "setting": "campus",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "activity",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "캠퍼스 옥외 5개 공간(가로 2·광장·수변·잔디밭)의 실측 음환경 — AR844 소음계(30-130 dBA)로 LAeq 측정, RayMan PET와 동시 기록",
+  "behaviour_measure": "설문으로 수집한 신체활동수준(PAL)과 7점 척도 음향쾌적감(ACV)·열쾌적감(TCV)·전반쾌적감(OCV)",
+  "key_finding": "신체활동수준(PAL)을 적정 수준으로 낮추면 음향쾌적감·열쾌적감·전반쾌적감이 모두 향상되었고 PET 30.1도에서 음향지각이 가장 쾌적했다",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p107",
+  "reference": "Lin M, Chau CK, Hou H, Tang SK, Chung WK, Yu HM. Assessing the impact of landscape context on soundscape quality in multifunctional urban open spaces. Journal of Urban Management. 2026;15:1757-1769. doi:10.1016/j.jum.2026.04.003",
+  "included_study": true,
+  "uid": "1202",
+  "label": "Lin et al. (2026)",
+  "country": "China (Hong Kong)",
+  "setting": "residential",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "공공주택단지 옥외 미시 기능공간(sitting-out area·놀이터·동선공간)의 음환경 — 정류점별 1분 바이노럴 녹음(B&K Type 4101 + 2270), 음원 지배도·라우드니스와 GoPro Max 360 파노라마 시각지표",
+  "behaviour_measure": "기능공간 유형별로 진행 중이던 활동·이벤트(예: 놀이터의 아이들 노는 소리)를 예측변수로 반영; 행태 자체의 정량 아웃컴은 없음",
+  "key_finding": "미시 기능공간 유형과 그곳에서 진행되는 활동이 사운드스케이프 평가를 크게 바꾸어 놀이터의 아이들 노는 소리는 활기와 사운드스케이프 품질을, sitting-out area의 나뭇잎 소리는 전반 품질을 높였다",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p108",
+  "reference": "Liu J, Wang Y, Zimmer C, Kang J, Yu T. Factors associated with soundscape experiences in urban green spaces: A case study in Rostock, Germany. Urban Forestry & Urban Greening. 2019;37:135-146. doi:10.1016/j.ufug.2017.11.003",
+  "included_study": true,
+  "uid": "539",
+  "label": "Liu et al. (2019)",
+  "country": "Germany",
+  "setting": "park",
+  "design": "survey",
+  "n": "400",
+  "domains": "staying; activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "everyday soundscape of green spaces designated quiet areas (Lden < 50 dB) characterised by 12 sounds including street traffic motorcycle noise bird song water sound and tree rustling",
+  "behaviour_measure": "length of stay (<1 h / 1-3 h / >3 h); visit frequency; five visit motivations",
+  "key_finding": "Among the social/demographic/behavioural factors length of stay was the one most associated with soundscape experience (especially perception of street traffic sound and bird song) and all five visit motivations were positively related to overall soundscape preference with 'Enjoy a quiet environment' the strongest (rho = 0.323).",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p109",
+  "reference": "Lobo Soares AC, Bento Coelho JL. Urban park soundscape in distinct sociocultural and geographical contexts. Noise Mapping. 2016;3. doi:10.1515/noise-2016-0016",
+  "included_study": true,
+  "uid": "379",
+  "label": "Lobo Soares & Bento Coelho (2016)",
+  "country": "Brazil; Portugal",
+  "setting": "park",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "공원 내·외부 LAeq 1/3-octave 측정과 음원별 가청도(masking threshold) 실험실 분석, 사운드맵(<45~>75 dB 5 dB 간격); 음원은 도로교통·기타 전기기계음(환기·공사·레크리에이션)·인간음(대화·아이놀이·고함)·동물음(주로 새)·자연음(물·바람·비)",
+  "behaviour_measure": "공원별 여가활동 종류와 이용 실태(Table 4), 방문 목적·계획된 활동에 대한 기대 — 사운드워크·인터뷰·설문으로 수집",
+  "key_finding": "지리·기후가 공원 이용 활동과 행태를 결정하고 그 활동이 방출하는 자연·인공 음이 공원 사운드스케이프를 형성해, Belém과 Lisbon의 상이한 사회문화·환경 맥락에서 소리환경 평가와 평온감이 서로 다르게 나타났다",
+  "direction_coding": [
+   "activity/reverse:supports(both)",
+   "space-use/reverse:supports(both)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p110",
+  "reference": "Lu X, Xie Z, Zhu P, Dai X, Zhang Y, Tao W, et al. Comparative evaluation of soundscapes in human activities spatial contexts of pedestrian spaces adjacent to arterial roads. Science of The Total Environment. 2024;928:172198. doi:10.1016/j.scitotenv.2024.172198",
+  "included_study": true,
+  "uid": "999",
+  "label": "Lu et al. (2024)",
+  "country": "China",
+  "setting": "lab(outdoor scene)",
+  "design": "lab experiment",
+  "n": "30",
+  "domains": "activity; social",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "Seven laboratory auditory environments combining 68 dB traffic noise with residential activity sounds or commercial activity sounds at varying signal-to-noise ratios representing low and high activity intensity (field LA",
+  "behaviour_measure": "Human activity spatial context operationalised as activity type (commuting, residential, commercial) and activity intensity (SNR of activity sounds over traffic noise); no behaviour was observed on pa",
+  "key_finding": "Adding human activity sounds to constant traffic noise lowered the perceived dominance of traffic noise and raised acoustic comfort despite higher acoustic energy, with best comfort for low-intensity residential and high-intensity commercial activity and more actively engaging soundscapes at higher activity intensity",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)",
+   "social/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p111",
+  "reference": "Ma KW, Mak CM, Wong HM. Effects of environmental sound quality on soundscape preference in a public urban space. Applied Acoustics. 2021;171:107570. doi:10.1016/j.apacoust.2020.107570",
+  "included_study": true,
+  "uid": "713",
+  "label": "[713] Effects of environmental sound qua…",
+  "country": "China (Hong Kong)",
+  "setting": "park",
+  "design": "survey",
+  "n": "150 visitors (30 p…",
+  "domains": "space-use; staying",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Reverse: self-reported visit behaviour (visit frequency, duration of stay, aim of visit) as predictors of soundscape evaluation. Acoustic environment: 10-min Bruel & Kjaer 2270 measurements per location of LZeq, LAeq, LZ",
+  "behaviour_measure": "Self-reported visit frequency (ordinal 1 = monthly to 4 = every day), duration of stay (<30, 30-60, 60-120, >120 min) and aim of visit (reported descriptively only: playing with children 32.0%, sports",
+  "key_finding": "Visit frequency was retained, together with perceived pleasantness and preference for natural sounds, as a positive predictor of overall preference for a good soundscape (beta = 0.18), i.e. more frequent park users expressed stronger preference for a good soundscape, whereas visit frequency and duration of stay were not retained as predictors of soundscape satisfaction. Playgrounds, where human activity raised LAmax ",
+  "direction_coding": [
+   "space-use/reverse:supports(appraisal)",
+   "staying/reverse:null(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p112",
+  "reference": "Marquart H, Stark K, Jarass J. How are air pollution and noise perceived en route? Investigating cyclists’ and pedestrians’ personal exposure, wellbeing and practices during commute. Journal of Transport & Health. 2022;24:101325. doi:10.1016/j.jth.2021.101325",
+  "included_study": true,
+  "uid": "833",
+  "label": "Marquart et al. (2022)",
+  "country": "Germany",
+  "setting": "street",
+  "design": "mixed",
+  "n": "28",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G1;G3",
+  "mmat": "high",
+  "exposure": "베를린 퇴근 통근경로의 개인 노출 실측 — 웨어러블 센서로 소음 dB(A) 2초 간격·입자수(PNC) 1분 간격·GPS 동시 기록, 도로교통 소음과 녹지·수변의 정온함 대비",
+  "behaviour_measure": "경로 선택과 hidden path 이용, 배출원과 거리 두기 등 보호 행태, GPS로 기록된 실제 통근 경로",
+  "key_finding": "자전거·보행 통근자는 소음·대기오염 노출을 줄이려 녹지가 있는 hidden path로 우회하고 배출원과 거리를 두는 보호 행태를 취했으며, 실측 노출이 높아도 녹지·물소리·사람의 존재가 있으면 그 구간을 긍정적으로 평가했다",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p113",
+  "reference": "Meng Q, Kang J. Effect of sound-related activities on human behaviours and acoustic comfort in urban open spaces. Science of The Total Environment. 2016;573:481-493. doi:10.1016/j.scitotenv.2016.08.130",
+  "included_study": true,
+  "uid": "341",
+  "label": "Meng & Kang (2016)",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "movement; staying; activity",
+  "direction": "both",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "음원 관련 활동 7종 — music-related(Folk Dancing, Zombie Dancing, Qing Gong, Tai Ji) 4종과 human sound-related(Whip Whipping, Roller Skidding, Playing Cards) 3종; 활동 유형·참여 인원(1–3명 vs 6명 초과) 및 aural-visual 4조건(음·활동 유무 조합)",
+  "behaviour_measure": "활동 구역 외곽 0–10 m 내 보행자 행동 4종의 비율 — standing and watching, passing by, performing exercises, sitting (현장 영상 촬영 후 실험실에서 코딩)",
+  "key_finding": "음악 관련 활동은 통과 보행자의 5.1–21.5%를 서서 구경하는 행동으로 전환시킨 반면 운동 행동에는 영향이 작았고, 참여 인원이 1–3명이면 보행자 행동 영향이 미미하나 6명 초과 시 뚜렷했으며, 역방향으로 이 활동들이 음압을 9.6–16.4 dBA 상승시켰다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "staying/forward:supports",
+   "activity/forward:null",
+   "activity/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p114",
+  "reference": "Meng Q, Sun Y, Kang J. Effect of temporary open-air markets on the sound environment and acoustic perception based on the crowd density characteristics. Science of The Total Environment. 2017;601-602:1488-1495. doi:10.1016/j.scitotenv.2017.06.017",
+  "included_study": true,
+  "uid": "406",
+  "label": "Meng et al. (2017)",
+  "country": "China",
+  "setting": "street",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "임시 노천시장 개설 여부와 구역화 개입(2016년 8월 청과·식품·의류 3개 존으로 분리, 전후 7월·9월 측정); 시장 미개설 대비 SPL·주관적 loudness 변화 및 존별 음압",
+  "behaviour_measure": "군중밀도(person/m²) — 40 m×10 m 조사구역을 고소에서 30초 간격 5분간 촬영, 5 m×5 m 그리드로 인원 계수 후 면적으로 나눈 평균값",
+  "key_finding": "구역화 없는 임시 노천시장은 시장 부재 대비 음압 2.4 dBA와 주관적 loudness 0.21을 높였고, 군중밀도 증가에 따라 음압·loudness는 증가하는 반면 음향 쾌적성은 포물선 관계를 보이며 판매 존별로 상반된 추세를 나타냈다",
+  "direction_coding": [
+   "space-use/reverse:supports(both)"
+  ],
+  "levers": [
+   "L6"
+  ]
+ },
+ {
+  "key": "p115",
+  "reference": "Meng Q, Zhao T, Kang J. Influence of Music on the Behaviors of Crowd in Urban Open Public Spaces. Frontiers in Psychology. 2018;9. doi:10.3389/fpsyg.2018.00596",
+  "included_study": true,
+  "uid": "481",
+  "label": "Meng et al. (2018)",
+  "country": "China",
+  "setting": "square",
+  "design": "field experiment",
+  "n": "NR",
+  "domains": "movement; staying; space-use",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "high",
+  "exposure": "familiar pop song 'Free to Fly' at 120 bpm reproduced through a concealed loudspeaker at 88-90 dBA cyclically alternated with silence; background level 56.7 dBA and 88.3 dBA at 2 m from the source",
+  "behaviour_measure": "path and speed of passing-by behaviour; area perimeter and speed of walking-around paths; crowd density of sitting behaviour by distance from the sound source",
+  "key_finding": "Music centralised passing-by paths (8.3% of people walked near the square edge without music vs 0% with music) reduced the mean area and perimeter of walking-around paths slowed walking-around speed by 0.296 m/s and concentrated sitting nearer the sound source while passing-by speed was unchanged.",
+  "direction_coding": [
+   "movement/forward:supports",
+   "staying/forward:supports",
+   "space-use/forward:supports"
+  ],
+  "levers": [
+   "L1"
+  ]
+ },
+ {
+  "key": "p116",
+  "reference": "Merlino S, Mondada L, Söderström O. Walking through the city soundscape: an audio-visual analysis of sensory experience for people with psychosis. Visual Communication. 2023;22:71-95. doi:10.1177/14703572211052638",
+  "included_study": true,
+  "uid": "979",
+  "label": "Merlino et al. (2023)",
+  "country": "NR",
+  "setting": "street",
+  "design": "qualitative",
+  "n": "NR",
+  "domains": "movement; social",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "high",
+  "exposure": "Naturally occurring urban street sounds and noise during walk-alongs, including short and very loud metallic noises near a parked truck, a car horn and a strident tyre screech",
+  "behaviour_measure": "Video-coded embodied and verbal conduct while walking: gaze reorientation and looking down, orienting to the noise source, walking away from the partner and solitary gait, turn-taking (minimal and del",
+  "key_finding": "Loud strident street noises were followed by observable disengagement in the participant with psychosis: gaze aversion and orienting toward the noise source, progressively walking away from the partner and minimal or delayed conversational contributions including a 29-second silence, the longest of the entire walk-along",
+  "direction_coding": [
+   "movement/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": [
+   "L4",
+   "L10"
+  ]
+ },
+ {
+  "key": "p117",
+  "reference": "Morillas JMB, Montes González D, Vílchez-Gómez R, Rey-Gozalo G. Estimation of the Occurrence and Significance of Noise Effects on Pedestrians Using Acoustic Variables Related to Sound Energy in Urban Environments. Applied Sciences. 2024;14:11212. doi:10.3390/app142311212",
+  "included_study": true,
+  "uid": "CT0322",
+  "label": "[CT0322] Estimation of the Occurrence and S…",
+  "country": "Spain",
+  "setting": "street",
+  "design": "observational",
+  "n": "105 (보행자 설문 응답자; 상…",
+  "domains": "social",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "도로교통이 주 음원인 도시가로 표본지점에서 15분 현장 실측(마이크 1.5 m, class 1 분석기): LZeq 60–81 dB, LAeq 48–73 dB, LCeq 58–79 dB, LASmin 35–55 dB, LASmax 68–87 dB, SIL 42–65 dB, Leq20–200Hz 59–81 dB 및 1/3-옥타브밴드. 조사 중 자연음 35.2%, 인적음 82.0%, 작업·기계음 ",
+  "behaviour_measure": "소음이 유발한 (d) 대면 대화 중단, (e) 대면 대화 시 목소리 높이기, (f) 전화 대화 중단, (g) 전화 대화 시 목소리 높이기의 발생 정도·빈도 0–10 평정 (동일 설문의 a 짜증·b 놀람·c 귀 불쾌·h 시끄러움·i 성가심은 지각 문항으로 별도)",
+  "key_finding": "소음 에너지가 클수록 대화 중단·목소리 높이기가 함께 증가(모든 음향지표에서 정적 상관, r≈0.5–0.7), 대면 대화 관련 효과가 전화 대화보다 더 크게 설명되고 대면 발성증대는 저주파가, 전화 발성증대는 중·고주파가 상대적으로 우세",
+  "direction_coding": [
+   "social/forward:supports"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p118",
+  "reference": "Nguyen T, Nishimura Y, Nishimura S. Horn Use Patterns and Acoustic Characteristics in Congested Urban Traffic: A Case Study of Ho Chi Minh City. Acoustics. 2025;7:36. doi:10.3390/acoustics7020036",
+  "included_study": true,
+  "uid": "1138",
+  "label": "Nguyen et al. (2025)",
+  "country": "Vietnam (field observation in Ho Chi Minh City); anechoic-ch",
+  "setting": "street",
+  "design": "mixed",
+  "n": "30",
+  "domains": "activity; social",
+  "direction": "reverse",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "Motorcycle horn-use behaviour classified as attention signals P1-P3 (single, double, triple presses of 0.5-0.7 s with 0.3-0.5 s intervals) and warning signals P4-P6 (single press > 1 s; short presses ending in a prolonge",
+  "behaviour_measure": "Horn-use pattern typology coded from rush-hour video and SLM recording plus interviews (number of presses, press duration, inter-press interval), and the resulting A-weighted LAeq,T over a fixed 1.5 s",
+  "key_finding": "In congested Ho Chi Minh City traffic riders habitually use multi-press and prolonged horn patterns rather than the single press assumed by regulation, so the signalling behaviour itself raises emitted level by 13-17 dB(A) and shifts low- and high-frequency content, pushing street noise beyond WHO daytime guidance; the authors frame horn noise as a behavioural as well as a technical problem",
+  "direction_coding": [
+   "activity/reverse:supports(acoustic)",
+   "social/reverse:supports(acoustic)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p119",
+  "reference": "Ozturk ZS, Aletta F, Kang J. Exploring the Soundscape Perception of Streets: A Thematic Analysis of Focus Groups with Experts. Sustainability. 2026;18:4369. doi:10.3390/su18094369",
+  "included_study": true,
+  "uid": "1232",
+  "label": "Ozturk et al. (2026)",
+  "country": "UK (UCL-run online focus groups; participants based in Turki",
+  "setting": "street",
+  "design": "qualitative",
+  "n": "12",
+  "domains": "movement; social; space-use; staying",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "Street soundscape as experienced and discussed by experts: traffic and mechanical noise, ambulance and police sirens, natural sounds and water features, silence, religious and cultural soundmarks (adhan, church bells), s",
+  "behaviour_measure": "Thematically coded behaviour reported in transcripts: route choice and detours, walking speed, orientation of pedestrian flows toward or away from sound sources, pausing to talk, gathering or leaving ",
+  "key_finding": "Experts reported that street soundscapes steer pedestrian behaviour: soundmarks such as the adhan orient pedestrian flows and structure daily rhythms, aversive sounds prompt detours or withdrawal from an area, sound and lighting shape whether people pause to talk or gather, and adaptive strategies such as bone-conduction headphones are adopted; silence was a dilemma, read as safe or unsafe depending on pedestrian den",
+  "direction_coding": [
+   "movement/forward:supports",
+   "social/forward:supports",
+   "space-use/forward:supports",
+   "staying/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p120",
+  "reference": "Pakravan M. Soundscape and sonic memory: dynamics of Jewish and Muslim day-to-day social interactions in Udlajan, Tehran. Sound Studies. 2017;3:134-151. doi:10.1080/20551940.2018.1451221",
+  "included_study": true,
+  "uid": "435",
+  "label": "Pakravan (2017)",
+  "country": "Iran",
+  "setting": "street",
+  "design": "qualitative",
+  "n": "10",
+  "domains": "space-use; social; movement",
+  "direction": "both",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "1959-1979년 및 현재 Udlajan 근린의 일상 사운드스케이프 — 골목 행상의 호객 노래·가금상점 닭 소리·상거래음·유대-페르시아어 억양·시나고그 히브리어 기도·무하람 북과 애도 낭송·현재의 교통소음 (음향 실측 없음)",
+  "behaviour_measure": "회고 내러티브에 나타난 공공공간 이용·출입·회피 행동(닭 소리를 듣고 길 건너편으로 방향 전환, 시나고그·모스크 출입 자제, 무하람 행렬을 인도에서 관람·기부, 마당 결혼식을 지붕에서 관람)과 유대인-무슬림 간 일상 사회적 상호작용·포함/배제 실천",
+  "key_finding": "특정 소리가 집단 경계 표지로 작동해 공공공간 이용·회피 행동을 유발했고(가금상점 소리에 길 반대편으로 방향 전환, 기도 소리에 시나고그 출입 자제), 역으로 종교의례·행상·상거래 등 주민 행위가 근린 사운드스케이프를 형성했으며, 권력관계는 유대인의 공적 소리 실천(토라 이송 행렬·확성기 사용)을 제약했다",
+  "direction_coding": [
+   "movement/forward:supports",
+   "space-use/forward:supports",
+   "social/forward:supports",
+   "social/reverse:supports(acoustic)",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p121",
+  "reference": "Ramón-Turner Ó, Bordón JDR, González-Rodríguez A, Lorenzo-Navarro J, Castrillón-Santana M, Álamo GM, et al. Noise Levels Due to Commercial and Leisure Activities in Urban Areas: Experimental Validation of a Numerical Model Fed with Crowd Density Estimation Using Computer Vision. Sensors. 2025;25:3604. doi:10.3390/s25123604",
+  "included_study": true,
+  "uid": "CT0348",
+  "label": "[CT0348] Noise Levels Due to Commercial and…",
+  "country": "Spain",
+  "setting": "street",
+  "design": "mixed",
+  "n": "NR (참가자 없음; 관측 단위 …",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G3",
+  "mmat": "moderate",
+  "exposure": "상업·여가활동에서 발생하는 인위적 소음(Street Canyon). 파사드 부착 키트(소음계 연결 마이크·RGB-D 카메라·풍속계)로 SPL 장기 측정; 모델은 사람을 A-weighted pink noise 점음원으로 두고 음원레벨을 군중밀도 d(people/m2)에 선형 연동",
+  "behaviour_measure": "가로 내 인원수와 군중밀도(people/m2) — YOLOv8 medium(confidence 0.2, IoU 0.7)으로 카메라 이미지에서 사람 검출·계수, 바운딩박스 좌표로 점유면적별 밀도 산출",
+  "key_finding": "군중밀도가 오를수록 개별 발화 음원레벨이 선형 증가해야 실측 소음이 설명되며, 밀도 기반 예측모델은 통제환경에서 실측과 3 dB 이내(75%)·3.5 dB 이내(100%)로 일치했다",
+  "direction_coding": [
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L6"
+  ]
+ },
+ {
+  "key": "p122",
+  "reference": "Ren X, Li Y, Liu H, Tognia M. How Individual and Sound Characteristics Interactively Determine Perceived Soundscape Restorativeness in Coastal Urban Spaces—An Empirical Study in a Typical Sea-fronting Context. Landscape Architecture Frontiers. 2026;14:260017. doi:10.15302/j-laf-2026-0017",
+  "included_study": true,
+  "uid": "1242",
+  "label": "Ren et al. (2026)",
+  "country": "China",
+  "setting": "waterfront",
+  "design": "survey",
+  "n": "201",
+  "domains": "staying; activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "dominant perceived sounds (sea waves, wind, traffic and other mechanical/anthropogenic sounds) and measured ambient LAeq (BSWA801; responses above 73 dBA excluded)",
+  "behaviour_measure": "self-reported visit duration, visit frequency, visit purpose and activity intensity",
+  "key_finding": "Behavioural patterns (visit duration, frequency and activity intensity) were significantly associated with all four perceived soundscape restorativeness components, and individual/behavioural factors outweighed sound characteristics in determining Fascination, Being-away and Compatibility.",
+  "direction_coding": [
+   "staying/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p123",
+  "reference": "Reuß K, Huth C. Transforming urban landscapes: characteristics of urban green spaces for year-round green exercise in Germany. German Journal of Exercise and Sport Research. 2026;56:549-557. doi:10.1007/s12662-026-01101-z",
+  "included_study": true,
+  "uid": "1305",
+  "label": "[1305] Transforming urban landscapes: cha…",
+  "country": "Germany",
+  "setting": "park",
+  "design": "survey",
+  "n": "408 participants (…",
+  "domains": "activity",
+  "direction": "both",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Self-rated importance of natural sounds in urban green spaces for year-round green exercise (single 5-point Likert item within a 12-item natural-elements battery, alpha = 0.88); no acoustic measurement or site-specific s",
+  "behaviour_measure": "Self-reported green exercise activity in UGS under different meteorological conditions (precipitation, cold, strong wind, heat, sun radiation; item wording and scale not reported); type of sport pract",
+  "key_finding": "Natural sounds were the most highly rated natural element for year-round green exercise (76.3% rather important). Their importance correlated weakly and positively with green exercise under precipitation (rho = 0.151) and cold (rho = 0.170) but not under strong wind, heat or sun radiation, and natural-element ratings did not differ significantly between sport clusters.",
+  "direction_coding": [
+   "activity/forward:supports",
+   "activity/reverse:null(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p124",
+  "reference": "Rey Gozalo G, Barrigón Morillas JM, Montes González D, Atanasio Moraga P. Relationships among satisfaction, noise perception, and use of urban green spaces. Science of The Total Environment. 2018;624:438-450. doi:10.1016/j.scitotenv.2017.12.148",
+  "included_study": true,
+  "uid": "494",
+  "label": "Rey Gozalo et al. (2018)",
+  "country": "Spain",
+  "setting": "park",
+  "design": "survey",
+  "n": "182",
+  "domains": "activity; space-use; social",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "high",
+  "exposure": "Cáceres 도시 녹지 7곳의 소음 — 설문과 동시에 실측한 Leq(dB)·sharpness 등 음향지표, 주 음원은 도로교통과 사람 소리(목소리·아이들·공사·유지관리)이며 동물·물소리 포함",
+  "behaviour_measure": "녹지 내 활동(talking·reading·relaxing·walking·exercising) 수행 빈도와 소음으로 방해받는 빈도(5점 Likert), 녹지 이용 유형",
+  "key_finding": "소음이 낮은 지점일수록 산책·휴식 활동 빈도가 높았고, 소음으로 가장 자주 방해받는 활동은 걷기·대화(및 대화 중단)였다",
+  "direction_coding": [
+   "activity/forward:supports",
+   "space-use/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p125",
+  "reference": "Rey Gozalo G, Barrigón Morillas JM, Montes González D. Perceptions and use of urban green spaces on the basis of size. Urban Forestry & Urban Greening. 2019;46:126470. doi:10.1016/j.ufug.2019.126470",
+  "included_study": true,
+  "uid": "560",
+  "label": "Rey Gozalo et al. (2019)",
+  "country": "Spain",
+  "setting": "park",
+  "design": "survey",
+  "n": "210",
+  "domains": "activity; space-use; social",
+  "direction": "forward",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "Cáceres 대형(22.0·10.6 ha)·소형(0.5-3.2 ha) 도시 녹지의 소음 — 설문과 동시 실측한 Leq(binaural Noise Book·ISO 1996-2), 소음 짜증 8항목(도로교통·아이들·비명·공사·유지관리·동물·물)",
+  "behaviour_measure": "녹지 내 활동 수행 빈도 6항목(reading·taking children outside·relaxing·exercising·walking·talking, 5점 Likert)",
+  "key_finding": "녹지 규모는 걷기·운동·휴식 빈도와 정적 상관을 보였고, 수목(groves) 존재는 두 유형 모두에서 신체활동을 촉진했으며 대기질과 소음 부재는 대형 공원의 휴식 활동에 기여했다",
+  "direction_coding": [
+   "activity/forward:supports",
+   "space-use/forward:supports",
+   "social/forward:null"
+  ],
+  "levers": [
+   "L5"
+  ]
+ },
+ {
+  "key": "p126",
+  "reference": "Routhier F, Lettre J, Pigeon C, Martel V, Binet R, Vézina V, et al. Three pedestrian phasing with audible pedestrian signals configurations: Experience of blind or visually impaired persons in Quebec City (Canada). Journal of Transport & Health. 2024;39:101938. doi:10.1016/j.jth.2024.101938",
+  "included_study": true,
+  "uid": "CT0371",
+  "label": "[CT0371] Three pedestrian phasing with audi…",
+  "country": "Canada",
+  "setting": "street",
+  "design": "field experiment",
+  "n": "18 participants (1…",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G2;G3",
+  "mmat": "low",
+  "exposure": "3종 pedestrian phasing x APS 구성(exclusive+non-directional / exclusive+directional / concurrent+directional); 횡단거리 short 15±2.5 m vs long 25±2.5 m; 시각장애 보행자가 실제 교차로를 횡단",
+  "behaviour_measure": "횡단 궤적(진행률 5% 구간별 safety corridor 내 참가자 비율, inner=risk zone / outer=danger zone 비율), 출발·도착 위치, 중앙분리대 접촉 건수",
+  "key_finding": "GPS 궤적 기준으로는 6개 횡단회랑(3개 APS 구성) 간 일관된 안전수준 차이가 없었고, 주관적 안전감만 exclusive+directional 단거리 회랑에서 가장 높았다",
+  "direction_coding": [
+   "movement/forward:null"
+  ],
+  "levers": [
+   "L8"
+  ]
+ },
+ {
+  "key": "p127",
+  "reference": "Shi YX. Sound, Symbol, and Space: An Ethnosemiotic Analysis of Vernacular Soundscapes in Honghai Morning Market. Korea Institute of Design Research Society. 2025;10:49-63. doi:10.46248/kidrs.2025.2.49",
+  "included_study": true,
+  "uid": "OAS0041",
+  "label": "[OAS0041] Sound, Symbol, and Space: An Ethno…",
+  "country": "China",
+  "setting": "street",
+  "design": "qualitative",
+  "n": "NR (no participant…",
+  "domains": "movement; staying; social",
+  "direction": "both",
+  "measure_generation": "G1;G2",
+  "mmat": "moderate",
+  "exposure": "Market soundscape recorded with a ZOOM H6 recorder along a fixed soundwalk route (each walk ca. 40 min, at opening, peak and pre-closure hours) and mapped as 12 representative sources from a 44 min 17 s recording, with d",
+  "behaviour_measure": "Observed immediate behavioural responses to market sounds: bodily orientation adjustments (turning heads, pausing, glancing), spatial movement (approaching the sound source, altering walking paths) an",
+  "key_finding": "Market sounds functioned as a symbolic system that steered users' behaviour: hawking calls, poultry crowing and blowtorch noise triggered acoustic orientation (head turning, pausing), movement towards or away from the source and the start of vendor-customer interaction, and at the tofu stall hawking directly attracted 11 customers of whom 5 bought immediately. In the reverse direction, vendors shaped the soundscape s",
+  "direction_coding": [
+   "movement/forward:supports",
+   "movement/reverse:supports(acoustic)",
+   "staying/forward:supports",
+   "social/forward:supports"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p128",
+  "reference": "Soares F, Silva E, Pereira F, Silva C, Sousa E, Freitas E. The Influence of Noise Emitted by Vehicles on Pedestrian Crossing Decision-Making: A Study in a Virtual Environment. Applied Sciences. 2020;10:2913. doi:10.3390/app10082913",
+  "included_study": true,
+  "uid": "661",
+  "label": "Soares et al. (2020)",
+  "country": "Portugal",
+  "setting": "lab(outdoor scene)",
+  "design": "lab experiment",
+  "n": "10",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "moderate",
+  "exposure": "approaching-vehicle auditory condition in a virtual replica of two real streets: gasoline combustion engine noise vs electric vehicle noise vs no sound; controlled pass-by recordings at speeds <=30 km/h with 3 speed patt",
+  "behaviour_measure": "percentage of crossings and crossing response time (moment participant indicated the decision to cross)",
+  "key_finding": "Crossing decisions were driven mainly by vehicle distance and speed pattern with no apparent influence of the auditory condition (electric vs combustion vs silent) when the vehicle approached from a short distance without visual occlusion",
+  "direction_coding": [
+   "movement/forward:null"
+  ],
+  "levers": [
+   "L8"
+  ]
+ },
+ {
+  "key": "p129",
+  "reference": "Song X, Lv X, Yu D, Wu Q. Spatial-temporal change analysis of plant soundscapes and their design methods. Urban Forestry & Urban Greening. 2018;29:96-105. doi:10.1016/j.ufug.2017.11.002",
+  "included_study": true,
+  "uid": "499",
+  "label": "[499] Spatial-temporal change analysis o…",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "1260 interviewees …",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Reverse: visitor characteristics including self-reported visitation frequency (with age, gender and satisfaction with the park) related to preference ratings (5-point, 1 very dislike-5 very like) for 12 sound elements (b",
+  "behaviour_measure": "Self-reported visitation frequency to the park collected in the interview (response categories not reported)",
+  "key_finding": "Visitation frequency was positively correlated with preference for nature sounds (bird chirping, leaves rustling, brook babbling) and negatively with preference for children frolicking; age showed a similar pattern, while gender and park satisfaction were not correlated with sound preference. The authors also attributed the highest LAeq at entrance/square points and the 9:00 LAeq peak at S2 and S11 to human activitie",
+  "direction_coding": [
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p130",
+  "reference": "Sun Q, Cheng Q, Tian J, Zhou Y. A Perceived Acoustic Landscape Model for Zhangjiajie National Forest Park. Journal of Engineering, Project, and Production Management. 2026;16(3):2025-228. doi:10.32738/jeppm-2025-228",
+  "included_study": true,
+  "uid": "1191",
+  "label": "[1191] A Perceived Acoustic Landscape Mod…",
+  "country": "China",
+  "setting": "recreation",
+  "design": "mixed",
+  "n": "NR (numbers of tou…",
+  "domains": "staying; activity",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "low",
+  "exposure": "Acoustic environment zone (natural sound source / tourist-intensive / traffic impact area) recorded with an 8-omnidirectional-microphone array (2 m square, 44.1 kHz, >=30 min per sample) in spring, summer, autumn and win",
+  "behaviour_measure": "Tourist stay (dwell) time and photo-taking frequency at sampling points, derived from tourist behaviour trajectories (operational definitions, units and summary values not reported)",
+  "key_finding": "Behaviour is addressed only narratively in the Discussion: the authors state that high pleasure/tranquility scores correlated with longer dwell times and higher photo-taking frequency in natural sound areas, and that high interference in traffic zones is linked to a potential reduction in visit duration; no behavioural data or statistics appear in the Results. Perceived soundscape differed by zone, with the natural s",
+  "direction_coding": [
+   "staying/forward:supports",
+   "activity/forward:supports"
+  ],
+  "levers": [
+   "L2"
+  ]
+ },
+ {
+  "key": "p131",
+  "reference": "Sun Y, Li X, Sun Z, Zhou M, Xu Z. Behavioral mapping of multisensory experience and engagement in accessible gardens: a case study of Xuanwu Lake Park, Nanjing. Frontiers in Psychology. 2026;17. doi:10.3389/fpsyg.2026.1733848",
+  "included_study": true,
+  "uid": "CT0414",
+  "label": "[CT0414] Behavioral mapping of multisensory…",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "1,167명 관찰 기록(user …",
+  "domains": "movement; staying; space-use; social",
+  "direction": "forward",
+  "measure_generation": "G1;G2",
+  "mmat": "high",
+  "exposure": "감각공간 4유형(시각/청각/촉각/후각) 중 청각지각공간 노출 — 자연음(bird songs, insect chirps, 분수·개울 등 dynamic water features, 바람소리)과 인공음(wind chimes, plant audio guides, 자동 새소리 방송·음성안내, 인파 대화·웃음, 발소리). 음압레벨(dB) 측정·보고 없음",
+  "behaviour_measure": "5단계 지각행태(I transit / II leisure / III passive perceptual / IV active perceptual / V social interactive)의 유형별 빈도와 노드 단위 공간분포. 체류시간(short stop vs sustained stay)·이동속도(slow vs transit)·감각지향 동작 유무를 현장 코딩 ",
+  "key_finding": "감각공간 유형과 지각행태가 유의하게 연관되어 청각공간에서 사회적 상호작용 비중이 4개 공간 중 가장 높았고(53.8%), 시각공간은 여가체류(68.8%), 촉각공간은 통행(28.6%), 후각공간은 수동지각(28.8%)이 우세했다",
+  "direction_coding": [
+   "social/forward:supports",
+   "space-use/forward:supports",
+   "movement/forward:NA",
+   "staying/forward:NA"
+  ],
+  "levers": [
+   "L2"
+  ]
+ },
+ {
+  "key": "p132",
+  "reference": "Sun Y, Farah H, Feng Y. Perception and response of cyclists interacting with autonomous electric vehicles - a virtual reality study. Transportation Research Part F: Traffic Psychology and Behaviour. 2026;121:103707. doi:10.1016/j.trf.2026.103707",
+  "included_study": true,
+  "uid": "1272",
+  "label": "Sun et al. (2026)",
+  "country": "Netherlands",
+  "setting": "lab(outdoor scene)",
+  "design": "lab experiment",
+  "n": "40",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "high",
+  "exposure": "VR 자전거 시뮬레이터 18개 시나리오 — 환경소음 2수준(조용한 주거지 vs 소음 많은 가로), 차량-신호 조건 3수준(ACV+시각 eHMI / AEV+시각 eHMI / AEV+시각 eHMI+추가 청각경고), eHMI 작동거리 3수준(15·20·25 m)",
+  "behaviour_measure": "반응 시점의 차량-자전거 거리(response position)·반응 완료 위치·최대 감속도(max deceleration)·노변 경고음원 방향 head orientation의 방향과 지속시간",
+  "key_finding": "시각 eHMI만 있는 차량 대비 추가 청각경고를 갖춘 AEV에서 자전거 이용자가 차량을 더 일찍 탐지하고 더 빨리 반응했으며 감속이 더 완만해졌고, 환경소음 수준의 주효과도 유의했다",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L8"
+  ]
+ },
+ {
+  "key": "p133",
+  "reference": "Takada M, Tsunekawa S, Hashimoto K, Inada T, Kim KH, Oeda Y, et al. Analysis of the Effects and Causes of Driver Horn Use on the Acoustic Environment at Urban Intersections in Taiwan. Applied Sciences. 2022;12:5917. doi:10.3390/app12125917",
+  "included_study": true,
+  "uid": "799",
+  "label": "Takada et al. (2022)",
+  "country": "Taiwan",
+  "setting": "street",
+  "design": "observational",
+  "n": "3 sites",
+  "domains": "social; movement",
+  "direction": "reverse",
+  "measure_generation": "G2;G3",
+  "mmat": "moderate",
+  "exposure": "운전자 경적(horn) 사용, 도로교통소음 A-weighted SPL(LAeq,10min·LAmax), 차종별 교통량, 신호주기·녹색신호 phase",
+  "behaviour_measure": "경적 취명 빈도와 신호주기 내 취명 시점, 좌회전 진입 후 취명, 선행차 출발 대기시간(4초 초과), 차종별(오토바이·표준·대형) 통행량",
+  "key_finding": "경적 사용은 표준차량 교통량과 정적 관계를 보였고 녹색신호 후 선행차가 4초 넘게 정지해 있을 때 좌회전 진입 후 집중적으로 취명됐으며, 경적 빈도가 증가할수록 LAmax가 상승한 반면 LAeq,10min은 경적과 무관하고 오토바이 교통량에 따라 증가했다",
+  "direction_coding": [
+   "social/reverse:supports(acoustic)",
+   "movement/reverse:supports(acoustic)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p134",
+  "reference": "Tarlao C, Steffens J, Guastavino C. Investigating contextual influences on urban soundscape evaluations with structural equation modeling. Building and Environment. 2021;188:107490. doi:10.1016/j.buildenv.2020.107490",
+  "included_study": true,
+  "uid": "732",
+  "label": "Tarlao et al. (2021)",
+  "country": "Canada",
+  "setting": "mixed",
+  "design": "survey",
+  "n": "1429",
+  "domains": "social; space-use",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "몬트리올 도심 4개 공공공간(Public Square·Pocket Park·Green Park·Pedestrian Zone)의 현장 음환경 — 들린 음원 자유응답·SSQP 8개 척도·Loudness·Appropriateness·Restorativeness 평가(개입 없음)",
+  "behaviour_measure": "자기보고 사회적 상호작용(혼자 방문 vs 그룹 방문 이분변수)과 방문 중 수행 활동(자유응답)",
+  "key_finding": "그룹으로 공공공간을 이용한 사람은 혼자인 사람보다 사운드스케이프를 더 pleasant하고 덜 eventful하게 평가했으며, 젊을수록·여성·외향적일수록 그룹으로 공간을 점유하는 경향이 컸다",
+  "direction_coding": [
+   "social/reverse:supports(appraisal)",
+   "space-use/reverse:NA(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p135",
+  "reference": "Toutouh J, Alba E. A Low Cost IoT Cyber-Physical System for Vehicle and Pedestrian Tracking in a Smart Campus. Sensors. 2022;22:6585. doi:10.3390/s22176585",
+  "included_study": true,
+  "uid": "791",
+  "label": "Toutouh & Alba (2022)",
+  "country": "Spain",
+  "setting": "campus",
+  "design": "observational",
+  "n": "61 days",
+  "domains": "movement; space-use",
+  "direction": "reverse",
+  "measure_generation": "G3",
+  "mmat": "low",
+  "exposure": "센서 내장 사운드미터(BENE TECH GM1356, 30–130 dB)로 1분 단위 Leq 산출한 캠퍼스 환경소음; 주 소음원은 교내 통행·도로교통, 말라가시 조례 기준(야간 50 dB·주간 60 dB) 초과 상태",
+  "behaviour_measure": "Bluetooth·Wi-Fi MAC 주소 비참여 탐지 기반 통행 계측 — 10분 단위 검출 기기 수(요일·시간대별), 센서 간 이동 플로우 4종(Flow A–D)의 시간대 분포, 이동 속도",
+  "key_finding": "인원 검출량과 이동 플로우가 8:30·14:00·19:30에 피크를 보였고 다항곡선 적합한 소음 레벨의 극대·극소가 동일 시간대에 나타나, 캠퍼스 소음의 주 원천이 사람들의 통행(도로교통)이라고 결론; 통계적 상관계수는 제시하지 않음",
+  "direction_coding": [
+   "movement/reverse:supports(acoustic)",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p136",
+  "reference": "Uebel K, Rhodes JR, Wilson K, Dean AJ. Urban park soundscapes: Spatial and social factors influencing bird and traffic sound experiences. People and Nature. 2022;4:1616-1628. doi:10.1002/pan3.10409",
+  "included_study": true,
+  "uid": "883",
+  "label": "Uebel et al. (2022)",
+  "country": "Australia",
+  "setting": "park",
+  "design": "survey",
+  "n": "4105",
+  "domains": "space-use; activity; social",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "최근 방문한 동네 공원에서 경험한 새소리와 도로교통 소음(ex situ 회상 설문·음압레벨 실측 없음)",
+  "behaviour_measure": "자기보고 최근 공원 이용(최근 방문 여부)과 공원을 운동·사교·자연의 소리 듣기 목적으로 가치평가하는지 여부",
+  "key_finding": "최근 공원을 이용했고 운동·사교 목적으로 공원을 가치있게 여기는 사람일수록 새소리를 pleasant하게 경험할 확률이 높고 교통소음을 unpleasant하게 지각할 확률은 낮았던 반면, 임차 등 사회경제적 불리 집단과 자연친화성이 높은 집단은 교통소음을 더 unpleasant하게 지각했다",
+  "direction_coding": [
+   "space-use/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "social/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p137",
+  "reference": "Wall RS, Ashmead DH, Bentzen BL, Barlow J. Directional guidance from audible pedestrian signals for street crossing. Ergonomics. 2004;47:1318-1338. doi:10.1080/00140130410001712609",
+  "included_study": true,
+  "uid": "53",
+  "label": "Wall et al. (2004)",
+  "country": "USA",
+  "setting": "street",
+  "design": "field experiment",
+  "n": "12",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "audible pedestrian signal 5종(chirp/cuckoo/toks/clicks/voice) 72 dB-C, 제시모드 far-end-only vs simultaneous, 평행 횡단보도 동시 신호, clearance 구간 locator tone 유무; 배경 교통소음 재생 70 dB(A)",
+  "behaviour_measure": "횡단 보행 궤적의 이상 직선경로 대비 lateral deviation — 중간점·종점 total error 및 constant error(veering 방향)",
+  "key_finding": "신호를 건너편 끝에서만 제시할 때 양끝 동시 제시보다 횡단 정확도가 높았고, 양끝 교대 제시는 효과가 없었으며, 평행 횡단보도 동시 신호는 반대편 쪽으로 편향을 유발하고, clearance 구간 locator tone은 정확도를 개선했다(맹인·시각차단 정상인 동일 경향)",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L8"
+  ]
+ },
+ {
+  "key": "p138",
+  "reference": "Wang S, Xiao Q. A study on the fusion of musical theme landscape and soundscape in Hefei Feicui Lake scenic spot, China. Landscape Research. 2024;49:410-427. doi:10.1080/01426397.2024.2307003",
+  "included_study": true,
+  "uid": "984",
+  "label": "Wang & Xiao (2024)",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "262+120",
+  "domains": "staying; social; activity; space-use",
+  "direction": "both",
+  "measure_generation": "G1",
+  "mmat": "low",
+  "exposure": "Musical theme landscape fused with the site soundscape (musical fountain switched on vs off, violin island, broadcast music, fountain and bird sounds, traffic and construction noise); LAeq measured at 10 points ranged 42",
+  "behaviour_measure": "Staying, resting and communicating at the musical fountain (proportion preferring to stay/rest/communicate; stayed vs passed by); visit purpose (entertainment and rest vs passing through), length of s",
+  "key_finding": "With the musical fountain operating, perceived comfort and the share of visitors staying, resting or communicating were significantly higher than when it was off; visitors whose activity was entertainment or rest, who stayed longer, or who had visited more than five times reported higher satisfaction, and satisfaction/comfort peaked parabolically at 50-60 dB(A)",
+  "direction_coding": [
+   "staying/forward:supports",
+   "social/forward:supports",
+   "activity/forward:supports",
+   "space-use/forward:supports",
+   "staying/reverse:supports(appraisal)",
+   "activity/reverse:supports(appraisal)",
+   "space-use/reverse:supports(appraisal)"
+  ],
+  "levers": [
+   "L1"
+  ]
+ },
+ {
+  "key": "p139",
+  "reference": "Wozniak M, Filomena G, Wronkowski A. What’s your type? A taxonomy of pedestrian route choice behaviour in cities. Transportation Research Part F: Traffic Psychology and Behaviour. 2025;109:1257-1274. doi:10.1016/j.trf.2025.01.012",
+  "included_study": true,
+  "uid": "1190",
+  "label": "[1190] What's your type? A taxonomy of pe…",
+  "country": "Poland",
+  "setting": "street",
+  "design": "mixed",
+  "n": "18 participants ag…",
+  "domains": "movement",
+  "direction": "forward",
+  "measure_generation": "G1;G3",
+  "mmat": "high",
+  "exposure": "Perceived noise reported spontaneously in interviews as a 'dynamic element' of the walk: vehicular and tram traffic noise along major streets and noisy crowded areas (mapped in Fig. 4); no acoustic measurement; noise is ",
+  "behaviour_measure": "Pedestrian route choice on an origin-destination walking task (A to B and back): GPS-recorded routes with distance, duration and speed (Table 1, Figs 3 and 5-9), and interview-reported route decisions",
+  "key_finding": "Noise emerged as one of the dynamic elements shaping pedestrian route choice: traffic and tram noise was reported to make walking along major streets tiring, the maintainer type (N=4) was characterised as highly sensitive to and avoiding noisy and crowded areas, and the spontaneous type (N=2) as sensitive to noise. The evidence is qualitative and rests on few noise-related quotes; no magnitude or GPS-based comparison",
+  "direction_coding": [
+   "movement/forward:supports"
+  ],
+  "levers": [
+   "L3"
+  ]
+ },
+ {
+  "key": "p140",
+  "reference": "Xiao J, Hilton A. An Investigation of Soundscape Factors Influencing Perceptions of Square Dancing in Urban Streets: A Case Study in a County Level City in China. International Journal of Environmental Research and Public Health. 2019;16:840. doi:10.3390/ijerph16050840",
+  "included_study": true,
+  "uid": "CT0137",
+  "label": "[CT0137] An Investigation of Soundscape Fac…",
+  "country": "China",
+  "setting": "street",
+  "design": "mixed",
+  "n": "106명 (오프사이트 온라인 설문…",
+  "domains": "activity; social; space-use",
+  "direction": "both",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "광장무 음악 확성기 방송(18:00–20:00) vs 비무용 시간대(13:00–14:00) 대조. LAeq(mean) 스피커 1 m 지점 — site1 87.50 dBA(비무용 64.03), site2 104.43 dBA(비무용 59.57); 무리 중앙 site1 76.07 / site2 93.03; 가장자리 site1 75.10(비무용 71.43) / site2 74.30(비무용 69.03",
+  "behaviour_measure": "자기보고 광장무 참여 규칙성(Regularly = 월 1회 이상 vs Rarely = 연 2회 미만)과 관람 여부; 현장 민족지 관찰로 기록한 무용 무리 규모 변화·관람·통행·아이 놀이 등 사이트별 활동 구성",
+  "key_finding": "규칙 참여자는 음악을 불쾌하다고 보고할 확률이 낮고 관람을 즐긴다고 보고할 확률이 높았다(규칙 참여자 관람 Yes 30 / Do not know 5 / No 0). 광장무 활동은 스피커 1 m 지점 LAeq를 23~45 dBA 상승시켜 음환경을 재편",
+  "direction_coding": [
+   "activity/forward:supports",
+   "activity/reverse:supports(acoustic)",
+   "social/reverse:supports(appraisal)",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L7"
+  ]
+ },
+ {
+  "key": "p141",
+  "reference": "Xu J, Li M, Gu Z, Xie Y, Jia N. Audio-Visual Preferences for the Exercise-Oriented Population in Urban Forest Parks in China. Forests. 2022;13:948. doi:10.3390/f13060948",
+  "included_study": true,
+  "uid": "804",
+  "label": "Xu et al. (2022)",
+  "country": "China",
+  "setting": "park",
+  "design": "survey",
+  "n": "NR",
+  "domains": "activity; movement",
+  "direction": "reverse",
+  "measure_generation": "G1",
+  "mmat": "moderate",
+  "exposure": "stated preference for 16 sounds heard in Beigushan urban forest park - natural (wind; birdsong; insects; rustling leaves; water flow); human activity (conversation; children playing; footsteps; exercise sound) and artifi",
+  "behaviour_measure": "exercise form (slow walking; running; brisk walking; fitness equipment use); exercise intensity; exercise duration; exercise frequency; exercise location; non-exercise activity types",
+  "key_finding": "Exercise behaviour differentiated soundscape preference - people who slowly walk; run and briskly walk showed stronger preference for natural soundscape while fitness-equipment users were more inclusive of human activity sounds - and exercise intensity and frequency significantly affected audio-visual preferences; whereas overall soundscape preference had only a weak direct effect on exercise feelings (natural sound ",
+  "direction_coding": [
+   "activity/reverse:supports(appraisal)",
+   "movement/reverse:supports(appraisal)"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p142",
+  "reference": "Yang D, Cao X, Meng Q. Effects of a human sound-based index on the soundscapes of urban open spaces. Science of The Total Environment. 2022;802:149869. doi:10.1016/j.scitotenv.2021.149869",
+  "included_study": true,
+  "uid": "CT0171",
+  "label": "[CT0171] Effects of a human sound-based ind…",
+  "country": "China",
+  "setting": "mixed",
+  "design": "mixed",
+  "n": "323 valid question…",
+  "domains": "space-use",
+  "direction": "reverse",
+  "measure_generation": "G1;G2;G3",
+  "mmat": "low",
+  "exposure": "Reverse: crowd density (mean people per 100 m2) as the behavioural exposure, counted from drone photographs of a 30 m x 30 m area divided into 1 m x 1 m grids at each survey point (§2.3, Fig. 2). Acoustic/soundscape outc",
+  "behaviour_measure": "Crowd density (people/100 m2): average number of people inside a 30 m x 30 m area at each survey point, counted on drone photographs with a 1 m x 1 m grid overlay, taken once per 2.5-h cycle in three ",
+  "key_finding": "Crowd density was significantly positively correlated with the perceived human-sound ratio (RSIn rho = 0.302, p < 0.05; RSIt rho = 0.553, p < 0.01), and RSI in turn tracked the measured sound level: A-weighted SPL rose linearly with RSIn (+8.49 dBA per unit) and fell with RSIt (-2.65 dBA per unit). Overall soundscape assessment declined linearly with RSIn in the 0.8-1.5 range - which the authors map onto crowd densit",
+  "direction_coding": [
+   "space-use/reverse:supports(both)"
+  ],
+  "levers": [
+   "L6"
+  ]
+ },
+ {
+  "key": "p143",
+  "reference": "Yin Y, Shao Y, Meng Y, Hao Y. The effects of the natural visual-aural attributes of urban green spaces on human behavior and emotional response. Frontiers in Psychology. 2023;14. doi:10.3389/fpsyg.2023.1186806",
+  "included_study": true,
+  "uid": "964",
+  "label": "Yin et al. (2023)",
+  "country": "China",
+  "setting": "park",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "space-use; activity; staying",
+  "direction": "forward",
+  "measure_generation": "G1;G2",
+  "mmat": "low",
+  "exposure": "natural and other sound sources (bird sounds, chirp/insect sounds, wind sounds) paired with visual landscape attributes (grassland, waterscape, woodland)",
+  "behaviour_measure": "on-site mapping of visitors activities and activity vitality across landscape and sound settings (behaviour maps)",
+  "key_finding": "Natural sounds (bird, chirp, wind) and nature-dominated visual landscapes were positively correlated with activity vitality; grasslands and woodlands attracted recreation and vitality became extremely high when paired with lakes.",
+  "direction_coding": [
+   "space-use/forward:null",
+   "activity/forward:null",
+   "staying/forward:null"
+  ],
+  "levers": [
+   "L2"
+  ]
+ },
+ {
+  "key": "p144",
+  "reference": "Yu H. Landscapes of silence: designing quiet art spaces for inner peace in urban chaos. Arts & Health. 2025:1-24. doi:10.1080/17533015.2025.2593865",
+  "included_study": true,
+  "uid": "1149",
+  "label": "Yu (2025)",
+  "country": "NR (저자 소속 Malaysia·China; 조사도시 미명시)",
+  "setting": "park",
+  "design": "mixed",
+  "n": "NR",
+  "domains": "space-use; activity",
+  "direction": "forward",
+  "measure_generation": "G2",
+  "mmat": "low",
+  "exposure": "사운드 완화 설계가 적용된 Silent Art Landscapes — 방음 지형(berm·earth mound), 음 확산 반사면, 앰비언트 사운드아트 설치; 개입구역 대 대조구역 음압레벨 비교와 사운드스케이프 히트맵",
+  "behaviour_measure": "현장 행태관찰 기록과 설치물별 참가자 아트 상호작용 빈도(art interaction frequencies), PRS 회복환경 점수 병행",
+  "key_finding": "사운드 완화가 적용된 개입구역은 대조구역보다 음압레벨이 낮고 PRS 회복성 점수가 유의하게 높았으며 설치물별 참가자 아트 상호작용 빈도가 함께 기록되었다(행태 효과 방향·크기 수치는 미제시)",
+  "direction_coding": [
+   "space-use/forward:supports",
+   "activity/forward:NA"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p145",
+  "reference": "Zhang K, Song Q, Ma H, Qiu W, Li M, Kim I. Synergistic role of audio-visual perceptions in promoting bikeshare for active travel. Transportation Research Part D: Transport and Environment. 2025;145:104806. doi:10.1016/j.trd.2025.104806",
+  "included_study": true,
+  "uid": "1174",
+  "label": "Zhang et al. (2025)",
+  "country": "China",
+  "setting": "street",
+  "design": "observational",
+  "n": "NR",
+  "domains": "movement; activity",
+  "direction": "forward",
+  "measure_generation": "G3",
+  "mmat": "moderate",
+  "exposure": "SVI 기반 예측 사운드스케이프 지표(sound intensity·perceived pleasant sound·sound quality·자연음 지각)와 지각 스트리트스케이프(안전·미관·활기); 예측 음강도는 현장 실측치와 상관 검증",
+  "behaviour_measure": "공유자전거 이용량(셀 단위 bikeshare 통행량·OD 패턴)",
+  "key_finding": "거시 건조환경이 여전히 지배적이지만 미시 사운드스케이프가 시각 지각보다 자전거 이용량 설명력이 컸고 지각 안전과 자연음 지각이 동시에 높은 시청각 일관성 구간에서 이용 증가가 더 뚜렷했다",
+  "direction_coding": [
+   "movement/forward:mixed",
+   "activity/forward:mixed"
+  ],
+  "levers": []
+ },
+ {
+  "key": "p146",
+  "reference": "Zhao Y, Xu S, Huang Z, Fang W, Huang S, Huang P, et al. Temporal and Spatial Characteristics of Soundscape Ecology in Urban Forest Areas and Its Landscape Spatial Influencing Factors. Forests. 2022;13:1751. doi:10.3390/f13111751",
+  "included_study": true,
+  "uid": "862",
+  "label": "[862] Temporal and Spatial Characteristi…",
+  "country": "China",
+  "setting": "park",
+  "design": "observational",
+  "n": "NR (개인 표본 없음; 31지점…",
+  "domains": "activity; space-use",
+  "direction": "reverse",
+  "measure_generation": "G2",
+  "mmat": "moderate",
+  "exposure": "공원 사운드스케이프 — 52종 음원을 자연음·교통음·관리음·레크리에이션음 4범주로 분류하고 PSD(1–11 kHz, w/kHz)와 SDI(Simpson 개량 다양성지수) 산출; 레크리에이션음이 지속시간 41.87%·빈도 41.04%로 최대, 자연음 28.51%/43.29%",
+  "behaviour_measure": "레크리에이션 행태의 음향 기록 — 배드민턴·박수와 발구르기·줄넘기·스케이트보드·달리기와 뛰기·걷기 등 활동음과 대화·아이놀이·노래·웃음 등 사회음의 빈도·지속시간; 파노라마 사진 의미분할(DeeplabV3+)로 산출한 이용객(tourists) 비율",
+  "key_finding": "공원의 음향파워(PSD)와 사운드스케이프 다양성(SDI)이 공중의 레크리에이션 행태에 크게 좌우되어 SDI 일변화가 레크리에이션음 분포와 같은 추세를 보였고, 이용객 비율이 높을수록 자연음 지속시간이 유의하게 감소했으며, 배드민턴·박수·아이놀이 등 일부 레크리에이션 행태가 생물 발성 고주파대를 점유해 조류 발성에 영향을 줄 수 있다고 보고; 저자는 SDI를 공원 레크리에이션 행태 다양성 지표로 사용할 수 있다고 제안",
+  "direction_coding": [
+   "activity/reverse:supports(acoustic)",
+   "space-use/reverse:supports(acoustic)"
+  ],
+  "levers": [
+   "L7"
+  ]
+ }
+]
