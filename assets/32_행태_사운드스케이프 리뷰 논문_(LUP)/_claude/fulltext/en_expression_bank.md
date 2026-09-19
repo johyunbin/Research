@@ -31,7 +31,7 @@
 
 ### 제목 (2026-09-16 확정)
 
-**Soundscape and human behaviour in urban open space: a systematic review and meta-analysis of forward and reverse pathways**
+**Soundscape and human behaviour in urban open space: a systematic review with meta-analysis and a bidirectional evidence map** (2026-09-18 최종 검토 D-A 로 교체 — 아래 설명은 구 제목의 경위)
 
 - 등록 제목(OSF)은 "…a systematic review of bidirectional relationships"였다. "relationship"은 관계의 존재를 전제하고,
   본문은 양방향 **증거 구조**만 주장하므로 제목도 검토한 두 경로를 이름만 붙이는 형태로 바꿨다(Abstract 의
@@ -59,6 +59,8 @@
 | had mean effects excluding zero | had mean estimates whose confidence intervals excluded zero |
 
 ## 3. 절별 핵심 문장 (영문본 해당 위치에 그대로)
+
+> ⚠️ 2026-09-19: 아래 문장은 9월 갱신 이전에 확정한 표현이다. **문체·헤지는 그대로 쓰되 수치·절/그림 번호·클러스터 결과는 현행 한글 정본을 따른다** (개념 틀 = Fig. 6, 방향 = 3.7절, 소리–행태 상관 클러스터 = 탐색적 값, 역방향 = 208쌍 중 88쌍 42%). 번역 지침 = `_claude/translation/style_pack.md`.
 
 ### Abstract
 - "…the relationship between acoustic conditions and observable behaviour in urban open spaces has not been systematically synthesised across behavioural domains."
@@ -157,14 +159,14 @@
 | 관찰 가능한 행태 | observable behaviour | 지각·평가 제외 |
 | 행태 도메인 | behavioural domain | 이동 movement · 체류 staying · 공간이용 space use · 사회적 행태 social behaviour · 활동 activity |
 | 순방향 / 역방향 경로 | forward / reverse pathway | §1 참조 |
-| 방향성 레코드 | study–domain record | ⚠️ 서지 레코드(record)와 구분 필요 — 3단계 결정 |
+| 연구–도메인 조합 | study–domain pair | 2026-09-18 D-M 확정 — 서지 record 와 구분. "study–domain record" 금지 |
 | 인용 추적 | citation tracking | 후방·전방 backward / forward |
 | 보조 검색(OpenAlex) | supplementary search (OpenAlex) | 초록의 "보조 색인" = supplementary index 검토 |
 | 전문 확보 / 미확보 | full-text retrieval / not retrieved | PRISMA 용어 |
 | 선별 / 적격 기준 / 배제 사유 | screening / eligibility criteria / reasons for exclusion | |
 | 경계 사례 판정 규칙 | boundary rules | R1–R3·P1·P3 |
 | 민감도 분석 전용 | sensitivity-only | |
-| AI 보조 사전분류 / 재판정 / 판정 일치도 | AI-assisted pre-classification / re-assessment / agreement | κ = 두 AI 보조 평가 간 |
+| 재선별 / 일치율 / PABAK | re-screening / agreement / prevalence- and bias-adjusted kappa | 2026-09-19 10% 재선별(같은 리뷰어·원 판정 블라인드). AI 관련 부연은 원고에 없음 |
 | 방법론적 질 / MMAT 등급 | methodological quality / MMAT rating (high, moderate, low) | |
 | 정량 기술 / 비무작위 정량 / 혼합 / 질적 / 무작위배정 | quantitative descriptive / quantitative non-randomised / mixed methods / qualitative / randomised controlled | MMAT 범주 |
 | 판단불가 | can't tell | MMAT |

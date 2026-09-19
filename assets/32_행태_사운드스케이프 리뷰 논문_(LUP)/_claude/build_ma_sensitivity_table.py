@@ -102,7 +102,7 @@ def main():
     out.append(loo_row("MA1", False))
     if sens("MA1", "저품질 제외")["k"] != 0:
         raise SystemExit("⚠️ 보행속도 low 제외 분석이 추정 가능해졌다 — 표 행 구성을 다시 볼 것")
-    out.append("| Excluding low-quality studies | 0 | Not estimable | — | — | — |")   # I² 열도 — (값 없음)
+    out.append("| Excluding studies rated low on the MMAT | 0 | Not estimable | — | — | — |")   # I² 열도 — (값 없음)
     out.append(row("Sample size from observations", sens("MA1", "③ 관측 n"), False))
     # 2026-09-18: MA1 에는 복원 입력이 없다(532 군당 n 원문 보고 확인) — 행 삭제
     out.append(row("Adding background-music study", sens("MA1", "⑥ 481 포함"), False))
@@ -134,7 +134,7 @@ def main():
     main_row("correlation", "MA4", True)
     out.append(loo_row("MA4", True))
     out.append(row("Sign recoded for the LAeq–vocal effort study", sens("MA4", "⑧ 부호 재코딩"), True))
-    out.append(row("Excluding low-quality studies", sens("MA4", "저품질 제외"), True))
+    out.append(row("Excluding studies rated low on the MMAT", sens("MA4", "저품질 제외"), True))
     out.append(row("Excluding citation-searching studies", sens("MA4", "인용추적 제외"), True))
     out.append(row("Excluding rank correlations", sens("MA4", "④ rho 제외"), True))
     out.append(row("Adding crowd-density study", v2("민감도: 군중밀도 연구 포함(CT0171)"), True))

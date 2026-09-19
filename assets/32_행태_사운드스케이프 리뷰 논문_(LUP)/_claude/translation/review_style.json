@@ -1,0 +1,303 @@
+[
+ {
+  "id": "U0029",
+  "old": "a protocol pre-registered on OSF",
+  "new": "a protocol preregistered on OSF",
+  "type": "spelling",
+  "reason": "본문 3곳은 preregistered — 초록만 하이픈형이라 통일"
+ },
+ {
+  "id": "U0039",
+  "old": "music from shops and whether a person can hold a conversation with a companion may also affect",
+  "new": "music from shops and the possibility of holding a conversation with a companion may also affect",
+  "type": "fluency",
+  "reason": "명사구 나열 끝에 whether절이 붙어 병렬이 깨짐"
+ },
+ {
+  "id": "U0043",
+  "old": "Environmental noise regulation is organised around exposure indicators",
+  "new": "Such regulation is organised around exposure indicators",
+  "type": "fluency",
+  "reason": "앞 문장 끝과 같은 어구가 그대로 반복됨"
+ },
+ {
+  "id": "U0049",
+  "old": "but we found no systematic synthesis spanning",
+  "new": "but no systematic synthesis was found spanning",
+  "type": "person",
+  "reason": "단독 저자 논문의 we 제거(원문 '찾을 수 없었다'와도 일치)"
+ },
+ {
+  "id": "U0049",
+  "old": "but they are not the same thing",
+  "new": "but they are not equivalent",
+  "type": "fluency",
+  "reason": "구어체 표현을 학술 문체로"
+ },
+ {
+  "id": "U0059",
+  "old": "shape the acoustic environment, and this review therefore defined such reverse-direction studies as eligible",
+  "new": "shape the acoustic environment. This review therefore defined such reverse-direction studies as eligible",
+  "type": "fluency",
+  "reason": "한 문장이 지나치게 길어 자연스러운 지점에서 분할"
+ },
+ {
+  "id": "U0061",
+  "old": "the location of benches and play areas and the hours during which",
+  "new": "the location of benches and play areas, and the hours during which",
+  "type": "fluency",
+  "reason": "and가 연달아 나와 나열 경계가 보이지 않음"
+ },
+ {
+  "id": "U0061",
+  "old": "that is, a bidirectional evidence structure; it does not mean that",
+  "new": "that is, a bidirectional evidence structure. It does not mean that",
+  "type": "fluency",
+  "reason": "삽입절이 겹친 장문을 분할"
+ },
+ {
+  "id": "U0065",
+  "old": "are located respectively in physical activity",
+  "new": "are situated respectively in physical activity",
+  "type": "fluency",
+  "reason": "연구 분야에 'located in'은 부자연 — '자리 잡고 있다'는 situated"
+ },
+ {
+  "id": "U0081",
+  "old": "We therefore present effect estimates from the meta-analyses",
+  "new": "This review therefore presents effect estimates from the meta-analyses",
+  "type": "person",
+  "reason": "단독 저자 — 원문도 '본 리뷰는'"
+ },
+ {
+  "id": "U0093",
+  "old": "in the citation searching route, Section 2.9",
+  "new": "in the citation-searching route, Section 2.9",
+  "type": "spelling",
+  "reason": "2.9절은 citation-searching route로 표기 — 하이픈 통일"
+ },
+ {
+  "id": "U0097",
+  "old": "OpenAlex was searched with a string built from the same concept blocks",
+  "new": "it was searched with a string built from the same concept blocks",
+  "type": "fluency",
+  "reason": "같은 문장 안에서 OpenAlex가 두 번 반복"
+ },
+ {
+  "id": "U0097",
+  "old": "352 records were identified that were not indexed in the three databases",
+  "new": "352 records not indexed in the three databases were identified",
+  "type": "fluency",
+  "reason": "관계절 후치로 주어와 수식어가 떨어져 읽힘"
+ },
+ {
+  "id": "U0101",
+  "old": "To examine the reproducibility of title and abstract screening, and as registered, a random 10%",
+  "new": "As registered, and to examine the reproducibility of title and abstract screening, a random 10%",
+  "type": "fluency",
+  "reason": "'and as registered'가 목적절 뒤에 끼어 어색"
+ },
+ {
+  "id": "U0109",
+  "old": "but were used in sensitivity analyses",
+  "new": "but were applied in sensitivity analyses",
+  "type": "fluency",
+  "reason": "한 문장에서 used가 두 번(원문도 사용/활용으로 구분)"
+ },
+ {
+  "id": "U0115",
+  "old": "is reported alongside (Section 3.6)",
+  "new": "was reported alongside (Section 3.6)",
+  "type": "tense",
+  "reason": "방법 절은 과거시제(원문 '보고했다')"
+ },
+ {
+  "id": "U0117",
+  "old": "the results of adding them are reported alongside",
+  "new": "the results of adding them were reported alongside",
+  "type": "tense",
+  "reason": "방법 절 과거시제 통일(원문 '보고했다')"
+ },
+ {
+  "id": "U0125",
+  "old": "Reports not retrieved in August were retrieved again and assessed in September",
+  "new": "Reports not retrieved in August were sought again and assessed in September",
+  "type": "terminology",
+  "reason": "2.4절의 'were sought again'과 통일 · 미확보→retrieved again은 영어로 모순되게 읽힘"
+ },
+ {
+  "id": "U0125",
+  "old": "by reading the full text rather than from the design labels in the extraction table",
+  "new": "by reading the full text rather than taken from the design labels in the extraction table",
+  "type": "fluency",
+  "reason": "by~/from~ 병렬이 어긋남"
+ },
+ {
+  "id": "U0127",
+  "old": "the results including them are reported as sensitivity analyses",
+  "new": "the results including them were reported as sensitivity analyses",
+  "type": "tense",
+  "reason": "방법 절 과거시제 통일(원문 '보고했다')"
+ },
+ {
+  "id": "U0127",
+  "old": "but two of them were departed from",
+  "new": "but two of them were not followed",
+  "type": "fluency",
+  "reason": "'were departed from'은 부자연한 수동"
+ },
+ {
+  "id": "U0127",
+  "old": "and the tally of the direction of reported findings was added at the review stage",
+  "new": "and this tally was added at the review stage",
+  "type": "fluency",
+  "reason": "같은 문장에서 동일 어구가 반복"
+ },
+ {
+  "id": "U0135",
+  "old": "and were retrieved again in September were assessed",
+  "new": "and were sought again in September were assessed",
+  "type": "terminology",
+  "reason": "2.4·2.9절과 표현 통일"
+ },
+ {
+  "id": "U0135",
+  "old": "and 1 was a record whose full text could not be retrieved",
+  "new": "and for 1 the full text could not be retrieved",
+  "type": "fluency",
+  "reason": "records/record 반복 및 잉여 구조"
+ },
+ {
+  "id": "U0204",
+  "old": "and the authors offered a reverse-direction interpretation, in which the activity generates the sound, or a preference for noisier high-density areas as possible explanations",
+  "new": "and the authors offered, as possible explanations, a reverse-direction interpretation, in which the activity generates the sound, or a preference for noisier high-density areas",
+  "type": "fluency",
+  "reason": "'as possible explanations'가 문미에 매달려 결합이 보이지 않음"
+ },
+ {
+  "id": "U0212",
+  "old": "because its definition of exposure differed (Section 2.9), and three studies retrieved by citation searching were not included",
+  "new": "because its definition of exposure differed (Section 2.9). Three studies retrieved by citation searching were not included",
+  "type": "fluency",
+  "reason": "80단어 장문을 자연스러운 지점에서 분할"
+ },
+ {
+  "id": "U0258",
+  "old": "respectively, which remained exploratory because each comprised only 2 effects",
+  "new": "respectively, both of which remained exploratory because each comprised only 2 effects",
+  "type": "fluency",
+  "reason": "which의 선행사가 두 추정치임을 명확히"
+ },
+ {
+  "id": "U0260",
+  "old": "that rated the importance of or preference for sounds rather than",
+  "new": "that rated the importance of, or preference for, sounds rather than",
+  "type": "fluency",
+  "reason": "전치사 공유 구조가 붙어 읽혀 쉼표로 분리"
+ },
+ {
+  "id": "U0349",
+  "old": "and therefore remains an exploratory value",
+  "new": "and therefore remained an exploratory value",
+  "type": "tense",
+  "reason": "한 문장 안 시제 혼재 · 결론 절의 remained와 불일치"
+ },
+ {
+  "id": "U0351",
+  "old": "and the sound–behaviour correlation shows only the size of the association",
+  "new": "and the sound–behaviour correlation showed only the size of the association",
+  "type": "tense",
+  "reason": "같은 문장의 과거 등위절과 시제 불일치(원문도 과거)"
+ },
+ {
+  "id": "U0353",
+  "old": "Compared with Buxton et al. [19], who synthesised the health benefits of natural sounds, the behavioural effects of natural sound in this corpus were found quantitatively only for social interaction",
+  "new": "Buxton et al. [19] synthesised the health benefits of natural sounds, whereas in this corpus the behavioural effects of natural sound were found quantitatively only for social interaction",
+  "type": "fluency",
+  "reason": "비교 대상이 '저자'와 '효과'로 어긋난 dangling comparison"
+ },
+ {
+  "id": "U0361",
+  "old": "Listening through headphones differs from environmental sound in the masking",
+  "new": "Listening through headphones differs from exposure to environmental sound in the masking",
+  "type": "fluency",
+  "reason": "'청취'와 '환경음'을 직접 비교해 범주가 어긋남"
+ },
+ {
+  "id": "U0371",
+  "old": "the field has been studied mainly around the forward pathway",
+  "new": "research in the field has been organised mainly around the forward pathway",
+  "type": "fluency",
+  "reason": "'the field has been studied'는 직역투"
+ },
+ {
+  "id": "U0377",
+  "old": "and helping behaviour towards strangers is included here",
+  "new": "and helping behaviour towards strangers is included in this category",
+  "type": "fluency",
+  "reason": "'included here'의 지시가 모호"
+ },
+ {
+  "id": "U0377",
+  "old": "so they are distant from the conditions usual in spaces intended for social interaction",
+  "new": "so they are distant from the conditions usually found in spaces intended for social interaction",
+  "type": "fluency",
+  "reason": "'conditions usual in'은 어순이 부자연"
+ },
+ {
+  "id": "U0377",
+  "old": "from 20 of 40 to 5 (OR = 7.00), and Moser [48] applied",
+  "new": "from 20 of 40 to 5 (OR = 7.00). Moser [48] applied",
+  "type": "fluency",
+  "reason": "75단어 장문을 두 문장으로 분할"
+ },
+ {
+  "id": "U0385",
+  "old": "and alongside cases that did not meet the criterion there were also many cases rated can't tell",
+  "new": "and, alongside cases that did not meet the criterion, many cases were rated can't tell",
+  "type": "fluency",
+  "reason": "부사구 선행 + there구문이 겹쳐 읽기 어려움"
+ },
+ {
+  "id": "U0389",
+  "old": "the evidence base is geographically skewed and has formed comparatively recently",
+  "new": "the evidence base is geographically skewed and has accumulated comparatively recently",
+  "type": "fluency",
+  "reason": "'has formed'은 자동사 용법이 어색"
+ },
+ {
+  "id": "U0391",
+  "old": "No record that the original decision had excluded was reversed in the re-screening",
+  "new": "No record excluded in the original screening was reversed on re-screening",
+  "type": "terminology",
+  "reason": "3.1절의 '배제 → 재선별' 표현과 통일"
+ },
+ {
+  "id": "U0397",
+  "old": "and the same holds for health effects more broadly [6]; even so, only two studies met",
+  "new": "and the same holds for health effects more broadly [6]. Even so, only two studies met",
+  "type": "fluency",
+  "reason": "70단어 장문을 분할"
+ },
+ {
+  "id": "U0399",
+  "old": "and the behavioural changes that follow from it, need to be assessed together",
+  "new": "and the behavioural changes that follow from it need to be assessed together",
+  "type": "fluency",
+  "reason": "주어와 동사 사이의 쉼표는 오용"
+ },
+ {
+  "id": "U0405",
+  "old": "and it was found in particular in comparisons that involved",
+  "new": "and it was found particularly in comparisons that involved",
+  "type": "fluency",
+  "reason": "'in particular in'의 전치사 중복"
+ },
+ {
+  "id": "U0407",
+  "old": "activity and occupancy are a substantial component of the soundscape evidence base",
+  "new": "activity and occupancy are substantial components of the soundscape evidence base",
+  "type": "fluency",
+  "reason": "복수 주어에 단수 보어 — 수 일치"
+ }
+]

@@ -209,7 +209,7 @@ RQ1부터 RQ3까지는 증거의 현황을 파악하기 위한 질문이고, RQ4
 
 네 개의 행태 클러스터가 메타분석 요건을 충족했으며, 17편의 연구가 합성에 기여했다. 기여 연구의 특성과 개별 효과크기는 Table 2에, 클러스터별 숲 그림은 Fig. 4에 제시했다. 평균 효과의 95% 신뢰구간이 0을 배제한 것은 사회적 상호작용과 소리–행태 상관의 두 클러스터였고, 95% 예측구간은 네 클러스터 모두 0을 포함했다(Table 3).
 
-보행속도 클러스터(*k* = 3)에서는 소음 조건에서 보행이 더 빨랐으나 합성 효과의 신뢰구간이 0을 포함했고(*g* = −0.47, 95% CI [−2.05, +1.11], *p* = 0.328), 이질성이 높았다(*I*² = 81.3%). 체코에서 수행된 두 현장실험은 새소리 조건보다 교통소음이나 도시소음 조건에서 보행속도가 빨랐다고 보고했지만(*g* = −1.02, −0.63)[37,38], 알제리 오아시스 지역의 가로에서 자연음과 교통음 조건을 비교한 관찰 연구에서는 반대 방향의 효과가 나타났다(*g* = +0.23)[39]. 세 연구는 모두 MMAT low 등급이었다. MMAT high 등급을 받은 보행 관련 연구 가운데 광장 배경음악의 효과를 다룬 연구는 노출 정의가 달라 제외했으며(2.9절), 인용 추적으로 확보한 세 편은 각각 음악 템포를 조작했거나[40], 소음과 보행속도의 관계를 직접 검정하지 않았거나[41], 자기 발소리를 증강해 들려준 것이어서 노출의 구성개념이 달라[42] 합성에 포함되지 않았다.
+보행속도 클러스터(*k* = 3)에서는 소음 조건에서 보행이 더 빨랐으나 합성 효과의 신뢰구간이 0을 포함했고(*g* = −0.47, 95% CI [−2.05, +1.11], *p* = 0.328), 이질성이 높았다(*I*² = 81.3%). 체코에서 수행된 두 현장실험은 새소리 조건보다 교통소음이나 도시소음 조건에서 보행속도가 빨랐다고 보고했지만(*g* = −1.02, −0.62)[37,38], 알제리 오아시스 지역의 가로에서 자연음과 교통음 조건을 비교한 관찰 연구에서는 반대 방향의 효과가 나타났다(*g* = +0.23)[39]. 세 연구는 모두 MMAT low 등급이었다. MMAT high 등급을 받은 보행 관련 연구 가운데 광장 배경음악의 효과를 다룬 연구는 노출 정의가 달라 제외했으며(2.9절), 인용 추적으로 확보한 세 편은 각각 음악 템포를 조작했거나[40], 소음과 보행속도의 관계를 직접 검정하지 않았거나[41], 자기 발소리를 증강해 들려준 것이어서 노출의 구성개념이 달라[42] 합성에 포함되지 않았다.
 
 체류 클러스터(*k* = 3)에서는 긍정적인 소리 조건에서 체류가 더 길었으나 합성 효과의 신뢰구간이 0을 포함했다(*g* = +0.34, 95% CI [−0.09, +0.78], *p* = 0.077, *I*² = 54.4%). 세 효과는 모두 같은 방향이었다. 영국 대학 캠퍼스의 옥외공간[43]과 중국의 가로[44]에서 음악을 재생한 두 현장실험의 효과는 각각 *g* = +0.39와 +0.61이었고, 자연음 지수 1단위 증가에 따른 체류의 보정 오즈비를 변환한 중국의 혼합 연구에서는 *g* = +0.21이었다[45].
 
@@ -253,7 +253,7 @@ RQ1부터 RQ3까지는 증거의 현황을 파악하기 위한 질문이고, RQ4
 
 ### 3.6 Sensitivity analyses and publication bias
 
-민감도 분석 결과는 Table 3에 제시했다. 보행속도와 체류 클러스터에서는 어떤 민감도 분석에서도 합성 효과가 유의하지 않았다. 보행속도 클러스터에서 광장 배경음악 연구를 포함하면 추정치는 *g* = −0.77(*p* = 0.145)로 커졌고, 체류 클러스터에서 방문빈도를 결과로 보고한 연구를 포함하면 *g* = +0.20(*p* = 0.471)으로 작아졌다. 보행속도 클러스터는 기여 연구가 모두 MMAT low 등급이어서 low 등급을 제외한 분석을 수행할 수 없었다. 정온 유도 안내판의 설치 여부를 비교한 탐방로 연구를 보행속도 클러스터에 더하면 *g* = −0.34(*p* = 0.307)였다.
+민감도 분석 결과는 Table 3에 제시했다. 보행속도와 체류 클러스터에서는 어떤 민감도 분석에서도 합성 효과가 유의하지 않았다. 보행속도 클러스터에서 광장 배경음악 연구를 포함하면 추정치는 *g* = −0.77(*p* = 0.146)로 커졌고, 체류 클러스터에서 방문빈도를 결과로 보고한 연구를 포함하면 *g* = +0.20(*p* = 0.471)으로 작아졌다. 보행속도 클러스터는 기여 연구가 모두 MMAT low 등급이어서 low 등급을 제외한 분석을 수행할 수 없었다. 정온 유도 안내판의 설치 여부를 비교한 탐방로 연구를 보행속도 클러스터에 더하면 *g* = −0.34(*p* = 0.307)였다.
 
 사회적 상호작용 클러스터에서는 한 편씩 제외한 네 분석(leave-one-out) 가운데 세 분석에서 *p*가 0.05를 넘었다. Chen과 Kang [46]을 제외했을 때 추정치가 가장 낮았고(*g* = +0.56, *p* = 0.059), 신뢰구간이 0을 배제한 것은 Moser [48]를 제외한 경우뿐이었다(*g* = +0.80, *p* = 0.041). 인용 추적으로 확보한 연구[49]를 제외하면 *g* = +0.60(*p* = 0.057)이었고, 관찰 기록 간 독립성 문제로 주분석에서 제외한 연구를 포함하면 *g* = +0.81(*p* = 0.005)이었다. 결과가 행동 기대로 측정돼 민감도 분석 전용으로 분류한 가상현실 실험실 연구를 더하면 *g* = +0.67(*p* = 0.004, *I*² = 34.1%)이었다. 영상 발췌 단위를 표본으로 쓴 두 연구[46,47]의 분산을 1.5배와 2배로 부풀려도 합성 효과는 유의했고(*g* = +0.67, *p* = 0.022; *g* = +0.66, *p* = 0.023), 자연음 대비 두 연구와 정온 대비 두 연구를 나누면 각각 *g* = +0.72(*p* = 0.181)와 +0.69(*p* = 0.271)로 효과가 2개뿐이어서 탐색적 값에 그쳤다. 참가자 수를 복원할 수 없어 이 클러스터에서는 관측 단위에 따른 표본 크기 재계산을 수행하지 못했다.
 
@@ -266,7 +266,7 @@ RQ1부터 RQ3까지는 증거의 현황을 파악하기 위한 질문이고, RQ4
 | **Walking speed (Hedges' g)** | | | | | |
 | Main analysis | 3 | −0.47 [−2.05, +1.11] | −9.12, +8.18 | 0.328 | 81.3 |
 | Leave-one-out (range) | 2 | −0.80 to −0.20 | — | 0.156–0.717 | — |
-| Excluding low-quality studies | 0 | Not estimable | — | — | — |
+| Excluding studies rated low on the MMAT | 0 | Not estimable | — | — | — |
 | Sample size from observations | 3 | −0.44 [−2.05, +1.18] | — | 0.364 | 91.0 |
 | Adding background-music study | 4 | −0.77 [−2.03, +0.49] | — | 0.146 | 88.6 |
 | Adding quiet-signage study | 4 | −0.34 [−1.22, +0.54] | — | 0.307 | 83.3 |
@@ -289,13 +289,13 @@ RQ1부터 RQ3까지는 증거의 현황을 파악하기 위한 질문이고, RQ4
 | Main analysis | 7 | +0.36 [+0.11, +0.57] | −0.36, +0.82 | 0.013 | 95.7 |
 | Leave-one-out (range) | 6 | +0.32 to +0.42 | — | 0.006–0.039 | — |
 | Sign recoded for the LAeq–vocal effort study | 7 | +0.19 [−0.23, +0.56] | — | 0.308 | 96.3 |
-| Excluding low-quality studies | 6 | +0.39 [+0.09, +0.63] | — | 0.021 | 96.4 |
+| Excluding studies rated low on the MMAT | 6 | +0.39 [+0.09, +0.63] | — | 0.021 | 96.4 |
 | Excluding citation-searching studies | 5 | +0.35 [+0.01, +0.62] | — | 0.045 | 96.9 |
 | Excluding rank correlations | 4 | +0.48 [+0.11, +0.74] | — | 0.028 | 93.4 |
 | Adding crowd-density study | 8 | +0.37 [+0.16, +0.55] | — | 0.005 | 95.1 |
 | Adding sound-importance or preference studies | 9 | +0.31 [+0.11, +0.49] | — | 0.007 | 94.8 |
 
-*Note.* Estimates are Hedges' *g* (walking speed, staying and social interaction) or *r* (sound–behaviour correlation) from REML random-effects models with the Hartung–Knapp adjustment. CI = confidence interval; PI = prediction interval. Leave-one-out rows give the range of estimates and *p* values across omitted studies. Confidence intervals are not shown for *k* = 2 because the Hartung–Knapp interval then uses a *t* distribution with one degree of freedom. Analyses excluding low-quality studies (staying and social interaction), studies from citation searching (walking speed and staying) and laboratory reproductions of outdoor scenes (all clusters) were identical to the main analysis and are not shown. Rows beginning with *Adding* include a study that was excluded from the main analysis or used only in sensitivity analyses (Sections 2.7 and 2.9).
+*Note.* Estimates are Hedges' *g* (walking speed, staying and social interaction) or *r* (sound–behaviour correlation) from REML random-effects models with the Hartung–Knapp adjustment. CI = confidence interval; PI = prediction interval. Leave-one-out rows give the range of estimates and *p* values across omitted studies. Confidence intervals are not shown for *k* = 2 because the Hartung–Knapp interval then uses a *t* distribution with one degree of freedom. Analyses excluding studies rated low on the MMAT (staying and social interaction), studies from citation searching (walking speed and staying) and laboratory reproductions of outdoor scenes (all clusters) were identical to the main analysis and are not shown. Rows beginning with *Adding* include a study that was excluded from the main analysis or used only in sensitivity analyses (Sections 2.7 and 2.9).
 
 ### 3.7 Direction of the relationship (RQ2)
 

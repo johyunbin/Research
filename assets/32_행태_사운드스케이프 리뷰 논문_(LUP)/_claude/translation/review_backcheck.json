@@ -1,0 +1,62 @@
+[
+ {
+  "id": "U0212",
+  "type": "mistranslation",
+  "severity": "A(반드시)",
+  "ko": "인용 추적으로 확보한 세 편은 각각 음악 템포를 조작했거나[40], 소음과 보행속도의 관계를 직접 검정하지 않았거나[41], 자기 발소리를 증강해 들려준 것이어서 노출의 구성개념이 달라[42] 합성에 포함되지 않았다.",
+  "en": "and three studies retrieved by citation searching were not included in the synthesis because their exposure construct differed: one manipulated the tempo of music [40], one did not directly test the relationship between noise and walking speed [41], and one presented participants with augmented sound of their own footsteps [42].",
+  "problem": "한글은 세 편의 제외 사유를 각각 다르게 적고, '노출의 구성개념이 달라[42]'는 세 번째 연구(자기 발소리 증강)에 붙는다. 영문은 이를 세 편 공통 사유로 끌어올려, 소음과 보행속도의 관계를 직접 검정하지 않았을 뿐인 [41]까지 '노출 구성개념이 달랐다'고 사유를 바꿔 기술한다.",
+  "old": "and three studies retrieved by citation searching were not included in the synthesis because their exposure construct differed: one manipulated the tempo of music [40], one did not directly test the relationship between noise and walking speed [41], and one presented participants with augmented sound of their own footsteps [42].",
+  "new": "and three studies retrieved by citation searching were not included in the synthesis: one manipulated the tempo of music [40], one did not directly test the relationship between noise and walking speed [41], and one presented participants with augmented sound of their own footsteps, so that its exposure construct differed [42]."
+ },
+ {
+  "id": "U0214",
+  "type": "mistranslation",
+  "severity": "B(권장)",
+  "ko": "자연음 지수 1단위 증가에 따른 체류의 보정 오즈비를 변환한 중국의 혼합 연구에서는 *g* = +0.21이었다[45].",
+  "en": "and a mixed methods study in China that converted the adjusted odds ratio for staying associated with a 1-unit increase in a natural sound index gave *g* = +0.21 [45].",
+  "problem": "변환의 주체가 바뀐다. 2.7절('한 연구의 로지스틱 회귀 보정 오즈비에도 같은 변환을 적용했으며')과 4.6절(U0391, 'an effect size converted from an adjusted odds ratio')에 따르면 보정 오즈비를 효과크기로 변환한 것은 본 리뷰인데, 영문은 해당 연구가 변환한 것으로 읽힌다.",
+  "old": "and a mixed methods study in China that converted the adjusted odds ratio for staying associated with a 1-unit increase in a natural sound index gave *g* = +0.21 [45].",
+  "new": "and for a mixed methods study in China the adjusted odds ratio for staying associated with a 1-unit increase in a natural sound index, converted to an effect size, gave *g* = +0.21 [45]."
+ },
+ {
+  "id": "U0256",
+  "type": "mistranslation",
+  "severity": "B(권장)",
+  "ko": "보행속도 클러스터에서 광장 배경음악 연구를 포함하면 추정치는 *g* = −0.77(*p* = 0.145)로 커졌고",
+  "en": "increased the estimate to *g* = −0.77 (*p* = 0.145)",
+  "problem": "한글 '커졌고'는 음수 추정치의 절대값이 커졌다는 뜻인데, 영문 'increased the estimate to' 는 −0.47에서 −0.77로 값이 증가했다는 뜻으로 읽혀 비교 방향이 반대가 된다. 바로 뒤 'reduced it to *g* = +0.20'(양수)과 기준이 어긋난다.",
+  "old": "increased the estimate to *g* = −0.77 (*p* = 0.145)",
+  "new": "increased the magnitude of the estimate to *g* = −0.77 (*p* = 0.145)"
+ },
+ {
+  "id": "U0353",
+  "type": "hedge",
+  "severity": "B(권장)",
+  "ko": "본 코퍼스에서 자연음의 행태적 효과는 사회적 상호작용에서만 정량적으로 확인됐고",
+  "en": "the behavioural effects of natural sound in this corpus were confirmed quantitatively only for social interaction",
+  "problem": "'확인됐고'를 confirmed 로 옮겨 검증의 강도가 올라간다. style_pack §1-9 는 '확인됐다' = was identified / was found 로 규정한다.",
+  "old": "the behavioural effects of natural sound in this corpus were confirmed quantitatively only for social interaction",
+  "new": "the behavioural effects of natural sound in this corpus were found quantitatively only for social interaction"
+ },
+ {
+  "id": "U0391",
+  "type": "mistranslation",
+  "severity": "B(권장)",
+  "ko": "한 연구[55]는 행태 쪽 변수도 지각 평정(보행 쾌적성)이었으며",
+  "en": "a perceptual rating (walking pleasantness)",
+  "problem": "같은 연구[55]의 같은 변수 '보행 쾌적성'을 3.5절(U0218)에서는 walking comfort 로, 여기서는 walking pleasantness 로 달리 옮겨 두 절이 서로 다른 변수를 가리키는 것처럼 읽힌다. 한쪽으로 통일이 필요하다(U0218 을 acoustic/walking pleasantness 로 바꾸는 방식도 가능).",
+  "old": "a perceptual rating (walking pleasantness)",
+  "new": "a perceptual rating (walking comfort)"
+ },
+ {
+  "id": "U0409",
+  "type": "addition",
+  "severity": "B(권장)",
+  "ko": "이 분야의 근거를 서술적 연관에서 설계 결정에 활용할 수 있는 증거로 발전시키는 데 기여할 것이다.",
+  "en": "evidence that can responsibly inform design decisions",
+  "problem": "한글에 '책임 있게'에 해당하는 한정어가 없는데 responsibly 가 추가됐다. 표현 뱅크 §5 Conclusions 의 문장에서 온 평가어이며, 뱅크 우선 원칙을 적용해 그대로 둘지는 저자 판단 사항이다.",
+  "old": "evidence that can responsibly inform design decisions",
+  "new": "evidence that can inform design decisions"
+ }
+]

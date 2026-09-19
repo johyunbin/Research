@@ -3,7 +3,7 @@
 | **Walking speed (Hedges' g)** | | | | | |
 | Main analysis | 3 | −0.47 [−2.05, +1.11] | −9.12, +8.18 | 0.328 | 81.3 |
 | Leave-one-out (range) | 2 | −0.80 to −0.20 | — | 0.156–0.717 | — |
-| Excluding low-quality studies | 0 | Not estimable | — | — | — |
+| Excluding studies rated low on the MMAT | 0 | Not estimable | — | — | — |
 | Sample size from observations | 3 | −0.44 [−2.05, +1.18] | — | 0.364 | 91.0 |
 | Adding background-music study | 4 | −0.77 [−2.03, +0.49] | — | 0.146 | 88.6 |
 | Adding quiet-signage study | 4 | −0.34 [−1.22, +0.54] | — | 0.307 | 83.3 |
@@ -26,7 +26,7 @@
 | Main analysis | 7 | +0.36 [+0.11, +0.57] | −0.36, +0.82 | 0.013 | 95.7 |
 | Leave-one-out (range) | 6 | +0.32 to +0.42 | — | 0.006–0.039 | — |
 | Sign recoded for the LAeq–vocal effort study | 7 | +0.19 [−0.23, +0.56] | — | 0.308 | 96.3 |
-| Excluding low-quality studies | 6 | +0.39 [+0.09, +0.63] | — | 0.021 | 96.4 |
+| Excluding studies rated low on the MMAT | 6 | +0.39 [+0.09, +0.63] | — | 0.021 | 96.4 |
 | Excluding citation-searching studies | 5 | +0.35 [+0.01, +0.62] | — | 0.045 | 96.9 |
 | Excluding rank correlations | 4 | +0.48 [+0.11, +0.74] | — | 0.028 | 93.4 |
 | Adding crowd-density study | 8 | +0.37 [+0.16, +0.55] | — | 0.005 | 95.1 |
