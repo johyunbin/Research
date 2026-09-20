@@ -378,7 +378,7 @@ This systematic review analysed only published studies and did not involve human
 
 **Data availability**
 
-추출 자료, 전문 단계에서 배제한 연구와 사유, 품질평가 결과, 메타분석 입력 자료와 분석 코드, 프로토콜 편차 기록은 OSF 프로젝트(osf.io/kpy2t)에 두며 게재 확정 시 DOI를 부여해 공개한다. 사전등록본은 osf.io/7ew8q에 있다. 포함 연구의 원문은 재배포하지 않는다(출판사 저작권).
+추출 자료, 전문 단계에서 배제한 연구와 사유, 품질평가 결과, 메타분석 입력 자료와 분석 코드, 프로토콜 편차 기록은 게재 확정 시 OSF 프로젝트(osf.io/kpy2t)에 올려 DOI와 함께 공개한다. 사전등록본은 osf.io/7ew8q에 있다. 포함 연구의 원문은 재배포하지 않는다(출판사 저작권).
 
 **Declaration of generative AI and AI-assisted technologies in the writing process**
 

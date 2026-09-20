@@ -374,7 +374,7 @@ This systematic review analysed only published studies and did not involve human
 
 **Data availability**
 
-Extracted data, the reports excluded at full text with reasons, quality appraisal results, meta-analysis inputs, analysis code and protocol deviation records are held in an OSF project (osf.io/kpy2t), to be made public with a DOI on acceptance. The preregistration is at osf.io/7ew8q. Full texts of included studies are not redistributed (publisher copyright).
+Extracted data, the reports excluded at full text with reasons, quality appraisal results, meta-analysis inputs, analysis code and protocol deviation records will be deposited in an OSF project (osf.io/kpy2t) and made public with a DOI on acceptance. The preregistration is at osf.io/7ew8q. Full texts of included studies are not redistributed (publisher copyright).
 
 **Declaration of generative AI and AI-assisted technologies in the writing process**
 
