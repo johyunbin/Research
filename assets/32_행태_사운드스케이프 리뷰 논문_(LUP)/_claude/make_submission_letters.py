@@ -14,15 +14,16 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 SUB = os.path.join(BASE, "..", "01_논문작업", sys.argv[1] if len(sys.argv) > 1 else "260921_LUP_투고")
 EX = os.path.join(BASE, "submission", "format_examples")
 os.makedirs(EX, exist_ok=True)
-TITLE = ("Soundscape and human behaviour in urban open space: a systematic review with meta-analysis "
-         "and a bidirectional evidence map")
+TITLE = ("Soundscape and observable behaviour in urban open space: a systematic review and meta-analysis "
+         "of evidence in both directions")
 
 HIGHLIGHTS = [
-    "113 studies on sound and observable behaviour were synthesised in both directions",
-    "Most determinable findings (76%) ran in the expected direction",
-    "Of the condition contrasts, only social interaction differed from zero (g = +0.68)",
-    "42% of classified evidence ran from activity to acoustic environment or soundscape",
-    "No planning action met the level of a design standard; four had moderate support",
+    # 2026-09-20 재작성: 예시 LUP 리뷰 4편의 하이라이트 21개는 모두 주어로 시작하는 평서문 한 문장이고 마침표로 끝난다(세미콜론·앞세운 한정구 없음)
+    "113 studies on sound and observable behaviour were synthesised in both directions.",
+    "Most findings from sound to behaviour (76%) ran in the hypothesised direction.",
+    "Only social interaction showed a pooled difference between acoustic conditions.",
+    "42% of the evidence ran from activity to the acoustic environment or soundscape.",
+    "Four of ten planning actions had moderate support, and none met a design standard.",
 ]
 
 LETTER = [
@@ -43,12 +44,13 @@ LETTER = [
     "The closest earlier reviews dealt with physical activity alone, with the association between landscape elements and soundscape perception, "
     "or with the health benefits of natural sound.",
     "This review covers both directions. Following a preregistered protocol and the PRISMA 2020 statement, it synthesises 113 studies of urban and landscape public space "
-    "in which the acoustic environment is either the exposure or the outcome, combining a tally of the direction of effect, four random-effects meta-analyses and an evidence map. "
-    "Most determinable findings (76%) ran in the expected direction. Among the clusters contrasting acoustic conditions, only social interaction gave a pooled effect "
-    "distinguishable from zero (g = +0.68), and that estimate depended on individual studies. No prediction interval excluded zero. "
-    "Of the evidence classified by direction, 42% ran from activity to the acoustic environment or the soundscape. "
-    "The review also judges how strongly the evidence supports ten planning actions. None was strong enough to serve as a design standard, and four were moderately supported.",
-    "I believe the work suits Landscape and Urban Planning. The journal has published soundscape research that planners draw on, including the descriptor framework of Aletta, Kang and Axelsson (2016), "
+    "in which the acoustic environment is either the exposure or the outcome, combining a tally of the direction of effect, four random-effects meta-analyses and a rating of the evidence behind ten planning actions. "
+    "Among the clusters contrasting acoustic conditions, only social interaction gave a pooled effect "
+    "distinguishable from zero (g = +0.68), and that estimate depended on individual studies. "
+    "None of the ten planning actions was strong enough to serve as a design standard, and four were moderately supported. "
+    "Of the included studies, 71% appeared from 2020 onwards, as sensing-based measurement was added to surveys and observation, "
+    "so a synthesis of this kind has only recently become possible.",
+    "I believe the work is well suited to Landscape and Urban Planning. The journal has published soundscape research that planners draw on, including the descriptor framework of Aletta, Kang and Axelsson (2016), "
     "a meta-analysis of landscape elements and soundscape perception (Zhang, Ma, et al., 2025) and a field experiment on natural sound and social interaction in urban parks (Chen & Kang, 2023). "
     "This review adds the behavioural evidence that those syntheses leave out. It reports pooled estimates separately from the planning actions derived from them, "
     "so that readers can see which actions are defensible now, such as controlling mechanical and maintenance noise where social interaction is intended, "

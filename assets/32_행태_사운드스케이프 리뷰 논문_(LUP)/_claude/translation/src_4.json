@@ -46,7 +46,7 @@
   "line": 168,
   "section": "### 3.3 Direction of the reported associations",
   "batch": 4,
-  "text": "가설과 반대되는 결과 8건은 5편에서 나왔다. 그 가운데 세 편은 횡단 관찰로, 음압이나 교통소음이 높은 지점에서 달리기, 활동 강도, 자연 관찰이 더 많았다(Huang et al., 2023; Jin et al., 2024; Joo et al., 2024). 헬싱키에서는 달리기 강도가 가로의 소음과 함께 높아졌는데, 이는 역방향으로도 설명될 수 있다. 나머지 두 편에서는 야간 가이드 하이킹에서 대화가 줄었고(Beeco et al., 2011), 반개방형 그린웨이 광장에서는 청각적 평가가 좋을수록 상호작용이 짧았다(Peng et al., 2026)."
+  "text": "가설과 반대되는 결과 8건은 5편에서 나왔다. 그 가운데 세 편은 횡단 관찰로, 음압이나 교통소음이 높은 지점에서 달리기, 활동 강도, 자연 관찰이 더 많았다(Huang et al., 2023; Jin et al., 2024; Joo et al., 2024). 나머지 두 편에서는 야간 가이드 하이킹에서 대화가 줄었고(Beeco et al., 2011), 반개방형 그린웨이 광장에서는 청각적 평가가 좋을수록 상호작용이 짧았다(Peng et al., 2026)."
  },
  {
   "id": "U0170",
@@ -130,6 +130,6 @@
   "line": 274,
   "section": "### 3.7 Planning levers supported by the evidence",
   "batch": 4,
-  "text": "이 문헌에서 조작되거나 측정된 노출은 열 개의 계획 레버로 묶이며, 기여 연구와 MMAT 등급, 계획 근거 강도(2.7절)는 Table 4에 있다. 신뢰구간과 예측구간이 모두 0을 배제하는 합성 결과를 가진 레버가 없었으므로 high에 도달한 레버는 없었다. moderate로 평가된 네 레버는 공공공간의 음악 프로그래밍(Meng et al., 2018; Steele et al., 2019; Wang & Xiao, 2024), 자연음의 제공과 강화(Cerwén et al., 2016; Sun et al., 2026), 보행·자전거의 정온 경로 제공(Herrmann-Lunecke et al., 2021; Marquart et al., 2022; Wozniak et al., 2025), 기계·유지관리 소음의 제거·이전·일정 조정이다(Alishahi et al., 2021; Ba et al., 2025; Chen et al., 2023; Merlino et al., 2023). low로 평가된 다섯 레버에는 정온 구역(Burrows et al., 2018; Gidlöf-Gunnarsson & Öhrström, 2007; Liu et al., 2019), 음향 조닝(Lai et al., 2024; Meng et al., 2017; Ramón-Turner et al., 2025), 소리를 내는 활동의 프로그래밍(Lin et al., 2024; Meng & Kang, 2016; Xiao & Hilton, 2019)이 들어가며, 이들은 기여 연구의 방향이 갈리거나 함의가 맥락에 좌우된다. 남은 한 레버인 자연음을 보행 속도의 조절 수단으로 보는 조치는 기여 연구 다섯 편 가운데 네 편이 MMAT low 등급이어서 very low로 평가했다."
+  "text": "이 문헌에서 조작되거나 측정된 노출은 열 개의 계획 레버로 묶이며, 기여 연구와 MMAT 등급, 계획 근거 강도(2.7절)는 Table 4에 있다. 신뢰구간과 예측구간이 모두 0을 배제하는 합성 결과를 가진 레버가 없었으므로 high에 도달한 레버는 없었다. moderate로 평가된 네 레버는 공공공간의 음악 프로그래밍(Meng et al., 2018; Steele et al., 2019; Wang & Xiao, 2024), 자연음의 제공과 강화(Cerwén et al., 2016; Sun et al., 2026), 보행·자전거의 정온 경로 제공(Herrmann-Lunecke et al., 2021; Marquart et al., 2022; Wozniak et al., 2025), 기계·유지관리 소음의 제거·이전·일정 조정이다(Alishahi et al., 2021; Ba et al., 2025; Chen et al., 2023; Merlino et al., 2023). low로 평가된 다섯 레버에는 정온 구역(Burrows et al., 2018; Gidlöf-Gunnarsson & Öhrström, 2007; Liu et al., 2019), 음향 조닝(Lai et al., 2024; Meng et al., 2017; Ramón-Turner et al., 2025), 소리를 내는 활동의 프로그래밍(Lin et al., 2024; Meng & Kang, 2016; Xiao & Hilton, 2019)이 들어간다. 남은 한 레버인 자연음을 보행 속도의 조절 수단으로 보는 조치는 기여 연구 다섯 편 가운데 네 편이 MMAT low 등급이어서 very low로 평가했다."
  }
 ]

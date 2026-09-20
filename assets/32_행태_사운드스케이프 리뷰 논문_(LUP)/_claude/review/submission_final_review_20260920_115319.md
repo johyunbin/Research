@@ -141,14 +141,53 @@
 | 항목 | 파일 | 확인 |
 |---|---|---|
 | Cover Letter | `00_Cover_Letter.docx` | 편집장 이름을 저널 사이트에서 제출 직전에 다시 확인 |
-| Highlights | `01_Highlights.docx` | 5개, 85자 이내 |
+| Highlights | `01_Highlights.docx` | 5개, 85자 이내, 마침표로 끝나는 평서문 |
 | Title Page (with author details) | `02_Title Page.docx` | 선언문 6개가 정본과 같음(CRediT·AI 선언 오늘 갱신) |
-| Abstract | `03_Abstract.docx` | 247단어, 키워드 6개 |
+| Abstract | `03_Abstract.docx` | 249단어, 키워드 6개 |
 | Manuscript (without author details) | `04_Manuscript_without author details.docx` | 43쪽, OSF 주소 가림, 문서 속성 비움 |
 | Supplementary material | `05_Supplementary_material.docx` | 표 2개 |
 | Figures | `Figure/Fig 1–6.png` | 330–600 dpi, 원고 속 그림과 동일 |
 - 01·03·04·05 를 Word 에서 다시 저장하면 작성자 속성이 되살아난다. 그때는 `python _claude/finalize_submission_folder.py` 를 다시 돌린다.
 - 게재 확정 전까지 OSF 프로젝트(osf.io/kpy2t)에 영문 자료 묶음을 올려야 한다(Data availability 문장의 약속).
+
+## 7. 결정 반영 기록 (2026-09-20 오후, 사용자 "너의 권고대로 수정해")
+
+결정 목록 D1–D9 를 모두 권고안대로 반영했다. 한·영 짝 수정 15건은 `rewrite/final_review_decisions_20260920.json`.
+
+| 항목 | 반영 내용 | 바뀐 파일 |
+|---|---|---|
+| D1 제목 | *Soundscape and observable behaviour in urban open space: a systematic review and meta-analysis of evidence in both directions* | 정본(KO·EN), 00 커버레터, 02 표지, 05 보충자료 머리(글자만 교체) |
+| D2 하이라이트 | 2·4·5번 교체 → 이후 사용자 질문에 따라 다섯 개 모두 게재 관행에 맞춰 재작성(아래) | 01 |
+| D3 초록 | 부록 A 의 249단어 본으로(순방향 한정 76%, pooled walking-speed, preregistered) | 정본(KO·EN), 03(글자만 교체) |
+| D4 결론의 조치 | Table 4 의 Moderate 네 가지로 맞춤, 회화 간섭은 "검증할 가설". 4.3절 "worth applying" → "worth testing" | 정본, 04 |
+| D5 서론 첫 물음 | "how consistently the reported findings run in the hypothesised direction" 추가 | 정본, 04 |
+| D6 42% 단서 | 결론에 "although the eligibility criteria may have raised that share" | 정본, 04 |
+| D7 커버레터 | 셋째 문단 압축(수치는 g = +0.68 과 조치 10·4 만), 합성의 세 갈래를 2.1절과 같게, 시의성 한 문장(71%가 2020년 이후), "is well suited to" | 00 |
+| D8 분량 | 안전한 것만 적용: 3.3 헬싱키 문장, 3.7 low 레버 문장의 꼬리(Table 4 주석과 같은 말), 4.3 의 GRADE 부인, 4.4 의 결과 되풀이 압축 | 정본, 04 |
+| D9 표지 소속 | "Seoul 04763, Korea" → "Republic of Korea" | 02(글자만), 정본 |
+
+- D8 에서 적용하지 않은 것: 3.7절의 레버별 인용 열거(Table 4 에는 연구 이름이 없어 본문 인용이 레버–연구를 잇는 유일한 자리), "closed causal feedback loop" 부인(서론·4.2·Fig. 6 캡션 각 한 번으로 실제 중복이 작음). 그래서 절감은 약 90단어에 그쳤고, D4–D6 의 추가분과 상쇄돼 영문 전체는 12,026 → 12,010단어다.
+- 키워드는 그대로 두었다(예시 LUP 리뷰 4편 모두 키워드가 제목 단어를 되풀이한다).
+- 커버레터·하이라이트는 생성 스크립트로 다시 만들었다. 다시 만들기 전에, 같은 스크립트가 기존 파일을 바이트 단위로 재현하는지 확인했다(수작업 편집 없음).
+- 반영 뒤 확인: 검증기 3종 통과, `verify_submission_folder.py` 문제 0(초록 249단어, 하이라이트 [81, 66, 82, 79, 78]자, 00·01·03 의 수치 모두 본문에 있음, 익명성, 그림 일치), 제출 파일 어디에도 옛 제목 없음, Word 실측 04 = 43쪽·Table 1–4 각각 한 쪽.
+- 결정 반영분의 마감 게이트(새 검토자, 수정분만): **PASS(경미한 수정 권고)**. 수치·표 정합은 전부 통과(113 · 76% = 110/144 · g = +0.68 · r = +0.36 · 42% = 88/208 · ten/four · 71%, 결론의 네 조치 = Table 4 의 L4·L1·L2·L3, L10 = 3편·Low). 지적 다섯 건을 모두 반영했다(`rewrite/final_review_gate2_edits_20260920.json`).
+
+| # | 게이트 지적 | 반영 |
+|---|---|---|
+| ① 필수 | 4.4절 압축문이 무작위배정 두 편의 low 사유를 표본·무응답·교란 미보고와 "같은 이유"로 만들었다(3.2절은 무작위화·기저 동등성·눈가림) | "… were rated low because randomisation, baseline equivalence and blinding were not described (Section 3.2)." |
+| ② | 초록 마지막 문장만 나머지 Moderate 세 조치를 "가설"로 낮춰 새 결론·Table 4 주석과 어긋남 | "… is the most defensible of these, and all four should be monitored in use rather than prescribed." (249단어 그대로) |
+| ③ | 결론이 새로 올린 자연음(L2)·정온 경로(L3)를 4.3절이 다루지 않음 | 4.3절 넷째 문단 앞에 한 문장: 두 조치도 moderate 이고 각각 사회적 상호작용과 경로 선택의 근거에 기댄다(Table 4) |
+| ④ | 제목에서 evidence map 이 빠져 2.5절의 "the evidence map" 이 도입 없이 남음 | "for an evidence map of behavioural domain by sound source" |
+| ⑤ | 결론 42% 문장의 느슨한 등위 연결, 4.3절 "considerations are worth testing" | 두 문장으로 나눔 · "Speech interference is worth testing as a siting criterion …" |
+
+- **하이라이트 재작성(사용자 질문: "Of the condition contrasts" 같은 앞세운 한정구와 세미콜론이 일반적인가)**: 예시 LUP 리뷰 4편의 하이라이트 21개를 확인했다. 모두 주어로 시작하는 평서문 한 문장이고 마침표로 끝나며, 세미콜론은 한 번도 쓰이지 않았고(두 사실은 and·but·while 로 연결), "Of the …," 식으로 한정구를 앞세운 것도 없다. 통계량을 넣은 것도 없다. 이에 맞춰 다섯 개를 다시 썼다(각 85자 이하, 마침표 포함).
+  1. 113 studies on sound and observable behaviour were synthesised in both directions. (82)
+  2. Most findings from sound to behaviour (76%) ran in the hypothesised direction. (78)
+  3. Only social interaction showed a pooled difference between acoustic conditions. (79)
+  4. 42% of the evidence ran from activity to the acoustic environment or soundscape. (80)
+  5. Four of ten planning actions had moderate support, and none met a design standard. (82)
+- 최종 확인: 검증기 3종 통과, `verify_submission_folder.py` 문제 0(초록 249단어, 하이라이트 [82, 78, 79, 80, 82]자), Word 실측 04 = 43쪽·Table 1–4 각각 한 쪽.
+- 최종 빌드: `Manuscript_KO_20260920_ver17.docx` · `Manuscript_EN_20260920_ver15.docx`.
 
 ## 부록 A. 초록 제안 전문 (249단어)
 
