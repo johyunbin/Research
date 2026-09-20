@@ -45,6 +45,9 @@ for name in ANON_FILES:
     d = Document(path)
     cp = d.core_properties
     before = (cp.author, cp.last_modified_by)
+    if not before[0] and not before[1]:                  # 이미 비어 있으면 다시 저장하지 않는다(내용은 같고 파일 바이트만 바뀐다)
+        print(f"[속성] {name}: 이미 비어 있음")
+        continue
     cp.author, cp.last_modified_by = "", ""
     d.save(path)
     print(f"[속성] {name}: 작성자 '{before[0]}' · 마지막 수정자 '{before[1]}' → 비움")
