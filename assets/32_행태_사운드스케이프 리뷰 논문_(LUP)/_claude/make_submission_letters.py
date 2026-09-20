@@ -28,7 +28,7 @@ HIGHLIGHTS = [
 
 LETTER = [
     "Cover Letter",
-    "September 21, 2026",
+    "September 20, 2026",          # 사용자가 제출일에 맞춰 고침(2026-09-20)
     "Prof. Christian Albert",
     "Prof. Iryna Dronova",
     "Prof. Weiqi Zhou",
