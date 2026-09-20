@@ -1,0 +1,242 @@
+[
+ {
+  "id": "U0029",
+  "en": "Sound shapes how public space is used, yet planning has addressed it mainly through noise limits set to protect health. Soundscape research reframed sound as an acoustic environment perceived in context, but its outcomes remain largely perceptual, and what people are observed to do in such places has not been synthesised across behavioural domains. Activity and occupancy also generate sound, a direction usually left out. This review covers both directions and judges how strongly the evidence supports the planning actions derived from it. A systematic review with meta-analysis covered 113 studies of urban and landscape public space treating the acoustic environment as exposure or outcome. Most determinable findings (76%) ran in the expected direction, although a tally says nothing about effect size. Among the clusters contrasting acoustic conditions, only social interaction gave a pooled effect distinguishable from zero (g = +0.68), which depended on individual studies. The pooled sound–behaviour correlation (r = +0.36) was exploratory, and no prediction interval excluded zero. Walking-speed evidence came entirely from studies rated low for methodological quality, mostly using headphone-delivered audio. Of the evidence classified by direction, 42% ran from activity to the acoustic environment or the soundscape, and sensing supplemented rather than replaced surveys and observation. None of ten planning actions was strong enough to serve as a design standard, and four were moderately supported. Controlling mechanical and maintenance noise where social interaction is intended is the most defensible of these; the rest should be treated as hypotheses to be monitored."
+ },
+ {
+  "id": "U0037",
+  "en": "Landscape architecture and urban planning have organised public space around what can be seen. Site plans, visual openness and enclosure, and planting have long been the language of design, and the observation that urban design is weighted towards the visual and does not deal adequately with sound was made half a century ago (Southworth, 1969). Assessing public space through the behaviour of its users has an equally long tradition. Whyte (1980) recorded where people sat and where they stopped in small city plazas, and Gehl (2011) distinguished necessary, optional and social outdoor activities and held that optional and social activities increase as the quality of the environment rises. Observed behaviour served there as a practical indicator, but the environmental variables examined were mainly visual and physical, and sound was rarely treated as a planning variable that affects behaviour, even though traffic, ventilation equipment and the possibility of conversation all bear on how a space is used."
+ },
+ {
+  "id": "U0039",
+  "en": "In planning practice sound has been handled mainly within environmental noise regulation (Bild et al., 2016), which is organised around limit values by land-use zone and aims to reduce harm to health and annoyance. For that purpose the evidence is well established: transport noise exposure is quantitatively associated with annoyance (Miedema & Oudshoorn, 2001), and non-auditory effects such as sleep disturbance and cardiovascular risk are documented (Basner et al., 2014). Meeting a noise limit, however, says nothing about how the acoustic environment should be planned so that a space supports use, staying and social interaction. Sound is also hard to block by visual screening and often emerges as a problem only after layout and operation have been fixed."
+ },
+ {
+  "id": "U0041",
+  "en": "The soundscape concept addresses that limitation by treating sound as an acoustic environment perceived, experienced and interpreted in context rather than as a physical quantity to be reduced. Schafer (1994) laid the foundations of this perspective, and ISO 12913-1 defines the soundscape as the acoustic environment as perceived, experienced or understood by people in context (International Organization for Standardization, 2014). Later work treats it as shaped by spatial and physical context and by social and cultural context, and as something to be understood within a dynamic relation between people, place and sound (Hermida et al., 2019; Zhang, Ma, et al., 2025b)."
+ },
+ {
+  "id": "U0043",
+  "en": "Since the concept was established, much of the empirical research has concentrated on perception. Axelsson et al. (2010) showed that soundscape appraisal can be described by two dimensions, pleasantness and eventfulness; Aletta, Kang, and Axelsson (2016) set out the predictors of such appraisals; and Kang et al. (2016) identified the research challenges facing soundscape work in the built environment. The association between landscape elements and soundscape perception has more recently been synthesised quantitatively (Zhang, Ma, et al., 2025a). In almost all of this work the outcome variable is a rating recorded by questionnaire, such as pleasantness, appropriateness, restoration, annoyance or preference."
+ },
+ {
+  "id": "U0045",
+  "en": "Planning decisions are not taken on ratings alone. They also turn on whether people use a space, stay or pass through, and talk to one another. A sound appraised negatively does not necessarily make people leave, and an acoustic environment that is not unpleasant can still interfere with conversation, so the relation between appraisal and behaviour is to be established empirically rather than assumed. Observable behaviour is understood here as action that can be recorded externally, excluding perception and appraisal, although self-reported data are counted when they describe the behaviour itself (Section 2.2). Evidence of this kind from controlled field conditions is thin. A few field experiments have compared walking speed under birdsong and under traffic noise (Franěk et al., 2018, 2019), and a few others social interaction under natural sound and under noise in parks and residential outdoor spaces (Chen & Kang, 2023; Chen et al., 2024)."
+ },
+ {
+  "id": "U0047",
+  "en": "The literature has grown quickly, bound up with changes in how behaviour and sound are measured. Recording behaviour once required fieldworkers to observe and code on site, so samples were small and observation periods short. Behaviour can now be measured at a far larger scale from GPS trajectories, smartphone location data, crowdsourced activity records, video analysis and wearable sensors (Gao & Fang, 2025, 2026; Huang et al., 2023; Wogan & Kennedy, 2024; Zhang, Song, et al., 2025), and acoustic measurement has become easier as low-cost sensor networks, image-based estimation and mobile soundwalks have spread. Much of the new work is observational, however, so it can show that variables move together but cannot establish causation unless the acoustic environment is manipulated directly."
+ },
+ {
+  "id": "U0049",
+  "en": "The dominant framing treats sound as the exposure and behaviour as the outcome, yet a considerable body of work asks the opposite question, how human activity and occupancy shape the acoustic environment. Such studies ask whether sound pressure rises with crowd density and whether activities such as square dancing alter the acoustic environment of neighbouring dwellings (Ramón-Turner et al., 2025; Xiao & Hilton, 2019; Yang et al., 2022). This work is scattered across acoustics, tourism, public health and urban analytics and has not been synthesised with studies of the forward direction. It bears on planning, because designers and operators decide the arrangement of activities, the density of use and the hours of outdoor performances, and those decisions shape the acoustic environment that results. Treating sound only as an exposure leaves part of the planning-relevant evidence unexamined."
+ },
+ {
+  "id": "U0051",
+  "en": "The closest previous synthesis, a systematic review of urban soundscapes and physical activity by Wang et al. (2026), left movement, staying, space use and social interaction aside. Zhang, Ma, et al. (2025a) covered the preceding step, the association between landscape elements and soundscape perception. Buxton et al. (2021) synthesised the health benefits of natural sounds, with stress, affect and health indicators as outcomes rather than behaviour. Within planning, Bild et al. (2016) reviewed public-space users and the acoustic environment and proposed an activity-centred framework without collecting behavioural evidence systematically, and Zhang, Ma, et al. (2025b) set out the reciprocal relation between soundscape and context without placing observable behaviour among the outcome variables. Behavioural evidence covering the domains as a whole and both directions has still to be assembled."
+ },
+ {
+  "id": "U0053",
+  "en": "This review synthesises the evidence on the acoustic environment, the soundscape and observable behaviour in urban open space, in both directions and across movement, staying, space use, activity and social interaction, for planners and designers and for researchers working on sound and behaviour. It asks how large the association between the acoustic environment or soundscape and observable behaviour is and how it varies between domains, what share of the evidence runs in the reverse direction and where, whether newer sensing methods have replaced earlier ones or are used alongside them, and which planning actions follow from the evidence and how strongly each is supported. Bidirectionality here refers to the structure of the evidence, in which studies of both directions exist side by side, and not to a demonstrated closed causal feedback loop. Pooled estimates are reported separately from the planning actions derived from them, and a statistically significant result is not treated as certainty for a design prescription."
+ },
+ {
+  "id": "U0061",
+  "en": "The protocol was preregistered with OSF Registries before screening began (osf.io/7ew8q), and reporting follows the PRISMA 2020 statement (Page et al., 2021). The synthesis has three parts: a tally of the direction of the reported findings across all included studies, random-effects meta-analysis of the outcomes with enough comparable effects, and a rating of how strongly the evidence supports each planning lever derived from the included studies."
+ },
+ {
+  "id": "U0063",
+  "en": "The registered protocol anticipated meta-analysis of walking speed and staying, and clusters for social interaction and for sound–behaviour correlations were formed once enough comparable effects had been identified. The direction tally and the planning evidence strength rating were added to the registered synthesis plan, and some registered procedures, among them re-extraction of a subsample, subgroup analyses and a separate risk-of-bias tool for randomised studies, were not carried out. These amendments and the reasons for them are recorded in the updates made to the registration in September 2026, and those bearing on interpretation are taken up in Section 4.5."
+ },
+ {
+  "id": "U0067",
+  "en": "Eligibility was defined by setting, exposure, outcome and study type. The setting was an outdoor or semi-outdoor urban or landscape public space used by people, such as a park, street or square. The exposure was the acoustic environment, including noise, natural sounds, music and the soundscape, and the outcome was at least one form of observable behaviour, namely movement (walking speed, route), staying, space use, activity or social interaction, with self-reported behaviour included. Reverse-direction studies, in which behaviour and activity are treated as influences on the acoustic environment or the soundscape, were eligible on the same terms with behaviour as the exposure (Section 1). Study type was limited to empirical studies of people published in English-language peer-reviewed journals. Studies of animal behaviour, of indoor, in-vehicle, hospital or workplace settings, and of perception, preference, annoyance, perceived restoration or physiological responses alone were excluded. Laboratory and virtual-reality studies reproducing outdoor scenes were included, with a sensitivity analysis excluding them planned in advance, and studies reporting only behavioural intention were used only in sensitivity analyses."
+ },
+ {
+  "id": "U0071",
+  "en": "Web of Science Core Collection, Scopus and PubMed were searched on 2 August 2026, with no limit on publication period. The search strings combined with AND three concept blocks covering the acoustic environment, behaviour and urban outdoor settings, and the string used in each database is given in Supplementary Table S1. Two supplementary searches broadened coverage. The references and citing documents of the studies included, or held for sensitivity analysis, from the database search were traced in OpenAlex, and OpenAlex itself, which indexes a broader range of literature than Web of Science or Scopus (Culbert et al., 2025), was searched with a string built from the same concept blocks. Both supplementary searches were run in August 2026. The yield of each source is shown in Fig. 1."
+ },
+ {
+  "id": "U0075",
+  "en": "Screening and data extraction were performed by a single reviewer who verified AI-assisted outputs in full. After duplicates were removed, records were screened on title and abstract, and the full texts of potentially eligible records were assessed. Two rules governed title and abstract screening. Because many studies measured behavioural outcomes but reported only perceptual ones in the abstract, records that could not be judged from the title and abstract were carried forward to full-text assessment. Records from citation searching, numerous and mostly off-topic, were filtered automatically on title, and only those whose titles contained terms from at least two of the three concept blocks and were not animal acoustics studies were screened. Boundary cases recurring at full text were settled by rules applied uniformly to all the records concerned. As registered, the stability of the decisions was checked by screening a random 10% of the 1,316 screened records (132 records) again, by the same reviewer blind to the original decisions and after the analyses were complete, and agreement on carrying a record forward was expressed as Cohen's κ and the prevalence- and bias-adjusted kappa (PABAK)."
+ },
+ {
+  "id": "U0079",
+  "en": "A standardised form was used to extract country, setting, design, sample size, exposure, direction, main findings and effect statistics. Behavioural outcomes were classified into five domains, movement, staying, space use, activity and social interaction, and a study was counted in each domain it covered, so that study–domain pairs became the unit of tabulation. Direction was coded as forward, reverse or both and tallied by study and by pair. Behavioural measurement methods were classified as self-report (G1), systematic observation (G2) and sensor, GPS, video or big-data measurement (G3), and sound sources, for the evidence map, as traffic, general noise, natural sounds, music and added sound, people and crowds, aircraft and other."
+ },
+ {
+  "id": "U0081",
+  "en": "The methodological quality of each study was appraised by the same reviewer with the Mixed Methods Appraisal Tool (MMAT) 2018 (Hong et al., 2018), which applies five items to each of five study categories. Each item was judged yes, no or can't tell, categories were assigned by reading the full text, and studies meeting 4–5 items were rated high, 3 moderate and 0–2 low. As only two randomised experiments were identified, no separate risk-of-bias tool was applied and they were appraised with the MMAT items for randomised studies. Quality ratings did not determine inclusion but entered the sensitivity analyses."
+ },
+ {
+  "id": "U0085",
+  "en": "The direction of the main finding of every study–domain pair was tallied by vote counting based on the direction of effect (Campbell et al., 2020). The forward hypothesis was that an unfavourable acoustic environment reduces engagement behaviour or increases avoidance and a favourable one increases it; the reverse, that greater activity, occupancy and crowding raise sound pressure levels or eventfulness or change soundscape appraisal. Each pair was coded as supporting, opposing, no significant association, mixed or not determinable, and reverse pairs by whether the outcome was an acoustic measurement or a soundscape appraisal. The tally reflects neither the magnitude nor precision of effects."
+ },
+ {
+  "id": "U0087",
+  "en": "Meta-analysis was performed when at least three independent effects addressed the same outcome with the same type of contrast. Between-group comparisons were expressed as Hedges' *g* (Hedges, 1981), 2 × 2 frequencies and one adjusted odds ratio converted to *d* with Chinn's method (Chinn, 2000), and correlations converted to Fisher's *z* and presented as *r*. When a study contributed several effects, one was selected by a prespecified priority order, effects of equal priority combined assuming a correlation of 0.5. Where studies shared a sample at most one was included, and sample size was the number of participants rather than observations, except in two studies using video-excerpt units. Contrasts between a favourable sound and noise and contrasts between quiet and noise were pooled within a cluster, since neither subset reached three effects. In the correlation cluster reported signs were retained rather than harmonised, with a sign-recoded sensitivity analysis alongside (Section 3.4)."
+ },
+ {
+  "id": "U0089",
+  "en": "Effects were pooled with REML random-effects models and the Hartung–Knapp adjustment (Hartung & Knapp, 2001). Heterogeneity was assessed with τ² and *I*², values at or above 25%, 50% and 75% read as low, moderate and high (Higgins et al., 2003), and 95% prediction intervals came from a *t* distribution with *k* − 2 degrees of freedom (Higgins et al., 2009). Pooled estimates from fewer than five effects were read as exploratory. Robustness was examined with leave-one-out analyses and with sensitivity analyses that varied study quality, the definition of sample size and design-effect inflation, reconstructed inputs, the retrieval route and cluster membership (Section 3.4). The planned subgroup analyses were not run, no cluster holding more than seven effects, and publication bias was to be assessed only when *k* ≥ 10 (Sterne et al., 2011). One standard deviation was recovered from a reported *p* value and one variance from a published confidence interval. Analyses used Python 3.13 (NumPy 2.2, SciPy 1.17), with two-sided *p* < 0.05."
+ },
+ {
+  "id": "U0093",
+  "en": "Exposures manipulated or measured in the included studies were grouped into planning levers, actions a designer or operator can change. A high noise level is a condition; relocating ventilation equipment is a lever. Each lever received a planning evidence strength on four levels. Moderate required five or more contributing studies, at least two rated high on the MMAT, and a direction consistent across settings and sensitivity analyses; low followed when one condition failed or the direction was mixed, very low when most were rated low on the MMAT. High also required a pooled result whose confidence and prediction intervals excluded zero. This is a pragmatic judgement for planning, not a validated certainty-of-evidence framework such as GRADE."
+ },
+ {
+  "id": "U0101",
+  "en": "Database searching identified 2,073 records, 1,316 of which remained for screening after duplicates were removed; 189 reports were sought and, of the 183 studies assessed in full text, 91 were included. Citation searching of the 84 studies then included or held for sensitivity analysis identified a further 2,073 records, of which 428 were screened on title and 146 on abstract; 79 reports were sought, 74 retrieved and 18 further studies included. The supplementary index search contributed 329 screened records, 13 full-text assessments and 4 further studies. In all 113 studies were included, and with the 9 used only in sensitivity analyses 122 were analysed (Fig. 1)."
+ },
+ {
+  "id": "U0103",
+  "en": "In the stability check (Section 2.4), agreement on carrying a record forward to full-text assessment was 91.7% (κ = 0.62, 95% confidence interval 0.41 to 0.84, PABAK = 0.83). All 11 disagreements were records carried forward at the first pass and excluded at the second."
+ },
+ {
+  "id": "U0109",
+  "en": "The studies reviewed are recent and unevenly reported. Of the 113 included studies, 80 (71%) were published from 2020 onwards, the median year of publication was 2022 and the oldest study dates from 1975. Streets and parks were the commonest settings, ahead of squares and campuses (Bishop & Marshall, 2014; Lin et al., 2025), mixed methods combining observation with a survey the commonest design, and field or quasi-experiments numbered 21 studies (19%). Playback experiments in parks, squares and waterfronts are among them (Ba et al., 2025; Chen et al., 2023; Meng et al., 2018). Table 1 gives the full distribution and Supplementary Table S2 the individual studies with references. Sample size was reported unevenly, and only 64 studies gave a participant count (median 141, IQR 35–419)."
+ },
+ {
+  "id": "U0111",
+  "en": "The geography of the evidence is narrow. China accounts for 48 studies (42%), followed by the United Kingdom and Germany with 9 each, Spain with 7 and Italy with 6, while 4 studies did not report the country of data collection (Fig. 2a). Work on the reverse direction is recent: 35 of the 39 reverse-direction studies appeared in 2016 or later (Fig. 2b)."
+ },
+ {
+  "id": "U0113",
+  "en": "Methodological quality is mixed. Of the 113 studies, 25 (22%) were rated high on the MMAT, 45 (40%) moderate and 43 (38%) low (Fig. 3). Fewer than half met the items on sample representativeness, non-response bias and control for confounders, and many items could not be judged from the reports (Fig. 3b). The two randomised controlled studies reported neither the method of randomisation nor baseline comparability nor blinding of outcome assessors, and 5 studies met none of the criteria."
+ },
+ {
+  "id": "U0166",
+  "en": "Most reported findings run as hypothesised. Of the 155 pairs with a forward finding, 144 could be judged, 110 (76%) running that way against 8 the other, with 18 showing no significant association and 8 mixed. The share ran from 87% for staying and 81% for social interaction to 64% for activity. More staying where music was played (Ba et al., 2025; Chen et al., 2023; Wang & Xiao, 2024) and less interaction where noise was higher (Barrigón Morillas et al., 2024; Merlino et al., 2023; Rey Gozalo et al., 2018) are typical of the findings counted here. By MMAT rating it was 89% for studies rated high, 65% for moderate and 78% for low, so it did not fall as methodological quality rose. A study examining both directions contributed a pair to each (Section 2.6), so this tally, which includes studies outside the meta-analyses, differs from the 248 pairs in Section 3.5."
+ },
+ {
+  "id": "U0168",
+  "en": "The 8 contrary findings came from 5 studies. Three were cross-sectional observations in which running, activity intensity and nature observation were more frequent where sound pressure levels or traffic noise were higher (Huang et al., 2023; Jin et al., 2024; Joo et al., 2024); running intensity in Helsinki rose with street noise, which the reverse direction explains as well. In the other two, conversation decreased on guided night hikes (Beeco et al., 2011) and a more favourable auditory appraisal in semi-enclosed greenway plazas went with shorter interaction (Peng et al., 2026)."
+ },
+ {
+  "id": "U0170",
+  "en": "Reverse-direction findings were more uniform: of the 111 pairs with a reverse finding, 107 could be judged, 90 (84%) reporting a significant association between activity, occupancy or crowding and the acoustic environment or its appraisal, 14 none and 3 mixed."
+ },
+ {
+  "id": "U0174",
+  "en": "Four behavioural clusters met the requirements for meta-analysis, drawing on 17 studies whose contrasts and effect sizes are given in Table 2 and plotted in Fig. 4. The confidence interval of the mean effect excluded zero in two, social interaction and the sound–behaviour correlation, and the 95% prediction interval included zero in all four (Table 3)."
+ },
+ {
+  "id": "U0176",
+  "en": "Two field experiments in Czechia compared birdsong with traffic or city noise and found faster walking under noise (Franěk et al., 2018, 2019), whereas an observational study on Algerian oasis streets found the opposite sign for natural against traffic sound (Berkouk et al., 2020). Pooled, walking was faster under noise, but the interval was wide and included zero (*k* = 3, *g* = −0.47, 95% CI [−2.05, +1.11], *p* = 0.328), heterogeneity was high (*I*² = 81.3%) and the prediction interval ran from −9.12 to +8.18. All three were rated low on the MMAT, so that exclusion could not be tested, and no sensitivity analysis made the effect distinguishable from zero."
+ },
+ {
+  "id": "U0178",
+  "en": "Field experiments playing music on a United Kingdom campus and a Chinese street both recorded longer dwell times (Aletta, Lepore, et al., 2016; Ba et al., 2020), and a mixed methods study in China linked a natural sound index to staying (Fu et al., 2026). All three pointed the same way, yet the pooled estimate did not exclude zero (*k* = 3, *g* = +0.34, 95% CI [−0.09, +0.78], *p* = 0.077, *I*² = 54.4%, prediction interval −1.67 to +2.36); adding a study whose outcome was visit frequency lowered it to +0.20."
+ },
+ {
+  "id": "U0180",
+  "en": "Social interaction is the only condition contrast with a mean effect distinguishable from zero. Two field experiments in China, in a park and a residential complex's open space, compared interaction under natural sound and under noise (Chen & Kang, 2023; Chen et al., 2024), and two compared helping behaviour towards a stranger under quiet conditions and under roadworks or lawnmower noise (Mathews & Canon, 1975; Moser, 1988). All four ran in the same direction and the pooled estimate was *g* = +0.68 (95% CI [+0.20, +1.16], *p* = 0.020, *I*² = 48.6%), with a prediction interval from −0.42 to +1.78. The estimate rests on few studies: *p* exceeded 0.05 in three of the four leave-one-out analyses, falling to *g* = +0.56 (*p* = 0.059) without Chen and Kang (2023), and the interval excluded zero only when Moser (1988) was left out (*g* = +0.80, *p* = 0.041)."
+ },
+ {
+  "id": "U0182",
+  "en": "The sound–behaviour correlation cluster pools correlations from several behavioural domains and both directions, and is exploratory. Sound measures and behaviour were positively correlated (*k* = 7, *r* = +0.36, 95% CI [+0.11, +0.57], *p* = 0.013), heterogeneity was very high (*I*² = 95.7%) and the prediction interval ran from −0.36 to +0.82. Leave-one-out estimates stayed between +0.32 and +0.42, but the result turns on a sign convention: recoding the correlation between LAeq and vocal effort (Montes González et al., 2023) to its substantive direction gave *r* = +0.19 (*p* = 0.308), with an interval including zero."
+ },
+ {
+  "id": "U0184",
+  "en": "No cluster reached the threshold for examining publication bias (*k* ≥ 10), the largest having *k* = 7, so small-study effects remain possible. Because every prediction interval includes zero, no mean estimate forecasts what a new study in a new setting would find."
+ },
+ {
+  "id": "U0260",
+  "en": "A large part of this literature runs the other way, from what people do to how a place sounds. Meng and Kang (2015) measured sound levels together with pedestrian density on commercial streets in China and fitted equations relating the two. Yu and Kang (2008), surveying 10,031 users of 19 urban open spaces in Europe and China, asked instead how users judged what they heard, and found the moving activity recorded by surveyors almost unrelated to loudness ratings (*r* = −0.01). Other studies followed single activities: a temporary open-air market and street square dancing each raised measured levels (Meng et al., 2017; Xiao & Hilton, 2019)."
+ },
+ {
+  "id": "U0262",
+  "en": "Findings of this kind are not marginal: of the 248 study–domain pairs in the 113 studies, 208 could be classified as running one way or the other, 120 forward and 88 (42%) reverse, with 39 studies (35%) examining only the reverse direction. Only 24 of the 208 pairs (12%) had an acoustic outcome (Fu et al., 2023; Ramón-Turner et al., 2025; Toutouh & Alba, 2022), however, and the rest rested on appraisal (Fang et al., 2021; Lai et al., 2024; Liu et al., 2019). The balance differs by behavioural domain (Fig. 5a): forward pairs predominate for movement, whereas for space use and activity reverse pairs are as numerous as forward ones or more numerous."
+ },
+ {
+  "id": "U0268",
+  "en": "How behaviour is measured has changed without the earlier methods being displaced. Measurement using sensors, GPS, video or big data (G3) rose from 4 studies in 2010–2019 to 27 from 2020 onwards, drawing on wearable exposure sensors, Bluetooth and Wi-Fi detection, and drone or street-camera counts (Marquart et al., 2022; Ramón-Turner et al., 2025; Toutouh & Alba, 2022; Yang et al., 2022), but over the same period self-report (G1) rose from 17 to 46 studies and systematic observation (G2) from 12 to 33 (Fig. 2c). Methods from two or more generations were combined in 30 studies, up from 6 in the 2010s to 23 from 2020 onwards, so the newer techniques have been added to the older ones rather than replacing them."
+ },
+ {
+  "id": "U0270",
+  "en": "Set against the sound sources studied, the evidence covers almost every combination of behavioural domain and source (Fig. 5b). The exception is aircraft noise, for which no study addressed movement, staying or social interaction, and the 4 pairs in the two remaining domains came from only 2 studies (Guo et al., 2022; Krog et al., 2010)."
+ },
+ {
+  "id": "U0274",
+  "en": "The exposures manipulated or measured across this literature fall into ten planning levers, set out with their contributing studies, MMAT ratings and evidence strength in Table 4 (Section 2.7). None reached high planning evidence strength, because no lever had a pooled result whose confidence and prediction intervals both excluded zero. Four were rated moderate: programming music in public space (Meng et al., 2018; Steele et al., 2019; Wang & Xiao, 2024), providing or enhancing natural sounds (Cerwén et al., 2016; Sun et al., 2026), providing quieter routes for walking and cycling (Herrmann-Lunecke et al., 2021; Marquart et al., 2022; Wozniak et al., 2025), and removing, relocating or rescheduling mechanical and maintenance noise (Alishahi et al., 2021; Ba et al., 2025; Chen et al., 2023; Merlino et al., 2023). Five were rated low, among them quiet zones (Burrows et al., 2018; Gidlöf-Gunnarsson & Öhrström, 2007; Liu et al., 2019), acoustic zoning (Lai et al., 2024; Meng et al., 2017; Ramón-Turner et al., 2025) and the programming of sound-generating activities (Lin et al., 2024; Meng & Kang, 2016; Xiao & Hilton, 2019), where contributing studies differ in direction or the implication is context-dependent. The remaining lever, treating natural sound as a modifier of pedestrian pace, was rated very low because four of its five contributing studies were rated low on the MMAT."
+ },
+ {
+  "id": "U0305",
+  "en": "Across the 113 studies reviewed, the direction of the findings is more consistent than their magnitude. Among the forward-direction pairs whose direction could be determined, 76% ran in the hypothesised direction (Section 3.3), but a tally of signs says nothing about the size or precision of those effects. Where enough comparable statistics allowed pooling, only one of the three clusters contrasting acoustic conditions had a mean estimate whose confidence interval excluded zero, and all four prediction intervals included zero (Section 3.4)."
+ },
+ {
+  "id": "U0307",
+  "en": "The clearest quantitative signal concerns social interaction. Field experiments in Chinese parks and residential complexes recorded more group and paired interaction under natural sound than under traffic or construction noise (Chen & Kang, 2023; Chen et al., 2024), and two older street experiments found fewer passers-by helping a stranger when the ambient level was raised (Mathews & Canon, 1975; Moser, 1988); pooled, *g* = +0.68 (95% CI [+0.20, +1.16]). The estimate cannot be attributed to natural sound or to the removal of competing noise alone, since the two are confounded in the natural-sound comparisons and no included study set natural sound against a similar quiet condition. A post hoc descriptive comparison by exposure type, not a subgroup analysis, gave almost identical simple means (natural sound +0.76, mechanical noise +0.75), and omitting the roadworks study raised the estimate (from +0.68 to +0.80). Quieter conditions and conditions containing natural sound were associated with greater social interaction, although the independent contributions of natural sound and competing-noise removal could not be separated."
+ },
+ {
+  "id": "U0309",
+  "en": "The decline in helping under noise is consistent with the environmental-overload account, in which attention to other people falls as sensory load rises, although no included study tested that mechanism. The two helping experiments were carried out 13 years apart with unrelated noise sources, although both used strong noise. Buxton et al. (2021) synthesised the health benefits of natural sounds; their behavioural counterpart appears only for social interaction, and is not separated there from the removal of noise."
+ },
+ {
+  "id": "U0311",
+  "en": "The walking-speed evidence is weaker than its label suggests. Wang et al. (2026), limited to physical activity, concluded that street-scale studies mainly report traffic soundscapes inhibiting walking and cycling, but across the wider set of domains reviewed here that pattern was not consistent, and the evidence for quieter sides and quiet zones was mixed (Table 4). The pooled estimate had a confidence interval including zero, and most contributing effects came from headphone-delivered audio, which differs from environmental exposure in masking, individual control and attention. A further headphone study manipulated the timing of participants' own footstep sounds (Schrapel et al., 2022). The evidence is concentrated in one line of research, since two of the three pooled effects came from the same Czech team (Franěk et al., 2018, 2019), as did two further walking studies rated high on the MMAT (Franěk & Režný, 2021; Franěk et al., 2014). The meta-analytic *k* should not be interpreted as repeated independent confirmation that environmental noise causes faster walking."
+ },
+ {
+  "id": "U0313",
+  "en": "Staying lies between the two. All three contributing effects ran in the same direction, from field experiments playing music (Aletta, Lepore, et al., 2016; Ba et al., 2020) and a mixed-methods study of a natural sound index (Fu et al., 2026), yet the pooled interval included zero. The sound–behaviour correlation is an associative evidence base and does not indicate an intervention effect. Its significance depends on the sign convention, and heterogeneity is extreme (*I*² = 95.7%) because both pathways, acoustic and perceptual indicators and several outcomes sit in one pool. Zhang, Ma, et al. (2025a) reported vegetation and crowds as the strongest correlates of pleasantness, and the assumption that improvement at that stage carries forward into behaviour is only partly supported here."
+ },
+ {
+  "id": "U0317",
+  "en": "The conceptual framework in Fig. 6 is defined as a reciprocal evidence framework rather than as proof of a closed causal feedback loop. The forward pathway runs from the acoustic environment through soundscape appraisal to behaviour, the reverse pathway from activity and occupancy through sound production back to the acoustic environment. Most reverse-direction studies, however, related activity and occupancy to soundscape appraisal rather than to acoustic measurements (Section 3.5), and that link is dashed. Setting type, visual–acoustic congruence and cultural context may moderate both pathways (Aletta, Kang, & Axelsson, 2016; Hermida et al., 2019; Kang et al., 2016; Zhang, Ma, et al., 2025b)."
+ },
+ {
+  "id": "U0319",
+  "en": "Behavioural outcomes were arranged along an engagement gradient from avoidance through passing, staying and interacting to appropriating. The gradient is a synthesis device and is not a validated ordinal behavioural scale. The quantitative evidence is unevenly distributed along it, with far less at either end, and although much of the literature runs in the reverse direction, research is still organised around the forward pathway. The framework is more useful for exposing gaps than for diagramming relationships."
+ },
+ {
+  "id": "U0325",
+  "en": "The practical reading of Table 4 is best organised by defensibility rather than by effect size, since planning evidence strength is a pragmatic judgement and not a validated certainty-of-evidence framework such as GRADE (Section 2.7). The first action to consider is the control of mechanical and maintenance noise in spaces intended for social interaction (Alishahi et al., 2021; Chen et al., 2023; Merlino et al., 2023), often through operating and maintenance schedules. In one street experiment, raising the ambient level from about 50 to 87 dB(C) cut the number who picked up a dropped object from 20 of 40 to 5 (Mathews & Canon, 1975). Noise of that strength is far from conditions usually found in such spaces. The evidence remains limited, but the intervention logic is concrete and testable."
+ },
+ {
+  "id": "U0327",
+  "en": "Added sound is better treated as a potential tool for staying and engagement than as a guaranteed mechanism for increasing visitor numbers. A user-operated audio installation in a park increased lingering and interaction without displacing existing users (Steele et al., 2019). Music may increase dwell time and approach to the sound source, yet the only study rated high on the MMAT that tested visitor numbers (Aletta, Lepore, et al., 2016) found no effect on the number stopping. Justifying a sound programme by visitor-number targets goes beyond what the evidence supports."
+ },
+ {
+  "id": "U0329",
+  "en": "Speech-interference considerations are worth applying when siting spaces intended for conversation (Barrigón Morillas et al., 2024; Merlino et al., 2023), where whether conversation is possible matters more than whether annoyance falls below a regulatory limit. One study reported that a 1 dB increase in equivalent sound level was associated with about 0.25 points more self-reported vocal effort on a 0–10 scale (Montes González et al., 2023). Evidence of this kind can inform comparative site screening but does not justify a single prescriptive threshold."
+ },
+ {
+  "id": "U0331",
+  "en": "Walking speed is difficult to use as a general design performance indicator, and headphone-based auditory-motor findings should not be transferred directly to public-space acoustic interventions. Evidence that natural sound improves perceptual or psychological outcomes (Buxton et al., 2021) does not demonstrate increased use of space. The evidence was also mixed on reducing noise as a universal route to physical activity (Burrows et al., 2018; Gidlöf-Gunnarsson & Öhrström, 2007), since running intensity was higher on noisier street segments in Helsinki (Huang et al., 2023). Places with much activity are often acoustically busy, so reverse causation and contextual confounding need to be considered. Each lever is therefore best entered into practice as a monitored design hypothesis rather than as a universal design standard."
+ },
+ {
+  "id": "U0335",
+  "en": "The field measures sound more consistently than behaviour. The MMAT items on sample representativeness, non-response bias and control for confounders were met infrequently, and many studies were rated can't tell because the necessary information was not reported (Section 3.2); even the two randomised controlled studies were rated low because they did not describe the randomisation procedure, baseline equivalence or blinding. Such omissions can be remedied without new equipment, so clearer reporting of sample selection, response rates and the unit of analysis could by itself widen the basis for quality appraisal and quantitative synthesis. Measurement generations appear cumulative rather than substitutive. Sensing methods grew fastest while self-report and systematic observation continued to be used, and 30 studies combined methods from two or more generations (Levenhagen et al., 2021; Lin et al., 2024), which supports triangulation but leaves some heterogeneity unexplained when the same construct is measured in different ways."
+ },
+ {
+  "id": "U0339",
+  "en": "The evidence base is narrow in place and recent in time: 42% of the included studies came from China and 71% appeared from 2020 onwards, and eligibility limited to English-language journal articles makes that Chinese work only its English-language subset. Soundscape appraisal has been reported to differ between countries (Deng et al., 2020; Nguyen et al., 2026) and with translation procedures for perceptual attributes (Papadakis et al., 2022), so the pooled estimates may not be universal. Design narrows it further: most of the literature is observational and the pooled clusters rest on few experiments."
+ },
+ {
+  "id": "U0341",
+  "en": "The review's conduct cuts both ways. Of 281 reports sought, 11 were not assessed, and title-based automatic selection of citation-searching results, reported to be less sensitive than screening with abstracts (Teo et al., 2023), may have missed eligible studies whose titles lack behavioural words. Eligibility, by contrast, was asymmetric: forward-direction studies were excluded when their only outcome was a perceptual rating, while reverse-direction studies with a soundscape outcome were kept, which may have raised the reverse-direction share (Section 3.5). All screening, extraction and planning evidence strength decisions were one reviewer's (Section 2.4), so the agreement in Section 3.1 shows only their stability over time, not agreement between reviewers. One study by the author was included, and the registered re-extraction was not carried out."
+ },
+ {
+  "id": "U0343",
+  "en": "The synthesis carries the strongest cautions. Vote counting of reported directions ignores magnitude and precision and overstates the hypothesised-direction share when significant results are reported more often. Independence is imperfect too: three sets appeared to share samples, three analyses of one survey (Yu & Kang, 2008, 2009, 2010), two of the same pedestrian data (Barrigón Morillas et al., 2024; Montes González et al., 2023) and two of equal size, at most one from each pooled. Some clusters also combined different constructs, most clearly the sound–behaviour correlation, which pooled both pathways with acoustic and perceptual measures and held no study rated high on the MMAT; all walking-speed studies were rated low, ruling out a quality-based sensitivity analysis. Precision may be overstated where a staying effect came from an adjusted odds ratio and two social interaction studies counted video excerpts, not participants, and no cluster reached the prespecified *k* ≥ 10, so publication bias could not be assessed."
+ },
+ {
+  "id": "U0347",
+  "en": "Well-reported field experiments on walking are needed most, because the current estimate rests on studies rated low on the MMAT and largely on headphone-delivered audio. What is needed is the manipulation of real environmental sound, random allocation, transparent reporting of baseline equivalence and of procedures, and replication across several routes or settings, none of which requires specialised equipment."
+ },
+ {
+  "id": "U0349",
+  "en": "Behaviour under aircraft noise is almost unstudied. Aircraft noise has been synthesised separately for annoyance (Guski et al., 2017) and for sleep (Basner & McGuire, 2018), yet only two included studies measured behaviour in outdoor spaces near airports (Section 3.6). Research around airports needs to measure the use of outdoor space, route choice, staying and social activity alongside annoyance and health outcomes. Transferable models of the reverse direction are also needed, since the few equations that predict sound pressure from the density of people (Meng & Kang, 2015; Ramón-Turner et al., 2025; Yang et al., 2022; Zhao et al., 2018) have coefficients that cannot be exchanged between settings."
+ },
+ {
+  "id": "U0353",
+  "en": "Across 113 studies the evidence on sound and observable behaviour in urban open space was structured in both directions, but its strength varied sharply between behavioural domains. Social interaction is the one outcome whose pooled estimate from contrasting acoustic conditions was distinguishable from zero (*g* = +0.68), and even that estimate turned on individual studies and did not separate natural sound from the removal of competing noise. Walking speed remains unresolved, resting on few heterogeneous studies, all rated low on the MMAT and mostly using headphones. All four prediction intervals included zero, so a new site cannot be expected to reproduce these values."
+ },
+ {
+  "id": "U0355",
+  "en": "Of the study–domain pairs classified by direction, 42% ran from activity and occupancy to the acoustic environment or the soundscape, placing the programming of activities and operating hours inside the acoustic problem. The actions planners can currently defend are narrow. They amount to controlling mechanical and maintenance noise where social interaction is intended, treating added sound as a support for staying rather than for visitor numbers, and considering speech interference when siting spaces meant for conversation, each with monitoring rather than as a standard. For research, the most pressing need is field experiments that manipulate real environmental sound, report sampling clearly and measure the acoustic consequences of the activity that follows."
+ },
+ {
+  "id": "U0381",
+  "en": "Extracted data, the reports excluded at full text with reasons, quality appraisal results, meta-analysis inputs, analysis code and protocol deviation records will be deposited in an OSF project (osf.io/kpy2t) and made public with a DOI on acceptance. The preregistration is at osf.io/7ew8q. Full texts of included studies are not redistributed (publisher copyright)."
+ }
+]

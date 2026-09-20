@@ -3,7 +3,7 @@ param([string]$src, [string]$dst)
 # (the blank line the builder puts before a heading, when the heading starts a new page).
 # The user did this by hand in the first submission copy (2026-09-20). ASCII only: Windows PowerShell 5.1 reads
 # script files without BOM as ANSI.
-Copy-Item -LiteralPath $src -Destination $dst -Force
+if ($src -ne $dst) { Copy-Item -LiteralPath $src -Destination $dst -Force }
 $w = New-Object -ComObject Word.Application; $w.Visible = $false
 try {
   $d = $w.Documents.Open($dst, $false, $false)
@@ -35,6 +35,11 @@ try {
       if ($p.OutlineLevel -ge 1 -and $p.OutlineLevel -le 3 -and $p.Range.Text.Trim().Length -gt 0 -and -not $p.Format.PageBreakBefore) {
         $y = $p.Range.Information(6)
         if ($y -gt 670) {
+          # If a parent heading sits directly above (e.g. "2. Methods" above "2.1 ..."), move the parent so it is not left alone at the page foot.
+          $j = $i - 1
+          while ($j -ge 2 -and $d.Paragraphs.Item($j).Range.Text.Trim().Length -eq 0) { $j-- }
+          $q = $d.Paragraphs.Item($j)
+          if ($q.OutlineLevel -ge 1 -and $q.OutlineLevel -le 3 -and $q.Range.Information(3) -eq $p.Range.Information(3) -and -not $q.Format.PageBreakBefore) { $p = $q }
           $t = $p.Range.Text.Trim()
           "  heading moved to a new page (was y=$y): " + $t.Substring(0, [math]::Min(50, $t.Length))
           $p.Format.PageBreakBefore = $true; $moved = $true; break

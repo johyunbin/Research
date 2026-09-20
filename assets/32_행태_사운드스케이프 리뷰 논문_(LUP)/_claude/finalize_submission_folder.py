@@ -2,7 +2,7 @@
 """
 Paper32 — 투고 폴더 마무리 (2026-09-20)
 
-① Title Page 의 Ethics · Data availability 문장을 영문 정본(Manuscript_EN.md 선언부)과 같게 맞춘다 — 서식은 그대로, 글자만.
+① Title Page 의 선언 문장 전부(CRediT · 이해상충 · Funding · Ethics · Data availability · AI 선언)를 영문 정본(Manuscript_EN.md 선언부)과 같게 맞춘다 — 서식은 그대로, 글자만.
 ② 심사자에게 가는 파일의 문서 속성에서 작성자·마지막 수정자를 지운다(이중 익명 심사):
    01_Highlights · 03_Abstract · 04_Manuscript_without author details · 05_Supplementary_material.
    커버레터와 Title Page 는 저자 정보를 담는 파일이라 그대로 둔다.
@@ -26,7 +26,8 @@ tp = os.path.join(SUB, "02_Title Page.docx")
 d = Document(tp)
 ps = d.paragraphs
 dirty = False
-for head in ("Ethics", "Data availability"):
+heads = [l.strip()[2:-2] for l in md[md.index("## Declarations"):md.index("## References")] if l.strip().startswith("**") and l.strip().endswith("**")]
+for head in heads:                                   # 선언부의 모든 절(CRediT · 이해상충 · Funding · Ethics · Data availability · AI 선언)
     k = md.index(f"**{head}**")
     want = next(l for l in md[k + 1:] if l.strip()).strip()
     i = next(n for n, p in enumerate(ps) if p.text.strip() == head)

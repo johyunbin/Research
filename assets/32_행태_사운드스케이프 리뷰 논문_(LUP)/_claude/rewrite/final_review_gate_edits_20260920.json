@@ -1,0 +1,14 @@
+[
+ {"id": "U0341", "type": "gate", "severity": "B", "reason": "마감 게이트 ①: 'Two features' 뒤에 네 항목이 이어진다(영문에만 생긴 문제)",
+  "en_old": "Two features of how the review was conducted work in opposite directions.",
+  "en_new": "The way the review was conducted affects the results in opposite directions."},
+ {"id": "U0325", "type": "gate", "severity": "B", "reason": "마감 게이트 ②: 영문은 '훨씬 높다'인데 한글은 '거리가 멀다'로 방향이 없다",
+  "ko_old": "이러한 공간의 통상적인 조건과 거리가 멀다.", "ko_new": "이러한 공간의 통상적인 수준보다 훨씬 높다.",
+  "en_old": "Noise of that strength is far above the levels usually found in such spaces.",
+  "en_new": "Noise of that strength is far above the levels usually found in such spaces. "},
+ {"id": "U0168", "type": "gate", "severity": "B", "reason": "마감 게이트 ③: 영문은 가능성(could equally explain), 한글은 단정",
+  "ko_old": "이는 역방향으로도 설명된다.", "ko_new": "이는 역방향으로도 설명될 수 있다.",
+  "en_old": "a pattern the reverse direction could equally explain.", "en_new": "a pattern the reverse direction could equally explain. "},
+ {"id": "U0063", "type": "gate", "severity": "B", "reason": "마감 게이트 ④: 한글은 '구성했다'인데 영문이 'added'로 바뀌어 함의가 달라졌다",
+  "en_old": "sound–behaviour correlations were added once", "en_new": "sound–behaviour correlations were formed once"}
+]

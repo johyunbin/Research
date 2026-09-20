@@ -112,6 +112,8 @@ def main():
             ctx = body[max(0, m.start() - 40):m.end() + 40].replace("\n", " ")
             if b in ("—", " – ") and ctx.strip().startswith("|"):
                 continue
+            if b == " – " and "Writing – " in ctx:          # CRediT 의 공식 역할명(Writing – original draft / review & editing)
+                continue
             line = body[:m.start()].count("\n") + 1
             if body.split("\n")[line - 1].lstrip().startswith("|"):
                 continue                                         # 표 셀의 자리표시는 정본과 동일

@@ -64,9 +64,10 @@ for n, e in enumerate(json.load(open(src, encoding="utf-8")), 1):
     if uid not in units:
         skipped.append((key, uid, "단위 없음")); continue
     k, x = ko_cur[uid], en_by[uid]["en"]
-    if k.count(e["ko_old"]) != 1 or x.count(e["en_old"]) != 1:
-        skipped.append((key, uid, f"old 불일치(ko {k.count(e['ko_old'])}·en {x.count(e['en_old'])})")); continue
-    k2, x2 = k.replace(e["ko_old"], e["ko_new"]), x.replace(e["en_old"], e["en_new"])
+    ko_old, ko_new = e.get("ko_old", ""), e.get("ko_new", "")          # ko_old 가 없으면 영문만 고친다(문법·문체 수정)
+    if (ko_old and k.count(ko_old) != 1) or x.count(e["en_old"]) != 1:
+        skipped.append((key, uid, f"old 불일치(ko {k.count(ko_old) if ko_old else '-'}·en {x.count(e['en_old'])})")); continue
+    k2, x2 = (k.replace(ko_old, ko_new) if ko_old else k), x.replace(e["en_old"], e["en_new"])
     k2, x2 = re.sub(r"  +", " ", k2).strip(), re.sub(r"  +", " ", x2).strip()
     if "—" in x2 or HANGUL.search(x2) or not same(k2, x2):
         skipped.append((key, uid, "수정 뒤 한·영 숫자·인용 불일치 또는 금지 문자")); continue

@@ -39,7 +39,7 @@ if "--out" in sys.argv:
     _ARGS = [a for a in _ARGS if a != OUT_PATH]
 SRC = os.path.join(ROOT, "01_논문작업", _ARGS[0] if _ARGS else "Manuscript_KO.md")
 FIGDIR = os.path.join(BASE, "figures")
-TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver3.docx")
+TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver4.docx")
 #   ver1(2026-09-17 서론 점검본): 본문 양쪽 정렬 · 절/소절 제목 앞 빈 줄
 #   ver2(2026-09-17 사용자 ver6 편집본): 3선 표 · 가로 쪽(Table 2·4·B1) · 그림 1·8 재작도 · 서론 앞 쪽 나눔 없음
 #   ver3(2026-09-17 사용자 ver7 최종 수정본, "내가 최종 수정한 버전을 가지고 향후 작업"): 교신저자 블록 복원
@@ -50,6 +50,7 @@ TEMPLATE = os.path.join(BASE, "templates", "Manuscript_KO_format_20260920_ver3.d
 #        Table 2 는 11 pt 로 복귀 + 자간 −0.4 pt(한 쪽 유지), Table 3 은 자간 −0.4 pt + 새 열 폭
 #   20260920_ver3(update_template_20260920_ver3.py): 사용자가 KO ver6 에서 그림·표 캡션을 12 pt 로 키움
 #        (Table 2 캡션과 모든 표 주석은 11 pt) — 캡션·주석 서식은 서식본의 그 표 것을 따른다(cap_fmt·note_fmt)
+#   20260920_ver4(update_template_20260920_ver4.py): 사용자가 KO ver13 에서 초록 본문의 줄 간격 지정(420)을 없앰
 USER_FIGDIR = os.path.join(FIGDIR, "user")     # 사용자가 다시 그린 그림(원본 = 01_논문작업/Figure.pptx)
 # 열 폭을 서식본 값 대신 내용으로 다시 나누는 표 — 사용자 위임(2026-09-17 "table 3과 4 는 글이 길어서
 # 폭을 조절하는데 한계"): 행 이름·MMAT 열을 줄이면서 폭도 새로 나눈다. 나머지 표는 사용자 폭 그대로.

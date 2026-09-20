@@ -122,7 +122,7 @@ def main():
     rev_pct = round(dirn["reverse"] / (dirn["forward"] + dirn["reverse"]) * 100)
     must = {f"코퍼스 {facts['최종 포함 96']}": rf"\b{facts['최종 포함 96']}\b",
             f"DB 갈래 {n_db}": rf"\b{n_db}\b", f"인용추적 {n_ct}": rf"\b{n_ct}\b",
-            f"보조검색 {n_oas}": rf"보조 색인 (?:경로|검색)에서는[^\n]*{n_oas}편을 포함했다",
+            f"보조검색 {n_oas}": rf"(?:보조 색인 (?:경로|검색)|OpenAlex 보조 검색)에서는[^\n]*{n_oas}편을 포함했다",
             f"현장·자연실험 비율 {round(fe / len(inc) * 100)}%": rf"(?<!\d){round(fe / len(inc) * 100)}%",
             # (2026-09-19 분량 절감: 3.1 의 '인용 추적 기여율 20%' 문장을 뺐다 — 필수 항목에서 제외)
             f"역방향 비율 {rev_pct}%": rf"(?<!\d){rev_pct}%"}
