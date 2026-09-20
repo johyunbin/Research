@@ -31,6 +31,8 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
 _ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 ANONYMOUS = "--anonymous" in sys.argv       # 투고용 익명 원고: 서론부터 참고문헌까지(표지·초록·선언부는 별도 파일로 낸다)
+# 이중 익명 심사: 등록·자료 저장소 주소는 저자를 드러내므로 익명 원고에서는 가린다(사용자 결정 2026-09-20). 정본·저자 판에는 그대로 둔다.
+BLIND = [(re.compile(r"osf\.io/[A-Za-z0-9]+"), "registration link blinded for review")]
 OUT_PATH = None
 if "--out" in sys.argv:
     OUT_PATH = sys.argv[sys.argv.index("--out") + 1]
@@ -58,6 +60,9 @@ REFLOW_TABLES = set()
 # 그림별 삽입 폭(in) — ★ 삽입 폭 = 작화 폭(viz_theme.W_FULL = 6.05 in), 축소 없이 1:1.
 #   그림을 크게 그려 놓고 줄여 넣으면 글자가 4~6 pt 로 떨어진다(구판 실측).
 FIG_W = {}
+# 사용자가 빌드본에서 직접 줄인 그림 폭(EMU) — 서식본의 값보다 앞선다.
+#   2026-09-20 투고용 04 원고: Fig. 5(방향 집계·증거 지도) 153.7 → 137.3 mm
+USER_FIG_W = {"Fig4_DirectionMap": 4944140}
 _FIG_DEFAULT_W = 6.05
 
 # 그림 캡션 — ★숫자는 figures/fig_data.json 에서 읽는다(캡션도 하드코딩하지 않는다).
@@ -407,7 +412,8 @@ def figure(doc, F, name, num):
         return False
     pic = doc.add_paragraph()
     _set_ppr(pic, F.pPr["fig_pic"])
-    width = Emu(F.fig_w[name]) if name in F.fig_w else Inches(FIG_W.get(name, _FIG_DEFAULT_W))
+    width = (Emu(USER_FIG_W[name]) if name in USER_FIG_W else
+             Emu(F.fig_w[name]) if name in F.fig_w else Inches(FIG_W.get(name, _FIG_DEFAULT_W)))
     pic.add_run().add_picture(png, width=width)
     cap = emit(doc, F, "fig_cap")
     add_run(cap, f"Fig. {num}. ", F.rPr["fig_cap"], bold=True)
@@ -830,6 +836,9 @@ def main():
                     r"^\s*(#{1,6}\s|\||>|---|<<|<!--)", lines[i]):
                 buf.append(lines[i].strip()); i += 1
         txt = " ".join(buf)
+        if ANONYMOUS:
+            for pat, sub in BLIND:
+                txt = pat.sub(sub, txt)
 
         if mode == "skip" or (ANONYMOUS and mode == "front"):
             continue

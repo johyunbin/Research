@@ -11,8 +11,8 @@
 | 3. Results (tables) | 1,062 |
 | 4. Discussion | 1,906 |
 | 5. Conclusions | 214 |
-| Declarations | 208 |
+| Declarations | 205 |
 | References | 3,475 |
-| **Total (all text incl. tables, references, appendices)** | **11,789** |
+| **Total (all text incl. tables, references, appendices)** | **11,786** |
 
 LUP review article limit: 6,000–10,000 words including references and tables; abstract ≤ 250 words.

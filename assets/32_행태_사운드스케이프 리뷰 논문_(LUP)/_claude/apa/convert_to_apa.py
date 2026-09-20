@@ -278,7 +278,18 @@ for uid, old, new in POST_KO:
 ref_lines = [("\\*" if r["included"] else "") + r["apa"] for r in ordered]
 rest = tail.split("\n---", 1)
 new_tail = "\n\n" + NOTE + "\n\n" + "\n\n".join(ref_lines) + "\n" + ("\n---" + rest[1] if len(rest) > 1 else "")
-open(KO_DST, "w", encoding="utf-8", newline="").write("\n".join(lines) + "## References" + new_tail)
+# 변환 뒤에 정본에 직접 넣은 수정도 여기 적어 둔다 — --force 로 다시 변환해도 같은 정본이 나오게
+POST_TEXT = [  # 2026-09-20 사용자 승인: Ethics 문장을 체계적 문헌고찰에 맞는 문구로(이전 문구는 2차 자료 분석용)
+    ("This study analysed only publicly available, aggregated and de-identified data and did not involve human participants directly; "
+     "institutional review board approval was therefore not required.",
+     "This systematic review analysed only published studies and did not involve human participants or personal data; "
+     "ethical approval was therefore not required."),
+]
+_ko_out = "\n".join(lines) + "## References" + new_tail
+for _old, _new in POST_TEXT:
+    assert _ko_out.count(_old) == 1, _old[:40]
+    _ko_out = _ko_out.replace(_old, _new)
+open(KO_DST, "w", encoding="utf-8", newline="").write(_ko_out)
 
 en = json.load(open(EN_SRC, encoding="utf-8"))
 for u in en:

@@ -374,7 +374,7 @@ This research received no specific grant from any funding agency in the public, 
 
 **Ethics**
 
-This study analysed only publicly available, aggregated and de-identified data and did not involve human participants directly; institutional review board approval was therefore not required.
+This systematic review analysed only published studies and did not involve human participants or personal data; ethical approval was therefore not required.
 
 **Data availability**
 
