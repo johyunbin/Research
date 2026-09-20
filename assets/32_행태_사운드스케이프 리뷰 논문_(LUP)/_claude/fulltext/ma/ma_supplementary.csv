@@ -1,5 +1,0 @@
-﻿analysis,cluster,k,est,lo,hi,pi_lo,pi_hi,I2
-prediction_interval,MA1 walking speed,3,-0.4709,-2.051,1.1092,-9.1192,8.1774,81.3
-prediction_interval,MA2 staying,3,0.3435,-0.091,0.778,-1.6693,2.3562,54.4
-prediction_interval,MA3 social interaction,4,0.6793,0.2008,1.1578,-0.4179,1.7765,48.6
-prediction_interval,MA4 sound–behaviour correlation,7,0.3826,0.1134,0.6518,-0.3811,1.1463,95.7
