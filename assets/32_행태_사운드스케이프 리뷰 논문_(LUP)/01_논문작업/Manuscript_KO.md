@@ -390,51 +390,49 @@ During the preparation of this work the author used an AI-assisted tool (Claude,
 
 ## References
 
-References marked with an asterisk indicate studies included in the review. The full list of included studies is given in Supplementary Table S2.
-
 Aletta, F., Kang, J., & Axelsson, Ö. (2016). Soundscape descriptors and a conceptual framework for developing predictive soundscape models. *Landscape and Urban Planning*, *149*, 65–74. https://doi.org/10.1016/j.landurbplan.2016.02.001
 
-\*Aletta, F., Lepore, F., Kostara-Konstantinou, E., Kang, J., & Astolfi, A. (2016). An experimental study on the influence of soundscapes on people’s behaviour in an open public space. *Applied Sciences*, *6*(10), Article 276. https://doi.org/10.3390/app6100276
+Aletta, F., Lepore, F., Kostara-Konstantinou, E., Kang, J., & Astolfi, A. (2016). An experimental study on the influence of soundscapes on people’s behaviour in an open public space. *Applied Sciences*, *6*(10), Article 276. https://doi.org/10.3390/app6100276
 
-\*Alishahi, R., Sadeghi, A. R., & Sholeh, M. (2021). Soundscape assessment in historical urban spaces using sound walk method and Kano model. *International Journal of Human Capital in Urban Management*, *6*(1), 11–28. https://doi.org/10.22034/ijhcum.2021.01.02
+Alishahi, R., Sadeghi, A. R., & Sholeh, M. (2021). Soundscape assessment in historical urban spaces using sound walk method and Kano model. *International Journal of Human Capital in Urban Management*, *6*(1), 11–28. https://doi.org/10.22034/ijhcum.2021.01.02
 
 Axelsson, Ö., Nilsson, M. E., & Berglund, B. (2010). A principal components model of soundscape perception. *The Journal of the Acoustical Society of America*, *128*(5), 2836–2846. https://doi.org/10.1121/1.3493436
 
-\*Ba, M., Kang, J., & Li, Z. (2020). The effects of sounds and food odour on crowd behaviours in urban public open spaces. *Building and Environment*, *182*, Article 107104. https://doi.org/10.1016/j.buildenv.2020.107104
+Ba, M., Kang, J., & Li, Z. (2020). The effects of sounds and food odour on crowd behaviours in urban public open spaces. *Building and Environment*, *182*, Article 107104. https://doi.org/10.1016/j.buildenv.2020.107104
 
-\*Ba, M., Li, Z., & Kang, J. (2025). The effects of the interaction between sewage odour and sounds on crowd behaviours in urban waterfront park. *Applied Acoustics*, *229*, Article 110378. https://doi.org/10.1016/j.apacoust.2024.110378
+Ba, M., Li, Z., & Kang, J. (2025). The effects of the interaction between sewage odour and sounds on crowd behaviours in urban waterfront park. *Applied Acoustics*, *229*, Article 110378. https://doi.org/10.1016/j.apacoust.2024.110378
 
-\*Bao, Y., Gao, M., Zhao, C., & Zhou, X. (2023). White spaces unveiled: Investigating the restorative potential of environmentally perceived characteristics in urban parks during winter. *Forests*, *14*(12), Article 2329. https://doi.org/10.3390/f14122329
+Bao, Y., Gao, M., Zhao, C., & Zhou, X. (2023). White spaces unveiled: Investigating the restorative potential of environmentally perceived characteristics in urban parks during winter. *Forests*, *14*(12), Article 2329. https://doi.org/10.3390/f14122329
 
-\*Barrigón Morillas, J. M., Montes González, D., Vílchez-Gómez, R., & Rey-Gozalo, G. (2024). Estimation of the occurrence and significance of noise effects on pedestrians using acoustic variables related to sound energy in urban environments. *Applied Sciences*, *14*(23), Article 11212. https://doi.org/10.3390/app142311212
+Barrigón Morillas, J. M., Montes González, D., Vílchez-Gómez, R., & Rey-Gozalo, G. (2024). Estimation of the occurrence and significance of noise effects on pedestrians using acoustic variables related to sound energy in urban environments. *Applied Sciences*, *14*(23), Article 11212. https://doi.org/10.3390/app142311212
 
 Basner, M., Babisch, W., Davis, A., Brink, M., Clark, C., Janssen, S., & Stansfeld, S. (2014). Auditory and non-auditory effects of noise on health. *The Lancet*, *383*(9925), 1325–1332. https://doi.org/10.1016/s0140-6736(13)61613-x
 
 Basner, M., & McGuire, S. (2018). WHO Environmental Noise Guidelines for the European Region: A systematic review on environmental noise and effects on sleep. *International Journal of Environmental Research and Public Health*, *15*(3), Article 519. https://doi.org/10.3390/ijerph15030519
 
-\*Beeco, J. A., Hallo, J. C., Baldwin, E. D., & McGuire, F. A. (2011). An examination of the guided night hiking experience in parks and protected areas. *Journal of Park and Recreation Administration*, *29*(4), 72–88.
+Beeco, J. A., Hallo, J. C., Baldwin, E. D., & McGuire, F. A. (2011). An examination of the guided night hiking experience in parks and protected areas. *Journal of Park and Recreation Administration*, *29*(4), 72–88.
 
-\*Berkouk, D., Bouzir, T. A. K., Maffei, L., & Masullo, M. (2020). Examining the associations between oases soundscape components and walking speed: Correlation or causation? *Sustainability*, *12*(11), Article 4619. https://doi.org/10.3390/su12114619
+Berkouk, D., Bouzir, T. A. K., Maffei, L., & Masullo, M. (2020). Examining the associations between oases soundscape components and walking speed: Correlation or causation? *Sustainability*, *12*(11), Article 4619. https://doi.org/10.3390/su12114619
 
 Bild, E., Coler, M., Pfeffer, K., & Bertolini, L. (2016). Considering sound in planning and designing public spaces. *Journal of Planning Literature*, *31*(4), 419–434. https://doi.org/10.1177/0885412216662001
 
-\*Bishop, K., & Marshall, N. (2014). Towards an evidence-based model for assessing urban squares as social places. *The International Journal of Interdisciplinary Social and Community Studies*, *9*(1), 33–44. https://doi.org/10.18848/2324-7576/cgp/v09i01/53520
+Bishop, K., & Marshall, N. (2014). Towards an evidence-based model for assessing urban squares as social places. *The International Journal of Interdisciplinary Social and Community Studies*, *9*(1), 33–44. https://doi.org/10.18848/2324-7576/cgp/v09i01/53520
 
-\*Burrows, E., O’Mahony, M., & Geraghty, D. (2018). How urban parks offer opportunities for physical activity in Dublin, Ireland. *International Journal of Environmental Research and Public Health*, *15*(4), Article 815. https://doi.org/10.3390/ijerph15040815
+Burrows, E., O’Mahony, M., & Geraghty, D. (2018). How urban parks offer opportunities for physical activity in Dublin, Ireland. *International Journal of Environmental Research and Public Health*, *15*(4), Article 815. https://doi.org/10.3390/ijerph15040815
 
 Buxton, R. T., Pearson, A. L., Allou, C., Fristrup, K., & Wittemyer, G. (2021). A synthesis of health benefits of natural sounds and their distribution in national parks. *Proceedings of the National Academy of Sciences*, *118*(14), Article e2013097118. https://doi.org/10.1073/pnas.2013097118
 
 Campbell, M., McKenzie, J. E., Sowden, A., Katikireddi, S. V., Brennan, S. E., Ellis, S., Hartmann-Boyce, J., Ryan, R., Shepperd, S., Thomas, J., Welch, V., & Thomson, H. (2020). Synthesis without meta-analysis (SWiM) in systematic reviews: Reporting guideline. *BMJ*, *368*, Article l6890. https://doi.org/10.1136/bmj.l6890
 
-\*Cao, J., & Kang, J. (2021). The influence of companion factors on soundscape evaluations in urban public spaces. *Sustainable Cities and Society*, *69*, Article 102860. https://doi.org/10.1016/j.scs.2021.102860
+Cao, J., & Kang, J. (2021). The influence of companion factors on soundscape evaluations in urban public spaces. *Sustainable Cities and Society*, *69*, Article 102860. https://doi.org/10.1016/j.scs.2021.102860
 
-\*Cerwén, G., Pedersen, E., & Pálsdóttir, A.-M. (2016). The role of soundscape in nature-based rehabilitation: A patient perspective. *International Journal of Environmental Research and Public Health*, *13*(12), Article 1229. https://doi.org/10.3390/ijerph13121229
+Cerwén, G., Pedersen, E., & Pálsdóttir, A.-M. (2016). The role of soundscape in nature-based rehabilitation: A patient perspective. *International Journal of Environmental Research and Public Health*, *13*(12), Article 1229. https://doi.org/10.3390/ijerph13121229
 
-\*Chen, X., & Kang, J. (2023). Natural sounds can encourage social interactions in urban parks. *Landscape and Urban Planning*, *239*, Article 104870. https://doi.org/10.1016/j.landurbplan.2023.104870
+Chen, X., & Kang, J. (2023). Natural sounds can encourage social interactions in urban parks. *Landscape and Urban Planning*, *239*, Article 104870. https://doi.org/10.1016/j.landurbplan.2023.104870
 
-\*Chen, X., Kang, J., & Wang, M. (2024). The impact of the community's sound environment on social interactions among residents. *Building and Environment*, *266*, Article 112094. https://doi.org/10.1016/j.buildenv.2024.112094
+Chen, X., Kang, J., & Wang, M. (2024). The impact of the community's sound environment on social interactions among residents. *Building and Environment*, *266*, Article 112094. https://doi.org/10.1016/j.buildenv.2024.112094
 
-\*Chen, Y., Chen, Z., Lin, S., Lin, X., Li, S., Li, T., & Dong, J. (2023). Thermal–acoustic interaction impacts on crowd behaviors in an urban park. *Forests*, *14*(9), Article 1758. https://doi.org/10.3390/f14091758
+Chen, Y., Chen, Z., Lin, S., Lin, X., Li, S., Li, T., & Dong, J. (2023). Thermal–acoustic interaction impacts on crowd behaviors in an urban park. *Forests*, *14*(9), Article 1758. https://doi.org/10.3390/f14091758
 
 Chinn, S. (2000). A simple method for converting an odds ratio to effect size for use in meta-analysis. *Statistics in Medicine*, *19*(22), 3127–3131. https://doi.org/10.1002/1097-0258(20001130)19:22<3127::aid-sim784>3.0.co;2-m
 
@@ -442,31 +440,31 @@ Culbert, J. H., Hobert, A., Jahn, N., Haupka, N., Schmidt, M., Donner, P., & May
 
 Deng, L., Kang, J., Zhao, W., & Jambrošić, K. (2020). Cross-national comparison of soundscape in urban public open spaces between China and Croatia. *Applied Sciences*, *10*(3), Article 960. https://doi.org/10.3390/app10030960
 
-\*Fang, X., Gao, T., Hedblom, M., Xu, N., Xiang, Y., Hu, M., Chen, Y., & Qiu, L. (2021). Soundscape perceptions and preferences for different groups of users in urban recreational forest parks. *Forests*, *12*(4), Article 468. https://doi.org/10.3390/f12040468
+Fang, X., Gao, T., Hedblom, M., Xu, N., Xiang, Y., Hu, M., Chen, Y., & Qiu, L. (2021). Soundscape perceptions and preferences for different groups of users in urban recreational forest parks. *Forests*, *12*(4), Article 468. https://doi.org/10.3390/f12040468
 
-\*Franěk, M., & Režný, L. (2021). Environmental features influence walking speed: The effect of urban greenery. *Land*, *10*(5), Article 459. https://doi.org/10.3390/land10050459
+Franěk, M., & Režný, L. (2021). Environmental features influence walking speed: The effect of urban greenery. *Land*, *10*(5), Article 459. https://doi.org/10.3390/land10050459
 
-\*Franěk, M., Režný, L., Šefara, D., & Cabal, J. (2018). Effect of traffic noise and relaxations sounds on pedestrian walking speed. *International Journal of Environmental Research and Public Health*, *15*(4), Article 752. https://doi.org/10.3390/ijerph15040752
+Franěk, M., Režný, L., Šefara, D., & Cabal, J. (2018). Effect of traffic noise and relaxations sounds on pedestrian walking speed. *International Journal of Environmental Research and Public Health*, *15*(4), Article 752. https://doi.org/10.3390/ijerph15040752
 
-\*Franěk, M., Režný, L., Šefara, D., & Cabal, J. (2019). Effect of birdsongs and traffic noise on pedestrian walking speed during different seasons. *PeerJ*, *7*, Article e7711. https://doi.org/10.7717/peerj.7711
+Franěk, M., Režný, L., Šefara, D., & Cabal, J. (2019). Effect of birdsongs and traffic noise on pedestrian walking speed during different seasons. *PeerJ*, *7*, Article e7711. https://doi.org/10.7717/peerj.7711
 
-\*Franěk, M., van Noorden, L., & Režný, L. (2014). Tempo and walking speed with music in the urban context. *Frontiers in Psychology*, *5*, Article 1361. https://doi.org/10.3389/fpsyg.2014.01361
+Franěk, M., van Noorden, L., & Režný, L. (2014). Tempo and walking speed with music in the urban context. *Frontiers in Psychology*, *5*, Article 1361. https://doi.org/10.3389/fpsyg.2014.01361
 
-\*Fu, W., Ran, C., Huang, J., Chen, Z., Fan, S., Fang, W., Ye, M., Dong, J., Yao, X., & Chen, Z. (2023). Can acoustic indices reflect the characteristics of public recreational behavioral in urban green spaces? *Ecological Indicators*, *154*, Article 110729. https://doi.org/10.1016/j.ecolind.2023.110729
+Fu, W., Ran, C., Huang, J., Chen, Z., Fan, S., Fang, W., Ye, M., Dong, J., Yao, X., & Chen, Z. (2023). Can acoustic indices reflect the characteristics of public recreational behavioral in urban green spaces? *Ecological Indicators*, *154*, Article 110729. https://doi.org/10.1016/j.ecolind.2023.110729
 
-\*Fu, Y., Zhang, N., Gao, Q., Dai, H., Chen, Q., & Gao, W. (2026). Research on the effect of rural composite environments on the spatiotemporal behavior and perception of the elderly: A case study of Qingdao, China. *Buildings*, *16*(10), Article 1973. https://doi.org/10.3390/buildings16101973
+Fu, Y., Zhang, N., Gao, Q., Dai, H., Chen, Q., & Gao, W. (2026). Research on the effect of rural composite environments on the spatiotemporal behavior and perception of the elderly: A case study of Qingdao, China. *Buildings*, *16*(10), Article 1973. https://doi.org/10.3390/buildings16101973
 
-\*Gao, M., & Fang, C. (2025). Decoding the impact of audiovisual street environment features on cycling volumes: Insights from street view imagery and machine learning. *Transportation Research Part A: Policy and Practice*, *199*, Article 104586. https://doi.org/10.1016/j.tra.2025.104586
+Gao, M., & Fang, C. (2025). Decoding the impact of audiovisual street environment features on cycling volumes: Insights from street view imagery and machine learning. *Transportation Research Part A: Policy and Practice*, *199*, Article 104586. https://doi.org/10.1016/j.tra.2025.104586
 
-\*Gao, M., & Fang, C. (2026). Unveiling the nonlinear effects of street-level audiovisual environments on urban cycling volume. *Journal of Transport & Health*, *49*, Article 102313. https://doi.org/10.1016/j.jth.2026.102313
+Gao, M., & Fang, C. (2026). Unveiling the nonlinear effects of street-level audiovisual environments on urban cycling volume. *Journal of Transport & Health*, *49*, Article 102313. https://doi.org/10.1016/j.jth.2026.102313
 
 Gehl, J. (2011). *Life between buildings: Using public space*. Island Press.
 
-\*Gidlöf-Gunnarsson, A., & Öhrström, E. (2007). Noise and well-being in urban residential environments: The potential role of perceived availability to nearby green areas. *Landscape and Urban Planning*, *83*(2–3), 115–126. https://doi.org/10.1016/j.landurbplan.2007.03.003
+Gidlöf-Gunnarsson, A., & Öhrström, E. (2007). Noise and well-being in urban residential environments: The potential role of perceived availability to nearby green areas. *Landscape and Urban Planning*, *83*(2–3), 115–126. https://doi.org/10.1016/j.landurbplan.2007.03.003
 
-\*Guo, X., Jiang, S.-Y., Liu, J., Chen, Z., & Hong, X.-C. (2024). Understanding the role of visitor behavior in soundscape restorative experiences in urban parks. *Forests*, *15*(10), Article 1751. https://doi.org/10.3390/f15101751
+Guo, X., Jiang, S.-Y., Liu, J., Chen, Z., & Hong, X.-C. (2024). Understanding the role of visitor behavior in soundscape restorative experiences in urban parks. *Forests*, *15*(10), Article 1751. https://doi.org/10.3390/f15101751
 
-\*Guo, Y., Jiang, X., Zhang, L., Zhang, H., & Jiang, Z. (2022). Effects of sound source landscape in urban forest park on alleviating mental stress of visitors: Evidence from Huolu Mountain Forest Park, Guangzhou. *Sustainability*, *14*(22), Article 15125. https://doi.org/10.3390/su142215125
+Guo, Y., Jiang, X., Zhang, L., Zhang, H., & Jiang, Z. (2022). Effects of sound source landscape in urban forest park on alleviating mental stress of visitors: Evidence from Huolu Mountain Forest Park, Guangzhou. *Sustainability*, *14*(22), Article 15125. https://doi.org/10.3390/su142215125
 
 Guski, R., Schreckenberg, D., & Schuemer, R. (2017). WHO Environmental Noise Guidelines for the European Region: A systematic review on environmental noise and annoyance. *International Journal of Environmental Research and Public Health*, *14*(12), Article 1539. https://doi.org/10.3390/ijerph14121539
 
@@ -476,7 +474,7 @@ Hedges, L. V. (1981). Distribution theory for Glass's estimator of effect size a
 
 Hermida, L., Pavón, I., Lobo Soares, A. C., & Bento-Coelho, J. L. (2019). On the person-place interaction and its relationship with the responses/outcomes of listeners of urban soundscape (compared cases of Lisbon and Bogotá): Contextual and semiotic aspects. *International Journal of Environmental Research and Public Health*, *16*(4), Article 551. https://doi.org/10.3390/ijerph16040551
 
-\*Herrmann-Lunecke, M. G., Mora, R., & Vejares, P. (2021). Perception of the built environment and walking in pericentral neighbourhoods in Santiago, Chile. *Travel Behaviour and Society*, *23*, 192–206. https://doi.org/10.1016/j.tbs.2021.01.002
+Herrmann-Lunecke, M. G., Mora, R., & Vejares, P. (2021). Perception of the built environment and walking in pericentral neighbourhoods in Santiago, Chile. *Travel Behaviour and Society*, *23*, 192–206. https://doi.org/10.1016/j.tbs.2021.01.002
 
 Higgins, J. P. T., Thompson, S. G., Deeks, J. J., & Altman, D. G. (2003). Measuring inconsistency in meta-analyses. *BMJ*, *327*(7414), 557–560. https://doi.org/10.1136/bmj.327.7414.557
 
@@ -484,49 +482,49 @@ Higgins, J. P. T., Thompson, S. G., & Spiegelhalter, D. J. (2009). A re-evaluati
 
 Hong, Q. N., Fàbregues, S., Bartlett, G., Boardman, F., Cargo, M., Dagenais, P., Gagnon, M.-P., Griffiths, F., Nicolau, B., O’Cathain, A., Rousseau, M.-C., Vedel, I., & Pluye, P. (2018). The Mixed Methods Appraisal Tool (MMAT) version 2018 for information professionals and researchers. *Education for Information*, *34*(4), 285–291. https://doi.org/10.3233/efi-180221
 
-\*Huang, D., Tian, M., & Yuan, L. (2023). Sustainable design of running friendly streets: Environmental exposures predict runnability by volunteered geographic information and multilevel model approaches. *Sustainable Cities and Society*, *89*, Article 104336. https://doi.org/10.1016/j.scs.2022.104336
+Huang, D., Tian, M., & Yuan, L. (2023). Sustainable design of running friendly streets: Environmental exposures predict runnability by volunteered geographic information and multilevel model approaches. *Sustainable Cities and Society*, *89*, Article 104336. https://doi.org/10.1016/j.scs.2022.104336
 
 International Organization for Standardization. (2014). *Acoustics — Soundscape — Part 1: Definition and conceptual framework* (ISO Standard No. 12913-1:2014).
 
-\*Jin, T., Lu, J., & Shao, Y. (2024). Exploring the impact of visual and aural elements in urban parks on human behavior and emotional responses. *Land*, *13*(9), Article 1468. https://doi.org/10.3390/land13091468
+Jin, T., Lu, J., & Shao, Y. (2024). Exploring the impact of visual and aural elements in urban parks on human behavior and emotional responses. *Land*, *13*(9), Article 1468. https://doi.org/10.3390/land13091468
 
-\*Joo, H. E., Clark, J. A. G., Kremer, P., & Aronson, M. F. J. (2024). Socio-environmental drivers of human-nature interactions in urban green spaces. *Urban Ecosystems*, *27*(6), 2397–2413. https://doi.org/10.1007/s11252-024-01593-3
+Joo, H. E., Clark, J. A. G., Kremer, P., & Aronson, M. F. J. (2024). Socio-environmental drivers of human-nature interactions in urban green spaces. *Urban Ecosystems*, *27*(6), 2397–2413. https://doi.org/10.1007/s11252-024-01593-3
 
 Kang, J., Aletta, F., Gjestland, T. T., Brown, A. L., Botteldooren, D., Schulte-Fortkamp, B., Lercher, P., van Kamp, I., Genuit, K., Fiebig, A., Bento Coelho, J. L., Maffei, L., & Lavia, L. (2016). Ten questions on the soundscapes of the built environment. *Building and Environment*, *108*, 284–294. https://doi.org/10.1016/j.buildenv.2016.08.011
 
-\*Krog, N. H., Engdahl, B., & Tambs, K. (2010). Effects of changed aircraft noise exposure on the use of outdoor recreational areas. *International Journal of Environmental Research and Public Health*, *7*(11), 3890–3915. https://doi.org/10.3390/ijerph7113890
+Krog, N. H., Engdahl, B., & Tambs, K. (2010). Effects of changed aircraft noise exposure on the use of outdoor recreational areas. *International Journal of Environmental Research and Public Health*, *7*(11), 3890–3915. https://doi.org/10.3390/ijerph7113890
 
-\*Lai, P., Ou, D., & Zheng, H. (2024). Exploring acoustic-visual perception and satisfaction in urban parks: Based on behavioral analysis. *Ecological Indicators*, *162*, Article 112022. https://doi.org/10.1016/j.ecolind.2024.112022
+Lai, P., Ou, D., & Zheng, H. (2024). Exploring acoustic-visual perception and satisfaction in urban parks: Based on behavioral analysis. *Ecological Indicators*, *162*, Article 112022. https://doi.org/10.1016/j.ecolind.2024.112022
 
-\*Levenhagen, M. J., Miller, Z. D., Petrelli, A. R., Ferguson, L. A., Shr, Y.-H., Gomes, D. G. E., Taff, B. D., White, C., Fristrup, K., Monz, C., McClure, C. J. W., Newman, P., Francis, C. D., & Barber, J. R. (2021). Ecosystem services enhanced through soundscape management link people and wildlife. *People and Nature*, *3*(1), 176–189. https://doi.org/10.1002/pan3.10156
+Levenhagen, M. J., Miller, Z. D., Petrelli, A. R., Ferguson, L. A., Shr, Y.-H., Gomes, D. G. E., Taff, B. D., White, C., Fristrup, K., Monz, C., McClure, C. J. W., Newman, P., Francis, C. D., & Barber, J. R. (2021). Ecosystem services enhanced through soundscape management link people and wildlife. *People and Nature*, *3*(1), 176–189. https://doi.org/10.1002/pan3.10156
 
-\*Lin, D., Li, T., Chen, Z., & Li, L. (2025). Effects of interactions between thermal and acoustic environments on subjective comfort evaluations in outdoor public spaces. *Journal of Asian Architecture and Building Engineering*, *24*(1), 367–382. https://doi.org/10.1080/13467581.2023.2292069
+Lin, D., Li, T., Chen, Z., & Li, L. (2025). Effects of interactions between thermal and acoustic environments on subjective comfort evaluations in outdoor public spaces. *Journal of Asian Architecture and Building Engineering*, *24*(1), 367–382. https://doi.org/10.1080/13467581.2023.2292069
 
-\*Lin, J., Wang, X., & Lin, G. (2024). Performance and atmosphere in urban public spaces: Street music in Guangzhou, China. *Geographical Research*, *62*(2), 279–292. https://doi.org/10.1111/1745-5871.12632
+Lin, J., Wang, X., & Lin, G. (2024). Performance and atmosphere in urban public spaces: Street music in Guangzhou, China. *Geographical Research*, *62*(2), 279–292. https://doi.org/10.1111/1745-5871.12632
 
-\*Liu, J., Wang, Y., Zimmer, C., Kang, J., & Yu, T. (2019). Factors associated with soundscape experiences in urban green spaces: A case study in Rostock, Germany. *Urban Forestry & Urban Greening*, *37*, 135–146. https://doi.org/10.1016/j.ufug.2017.11.003
+Liu, J., Wang, Y., Zimmer, C., Kang, J., & Yu, T. (2019). Factors associated with soundscape experiences in urban green spaces: A case study in Rostock, Germany. *Urban Forestry & Urban Greening*, *37*, 135–146. https://doi.org/10.1016/j.ufug.2017.11.003
 
-\*Mansouri, Y., Matallah, M. E., Attar, A., Mahar, W. A., & Attia, S. (2025). The impact of soundscape on pedestrian comfort, perception and walking experience in Béjaïa, Algeria. *Acoustics*, *7*(4), Article 64. https://doi.org/10.3390/acoustics7040064
+Mansouri, Y., Matallah, M. E., Attar, A., Mahar, W. A., & Attia, S. (2025). The impact of soundscape on pedestrian comfort, perception and walking experience in Béjaïa, Algeria. *Acoustics*, *7*(4), Article 64. https://doi.org/10.3390/acoustics7040064
 
-\*Marquart, H., Stark, K., & Jarass, J. (2022). How are air pollution and noise perceived en route? Investigating cyclists’ and pedestrians’ personal exposure, wellbeing and practices during commute. *Journal of Transport & Health*, *24*, Article 101325. https://doi.org/10.1016/j.jth.2021.101325
+Marquart, H., Stark, K., & Jarass, J. (2022). How are air pollution and noise perceived en route? Investigating cyclists’ and pedestrians’ personal exposure, wellbeing and practices during commute. *Journal of Transport & Health*, *24*, Article 101325. https://doi.org/10.1016/j.jth.2021.101325
 
-\*Mathews, K. E., & Canon, L. K. (1975). Environmental noise level as a determinant of helping behavior. *Journal of Personality and Social Psychology*, *32*(4), 571–577. https://doi.org/10.1037/0022-3514.32.4.571
+Mathews, K. E., & Canon, L. K. (1975). Environmental noise level as a determinant of helping behavior. *Journal of Personality and Social Psychology*, *32*(4), 571–577. https://doi.org/10.1037/0022-3514.32.4.571
 
-\*Meng, Q., & Kang, J. (2015). The influence of crowd density on the sound environment of commercial pedestrian streets. *Science of the Total Environment*, *511*, 249–258. https://doi.org/10.1016/j.scitotenv.2014.12.060
+Meng, Q., & Kang, J. (2015). The influence of crowd density on the sound environment of commercial pedestrian streets. *Science of the Total Environment*, *511*, 249–258. https://doi.org/10.1016/j.scitotenv.2014.12.060
 
-\*Meng, Q., & Kang, J. (2016). Effect of sound-related activities on human behaviours and acoustic comfort in urban open spaces. *Science of the Total Environment*, *573*, 481–493. https://doi.org/10.1016/j.scitotenv.2016.08.130
+Meng, Q., & Kang, J. (2016). Effect of sound-related activities on human behaviours and acoustic comfort in urban open spaces. *Science of the Total Environment*, *573*, 481–493. https://doi.org/10.1016/j.scitotenv.2016.08.130
 
-\*Meng, Q., Sun, Y., & Kang, J. (2017). Effect of temporary open-air markets on the sound environment and acoustic perception based on the crowd density characteristics. *Science of the Total Environment*, *601–602*, 1488–1495. https://doi.org/10.1016/j.scitotenv.2017.06.017
+Meng, Q., Sun, Y., & Kang, J. (2017). Effect of temporary open-air markets on the sound environment and acoustic perception based on the crowd density characteristics. *Science of the Total Environment*, *601–602*, 1488–1495. https://doi.org/10.1016/j.scitotenv.2017.06.017
 
-\*Meng, Q., Zhao, T., & Kang, J. (2018). Influence of music on the behaviors of crowd in urban open public spaces. *Frontiers in Psychology*, *9*, Article 596. https://doi.org/10.3389/fpsyg.2018.00596
+Meng, Q., Zhao, T., & Kang, J. (2018). Influence of music on the behaviors of crowd in urban open public spaces. *Frontiers in Psychology*, *9*, Article 596. https://doi.org/10.3389/fpsyg.2018.00596
 
-\*Merlino, S., Mondada, L., & Söderström, O. (2023). Walking through the city soundscape: An audio-visual analysis of sensory experience for people with psychosis. *Visual Communication*, *22*(1), 71–95. https://doi.org/10.1177/14703572211052638
+Merlino, S., Mondada, L., & Söderström, O. (2023). Walking through the city soundscape: An audio-visual analysis of sensory experience for people with psychosis. *Visual Communication*, *22*(1), 71–95. https://doi.org/10.1177/14703572211052638
 
 Miedema, H. M. E., & Oudshoorn, C. G. M. (2001). Annoyance from transportation noise: Relationships with exposure metrics DNL and DENL and their confidence intervals. *Environmental Health Perspectives*, *109*(4), 409–416. https://doi.org/10.1289/ehp.01109409
 
-\*Montes González, D., Barrigón Morillas, J. M., & Rey-Gozalo, G. (2023). Effects of noise on pedestrians in urban environments where road traffic is the main source of sound. *Science of the Total Environment*, *857*, Article 159406. https://doi.org/10.1016/j.scitotenv.2022.159406
+Montes González, D., Barrigón Morillas, J. M., & Rey-Gozalo, G. (2023). Effects of noise on pedestrians in urban environments where road traffic is the main source of sound. *Science of the Total Environment*, *857*, Article 159406. https://doi.org/10.1016/j.scitotenv.2022.159406
 
-\*Moser, G. (1988). Urban stress and helping behavior: Effects of environmental overload and noise on behavior. *Journal of Environmental Psychology*, *8*(4), 287–298. https://doi.org/10.1016/s0272-4944(88)80035-5
+Moser, G. (1988). Urban stress and helping behavior: Effects of environmental overload and noise on behavior. *Journal of Environmental Psychology*, *8*(4), 287–298. https://doi.org/10.1016/s0272-4944(88)80035-5
 
 Nguyen, T. L., Puyoo-Hialle, M., & Nguyen, T. T. H. N. (2026). Cultural influences on urban soundscape perception: A comparison of French, Japanese, and Vietnamese participants. *Applied Acoustics*, *254*, Article 111414. https://doi.org/10.1016/j.apacoust.2026.111414
 
@@ -534,56 +532,56 @@ Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulr
 
 Papadakis, N. M., Aletta, F., Kang, J., Oberman, T., Mitchell, A., & Stavroulakis, G. E. (2022). Translation and cross-cultural adaptation methodology for soundscape attributes – A study with independent translation groups from English to Greek. *Applied Acoustics*, *200*, Article 109031. https://doi.org/10.1016/j.apacoust.2022.109031
 
-\*Peng, Z., Liu, W., Teng, M., Zhang, Y., Keyhani, A. B., & Wang, P. (2026). Multisensory interactions in greenway plazas of differing openness and effects on user behaviors. *Urban Science*, *10*(1), Article 60. https://doi.org/10.3390/urbansci10010060
+Peng, Z., Liu, W., Teng, M., Zhang, Y., Keyhani, A. B., & Wang, P. (2026). Multisensory interactions in greenway plazas of differing openness and effects on user behaviors. *Urban Science*, *10*(1), Article 60. https://doi.org/10.3390/urbansci10010060
 
-\*Ramón-Turner, Ó., Bordón, J. D. R., González-Rodríguez, A., Lorenzo-Navarro, J., Castrillón-Santana, M., Álamo, G. M., Quevedo-Reina, R., Romero-Sánchez, C., Ester-Sánchez, A. T., Medina, C., García, F., Maeso, O., & Aznárez, J. J. (2025). Noise levels due to commercial and leisure activities in urban areas: Experimental validation of a numerical model fed with crowd density estimation using computer vision. *Sensors*, *25*(12), Article 3604. https://doi.org/10.3390/s25123604
+Ramón-Turner, Ó., Bordón, J. D. R., González-Rodríguez, A., Lorenzo-Navarro, J., Castrillón-Santana, M., Álamo, G. M., Quevedo-Reina, R., Romero-Sánchez, C., Ester-Sánchez, A. T., Medina, C., García, F., Maeso, O., & Aznárez, J. J. (2025). Noise levels due to commercial and leisure activities in urban areas: Experimental validation of a numerical model fed with crowd density estimation using computer vision. *Sensors*, *25*(12), Article 3604. https://doi.org/10.3390/s25123604
 
-\*Rey Gozalo, G., Barrigón Morillas, J. M., Montes González, D., & Atanasio Moraga, P. (2018). Relationships among satisfaction, noise perception, and use of urban green spaces. *Science of the Total Environment*, *624*, 438–450. https://doi.org/10.1016/j.scitotenv.2017.12.148
+Rey Gozalo, G., Barrigón Morillas, J. M., Montes González, D., & Atanasio Moraga, P. (2018). Relationships among satisfaction, noise perception, and use of urban green spaces. *Science of the Total Environment*, *624*, 438–450. https://doi.org/10.1016/j.scitotenv.2017.12.148
 
 Schafer, R. M. (1994). *The soundscape: Our sonic environment and the tuning of the world*. Destiny Books.
 
-\*Schrapel, M., Happe, J., & Rohs, M. (2022). EnvironZen: Immersive soundscapes via augmented footstep sounds in urban areas. *i-com*, *21*(2), 219–237. https://doi.org/10.1515/icom-2022-0020
+Schrapel, M., Happe, J., & Rohs, M. (2022). EnvironZen: Immersive soundscapes via augmented footstep sounds in urban areas. *i-com*, *21*(2), 219–237. https://doi.org/10.1515/icom-2022-0020
 
 Southworth, M. (1969). The sonic environment of cities. *Environment and Behavior*, *1*(1), 49–70. https://doi.org/10.1177/001391656900100104
 
-\*Steele, D., Bild, E., Tarlao, C., & Guastavino, C. (2019). Soundtracking the public space: Outcomes of the Musikiosk soundscape intervention. *International Journal of Environmental Research and Public Health*, *16*(10), Article 1865. https://doi.org/10.3390/ijerph16101865
+Steele, D., Bild, E., Tarlao, C., & Guastavino, C. (2019). Soundtracking the public space: Outcomes of the Musikiosk soundscape intervention. *International Journal of Environmental Research and Public Health*, *16*(10), Article 1865. https://doi.org/10.3390/ijerph16101865
 
 Sterne, J. A. C., Sutton, A. J., Ioannidis, J. P. A., Terrin, N., Jones, D. R., Lau, J., Carpenter, J., Rücker, G., Harbord, R. M., Schmid, C. H., Tetzlaff, J., Deeks, J. J., Peters, J., Macaskill, P., Schwarzer, G., Duval, S., Altman, D. G., Moher, D., & Higgins, J. P. T. (2011). Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. *BMJ*, *343*, Article d4002. https://doi.org/10.1136/bmj.d4002
 
-\*Sun, Y., Li, X., Sun, Z., Zhou, M., & Xu, Z. (2026). Behavioral mapping of multisensory experience and engagement in accessible gardens: A case study of Xuanwu Lake Park, Nanjing. *Frontiers in Psychology*, *17*, Article 1733848. https://doi.org/10.3389/fpsyg.2026.1733848
+Sun, Y., Li, X., Sun, Z., Zhou, M., & Xu, Z. (2026). Behavioral mapping of multisensory experience and engagement in accessible gardens: A case study of Xuanwu Lake Park, Nanjing. *Frontiers in Psychology*, *17*, Article 1733848. https://doi.org/10.3389/fpsyg.2026.1733848
 
 Teo, L., Van Elswyk, M. E., Lau, C. S., & Shanahan, C. J. (2023). Title-plus-abstract versus title-only first-level screening approach: A case study using a systematic review of dietary patterns and sarcopenia risk to compare screening performance. *Systematic Reviews*, *12*(1), Article 211. https://doi.org/10.1186/s13643-023-02374-3
 
-\*Toutouh, J., & Alba, E. (2022). A low cost IoT cyber-physical system for vehicle and pedestrian tracking in a smart campus. *Sensors*, *22*(17), Article 6585. https://doi.org/10.3390/s22176585
+Toutouh, J., & Alba, E. (2022). A low cost IoT cyber-physical system for vehicle and pedestrian tracking in a smart campus. *Sensors*, *22*(17), Article 6585. https://doi.org/10.3390/s22176585
 
-\*Wang, S., & Xiao, Q. (2024). A study on the fusion of musical theme landscape and soundscape in Hefei Feicui Lake scenic spot, China. *Landscape Research*, *49*(3), 410–427. https://doi.org/10.1080/01426397.2024.2307003
+Wang, S., & Xiao, Q. (2024). A study on the fusion of musical theme landscape and soundscape in Hefei Feicui Lake scenic spot, China. *Landscape Research*, *49*(3), 410–427. https://doi.org/10.1080/01426397.2024.2307003
 
 Wang, Y., Wu, Y., Qin, T., Van de Weghe, N., & Huang, H. (2026). Assessing the impact of urban soundscapes on physical activity: Insights from a systematic review. *Cities & Health*. Advance online publication. https://doi.org/10.1080/23748834.2026.2683259
 
 Whyte, W. H. (1980). *The social life of small urban spaces*. Conservation Foundation.
 
-\*Wogan, R., & Kennedy, J. (2024). Crowdsourced cycling data applications to estimate noise pollution exposure during urban cycling. *Heliyon*, *10*(6), Article e27918. https://doi.org/10.1016/j.heliyon.2024.e27918
+Wogan, R., & Kennedy, J. (2024). Crowdsourced cycling data applications to estimate noise pollution exposure during urban cycling. *Heliyon*, *10*(6), Article e27918. https://doi.org/10.1016/j.heliyon.2024.e27918
 
-\*Wozniak, M., Filomena, G., & Wronkowski, A. (2025). What’s your type? A taxonomy of pedestrian route choice behaviour in cities. *Transportation Research Part F: Traffic Psychology and Behaviour*, *109*, 1257–1274. https://doi.org/10.1016/j.trf.2025.01.012
+Wozniak, M., Filomena, G., & Wronkowski, A. (2025). What’s your type? A taxonomy of pedestrian route choice behaviour in cities. *Transportation Research Part F: Traffic Psychology and Behaviour*, *109*, 1257–1274. https://doi.org/10.1016/j.trf.2025.01.012
 
-\*Xiao, J., & Hilton, A. (2019). An investigation of soundscape factors influencing perceptions of square dancing in urban streets: A case study in a county level city in China. *International Journal of Environmental Research and Public Health*, *16*(5), Article 840. https://doi.org/10.3390/ijerph16050840
+Xiao, J., & Hilton, A. (2019). An investigation of soundscape factors influencing perceptions of square dancing in urban streets: A case study in a county level city in China. *International Journal of Environmental Research and Public Health*, *16*(5), Article 840. https://doi.org/10.3390/ijerph16050840
 
-\*Yang, D., Cao, X., & Meng, Q. (2022). Effects of a human sound-based index on the soundscapes of urban open spaces. *Science of the Total Environment*, *802*, Article 149869. https://doi.org/10.1016/j.scitotenv.2021.149869
+Yang, D., Cao, X., & Meng, Q. (2022). Effects of a human sound-based index on the soundscapes of urban open spaces. *Science of the Total Environment*, *802*, Article 149869. https://doi.org/10.1016/j.scitotenv.2021.149869
 
-\*Yu, L., & Kang, J. (2008). Effects of social, demographical and behavioral factors on the sound level evaluation in urban open spaces. *The Journal of the Acoustical Society of America*, *123*(2), 772–783. https://doi.org/10.1121/1.2821955
+Yu, L., & Kang, J. (2008). Effects of social, demographical and behavioral factors on the sound level evaluation in urban open spaces. *The Journal of the Acoustical Society of America*, *123*(2), 772–783. https://doi.org/10.1121/1.2821955
 
-\*Yu, L., & Kang, J. (2009). Modeling subjective evaluation of soundscape quality in urban open spaces: An artificial neural network approach. *The Journal of the Acoustical Society of America*, *126*(3), 1163–1174. https://doi.org/10.1121/1.3183377
+Yu, L., & Kang, J. (2009). Modeling subjective evaluation of soundscape quality in urban open spaces: An artificial neural network approach. *The Journal of the Acoustical Society of America*, *126*(3), 1163–1174. https://doi.org/10.1121/1.3183377
 
-\*Yu, L., & Kang, J. (2010). Factors influencing the sound preference in urban open spaces. *Applied Acoustics*, *71*(7), 622–633. https://doi.org/10.1016/j.apacoust.2010.02.005
+Yu, L., & Kang, J. (2010). Factors influencing the sound preference in urban open spaces. *Applied Acoustics*, *71*(7), 622–633. https://doi.org/10.1016/j.apacoust.2010.02.005
 
-\*Zhang, K., Song, Q., Ma, H., Qiu, W., Li, M., & Kim, I. (2025). Synergistic role of audio-visual perceptions in promoting bikeshare for active travel. *Transportation Research Part D: Transport and Environment*, *145*, Article 104806. https://doi.org/10.1016/j.trd.2025.104806
+Zhang, K., Song, Q., Ma, H., Qiu, W., Li, M., & Kim, I. (2025). Synergistic role of audio-visual perceptions in promoting bikeshare for active travel. *Transportation Research Part D: Transport and Environment*, *145*, Article 104806. https://doi.org/10.1016/j.trd.2025.104806
 
 Zhang, R., Ma, H., Wang, C., Zhang, Y., & Kang, J. (2025a). The associations between landscape elements and soundscape perception: A meta-analysis. *Landscape and Urban Planning*, *263*, Article 105463. https://doi.org/10.1016/j.landurbplan.2025.105463
 
 Zhang, R., Ma, H., Wang, C., Zhang, Y., & Kang, J. (2025b). Soundscape and its context: A framework based on a systematic review. *The Journal of the Acoustical Society of America*, *157*(6), 4417–4436. https://doi.org/10.1121/10.0036882
 
-\*Zhao, X., Zhang, S., Meng, Q., & Kang, J. (2018). Influence of contextual factors on soundscape in urban open spaces. *Applied Sciences*, *8*(12), Article 2524. https://doi.org/10.3390/app8122524
+Zhao, X., Zhang, S., Meng, Q., & Kang, J. (2018). Influence of contextual factors on soundscape in urban open spaces. *Applied Sciences*, *8*(12), Article 2524. https://doi.org/10.3390/app8122524
 
-\*Zhou, L., Yu, W., Zhang, Y., Zhou, W., & Wu, T. (2026). Effect of soundscapes and crowd density on economic behavior in commercial streets. *Applied Acoustics*, *242*, Article 111101. https://doi.org/10.1016/j.apacoust.2025.111101
+Zhou, L., Yu, W., Zhang, Y., Zhou, W., & Wu, T. (2026). Effect of soundscapes and crowd density on economic behavior in commercial streets. *Applied Acoustics*, *242*, Article 111101. https://doi.org/10.1016/j.apacoust.2025.111101
 
 ---

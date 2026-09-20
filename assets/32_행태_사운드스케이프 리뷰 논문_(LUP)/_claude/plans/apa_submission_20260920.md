@@ -63,3 +63,12 @@
 - 보충자료: 서지를 APA 순서로 다시 번호 매김(67건 번호 변경, Table S2 의 Ref. 열 동기화·행 ↔ 서지 전수 대조 일치), Barrigón Morillas 행을 B 자리로,
   표기 연도가 서지와 달랐던 세 연구(Fang 2023→2024 · Kuldna 2019→2020 · Yang 2021→2022)를 서지에 맞춤.
 - 최종 기계 검증: verify_en_sync 문제 0 · verify_manuscript 일치 · verify_consistency_v2 전 항목 일치 · Word 실측 KO ver8·EN ver6·익명 원고 모두 Table 1–4 한 쪽.
+
+## 6. 사용자 결정 반영 (2026-09-20 오전)
+
+- 익명 원고의 OSF 등록 주소 → "registration link blinded for review"(`build_docx.py` `BLIND`, `--anonymous` 에서만). 심사자용 파일의 문서 속성 작성자·수정자 비움(`finalize_submission_folder.py`).
+- Ethics 문장을 문헌고찰용 문구로(정본 선언부·Title Page).
+- 사용자가 04 원고에서 줄인 Fig. 5 폭 137.3 mm 를 빌더에 반영(`USER_FIG_W`).
+- **참고문헌의 포함 연구 별표와 목록 머리 안내문 제거**(`MARK_INCLUDED = False`). LUP Guide §2.3 은 APA 6판 §6.26 방식을 요구하지만 사용자가 준 LUP 리뷰 예시 4편은 모두 쓰지 않는다 —
+  사용자 판단 "일반적인 표현이 아니다". 포함 연구 전체 목록은 보충자료 Table S2(본문 3.2절이 가리킨다). 1·5절의 별표 서술은 그 시점의 기록이다.
+- 빌드 `Manuscript_KO_20260920_ver10.docx`·`Manuscript_EN_20260920_ver8.docx`, 익명 원고 42쪽, Word 실측 Table 1–4 모두 한 쪽.

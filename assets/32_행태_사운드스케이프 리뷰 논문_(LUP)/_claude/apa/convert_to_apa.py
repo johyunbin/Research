@@ -10,7 +10,7 @@ Paper32 — 참고문헌 APA 7 변환 2단계: 본문 인용 [n] → 저자–�
 규칙  : APA 7 — 1인 "Family", 2인 "A & B"(서술형은 "A and B"/"A와 B"), 3인 이상 "A et al."(서술형 한글은 "A 등").
         같은 라벨·같은 해는 a/b. 한 괄호 안은 라벨 알파벳순, 같은 라벨은 연도만 이어 쓴다.
         서술형 판정 = 인용 표지 바로 앞에 그 문헌의 저자 라벨이 적혀 있을 때(그 밖에는 괄호형).
-        포함 연구는 참고문헌에서 별표(*)로 표시한다(APA 의 메타분석 포함 문헌 표시 방식, LUP 리뷰 논문 요건).
+        포함 연구의 별표 표시(APA 의 메타분석 포함 문헌 표시 방식)는 MARK_INCLUDED 로 켜고 끈다 — 현재 끔(사용자 결정 2026-09-20).
 """
 import os, re, sys, json, glob, unicodedata, collections
 from docx import Document
@@ -24,6 +24,9 @@ KO_DST = os.path.join(WORK, "Manuscript_KO.md")
 EN_SRC = os.path.join(HERE, "numbered_backup", "en_part_1.json")
 EN_DST = os.path.join(BASE, "translation", "en_part_1.json")
 TOK = re.compile(r"\s?\[(\d+(?:,\s?\d+)*)\]")
+# 포함 연구 별표: LUP Guide §2.3 은 APA 6판 §6.26 방식을 요구하지만, 사용자가 준 LUP 리뷰 예시 4편은 모두 쓰지 않는다.
+# 사용자 결정(2026-09-20): "일반적인 표현이 아니다" → 별표와 목록 머리 안내문을 뺀다. 포함 연구 전체 목록은 보충자료 Table S2.
+MARK_INCLUDED = False
 NOTE = ("References marked with an asterisk indicate studies included in the review. "
         "The full list of included studies is given in Supplementary Table S2.")
 
@@ -275,9 +278,9 @@ for uid, old, new in POST_KO:
     k = int(uid[1:]) - 1
     assert lines[k].count(old) == 1, (uid, old[:30])
     lines[k] = lines[k].replace(old, new)
-ref_lines = [("\\*" if r["included"] else "") + r["apa"] for r in ordered]
+ref_lines = [("\\*" if (MARK_INCLUDED and r["included"]) else "") + r["apa"] for r in ordered]
 rest = tail.split("\n---", 1)
-new_tail = "\n\n" + NOTE + "\n\n" + "\n\n".join(ref_lines) + "\n" + ("\n---" + rest[1] if len(rest) > 1 else "")
+new_tail = "\n\n" + (NOTE + "\n\n" if MARK_INCLUDED else "") + "\n\n".join(ref_lines) + "\n" + ("\n---" + rest[1] if len(rest) > 1 else "")
 # 변환 뒤에 정본에 직접 넣은 수정도 여기 적어 둔다 — --force 로 다시 변환해도 같은 정본이 나오게
 POST_TEXT = [  # 2026-09-20 사용자 승인: Ethics 문장을 체계적 문헌고찰에 맞는 문구로(이전 문구는 2차 자료 분석용)
     ("This study analysed only publicly available, aggregated and de-identified data and did not involve human participants directly; "
@@ -339,5 +342,5 @@ for r in refs:
         want = f"| {r['label']} ({r['cy']})"
         assert want in _tab, f"Table 2 에 '{want}' 표기가 없다"
         cited.add(r["num"])
-print(f"[참고문헌] {len(ordered)}건 알파벳순 · 별표 {sum(r['included'] for r in ordered)}건 · 본문에서 인용되지 않은 서지 {sorted(set(by) - cited)}")
+print(f"[참고문헌] {len(ordered)}건 알파벳순 · 별표 {sum(r['included'] for r in ordered) if MARK_INCLUDED else 0}건(포함 연구 {sum(r['included'] for r in ordered)}건) · 본문에서 인용되지 않은 서지 {sorted(set(by) - cited)}")
 open(_MARK, "w").write(_sha(KO_DST, EN_DST))
