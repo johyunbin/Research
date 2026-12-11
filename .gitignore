@@ -28,3 +28,11 @@ assets/32_행태_사운드스케이프 리뷰 논문_(LUP)/*.pdf
 
 # Git Bash 크래시 덤프
 bash.exe.stackdump
+
+# paper31 — 대용량 가공 자료(analysis_panel.csv 525MB 등 GitHub 100MB 초과)·원자료 통계·판본 docx·출판사 PDF.
+# Syncthing research 폴더로 전파되므로 git 미추적(2026-12-11 사용자 결정).
+assets/31_환경소음_이동성/data/processed/
+assets/31_환경소음_이동성/data/reference/
+assets/31_환경소음_이동성/01_논문작업/_archive/
+assets/31_환경소음_이동성/01_논문작업/old/
+assets/31_환경소음_이동성/1-s2.0-*.pdf

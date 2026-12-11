@@ -1,0 +1,45 @@
+figs_v2_fig2.py:64: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  "#E4F0E9", "#009E73", fs=9.0, bold=True)
+figs_v2_fig3.py:90: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  axB.annotate(f"{b:+.2f}{star}", (x, hi), textcoords="offset points", xytext=(0, 5),
+figs_v2_fig5.py:42: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  
+figs_v2_fig6.py:42: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  transform=ax[0].transAxes, fontsize=7.8, ha="right", color="#555555",
+figs_v2_fig7.py:66: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  f"all dongs: Spearman ρ = {rho_all:+.2f} · Theil–Sen {ts[0]:+.3f} dB/%\n"
+figs_v2_fig9.py:89: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  axB.legend(loc="upper left", fontsize=8.2)
+figs_v2_supp.py:109: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  for q in (q1, q2):
+=== figs_v2_fig1.py
+센서 1165 | mixed:409 commercial:400 residential:356
+기준 Lday p05-95 43.6~57.8 dB → C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig1_study_area.png
+=== figs_v2_fig2.py
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig2_identification.png
+=== figs_v2_fig3.py
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig3_doseresponse.png
+=== figs_v2_fig4.py
+(a) December 2020 (Level 2.5)            median 1.040 · min 0.67
+(b) July 2021 (Level 4)                  median 1.015 · min 0.64
+(c) November 2021 (relaxation)           median 1.017 · min 0.62
+(d) March 2022 (before lifting)          median 1.021 · min 0.64
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig4_phase_maps.png
+=== figs_v2_fig5.py
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig5_trajectory.png
+=== figs_v2_fig6.py
+제한기 평균 차이 -0.070 dB · 정상기 +0.009 dB
+상관 Pearson +0.439 Spearman +0.462 → C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig6_did_eventstudy.png
+=== figs_v2_fig7.py
+동 419 (산점 293) · 전체 ρ=-0.047 · 상업 Pearson +0.38 vs Spearman +0.08
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig7_spatial_null.png
+=== figs_v2_fig8.py
+S-DoT Δ=-2.30 dB · mean offset -11.66 dB (n=60) → C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig8_drift_validation.png
+=== figs_v2_fig9.py
+placebo: mean -0.0012 SD 0.0226 p=0.0033 (정본 -0.0012/0.0206/0.0033)
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\fig9_robustness.png
+=== figs_v2_supp.py
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\figS1_landuse_detail.png
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\figS2_calibration_detail.png
+→ C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd\figS3_landuse_classification.png
+완료 → C:\Users\wh850\Research\assets\31_환경소음_이동성\_claude\figures_trd
